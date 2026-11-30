@@ -107,6 +107,33 @@ header.top{position:sticky;top:0;z-index:20;background:var(--paper);border-botto
 .say{border:1px solid var(--line);background:var(--bg);border-radius:999px;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;padding:0;flex:0 0 30px;vertical-align:middle}
 .say svg{width:16px;height:16px}
 
+/* small flip cards (Wien-Wissen) */
+.flip.sm .pic{display:flex;justify-content:center;align-items:center;padding:8px 0;background:var(--blue-soft)}
+.flip.sm .pic svg{width:104px;height:104px}
+.riddle{border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:10px;background:var(--paper)}
+.riddle .de{display:block;font-weight:800}
+.riddle .tr{display:block;color:var(--muted);font-size:.88rem;margin-top:2px}
+/* plan / directions */
+.plan2{background:var(--bg);border-radius:14px;padding:6px;margin:6px 0 10px}
+.plan2 svg{width:100%;max-width:460px;height:auto;display:block;margin:0 auto}
+.dirs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.dir{border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center;background:var(--paper)}
+.dir svg{width:44px;height:44px;display:block;margin:0 auto 4px}
+.dir .w{font-weight:800}
+.dir .t{font-size:.82rem;color:var(--muted)}
+/* numbers */
+.nums{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+@media (max-width:520px){.nums{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.nm{border:1px solid var(--line);border-radius:10px;padding:4px 2px;text-align:center;background:var(--paper);cursor:pointer}
+.nm b{display:block;font-family:Fredoka,sans-serif;font-size:1.15rem;line-height:1.1}
+.nm span{font-size:.78rem;font-weight:700}
+.tagp{display:inline-flex;align-items:center;gap:8px;background:var(--gold-soft);border:2px dashed var(--gold);border-radius:12px;padding:6px 10px;font-weight:800}
+.listen{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:12px;background:var(--blue);color:#fff;font-weight:800;padding:8px 14px;min-height:44px}
+.listen svg{width:18px;height:18px}
+.lnk{border:0;background:none;color:var(--blue);font-weight:700;text-decoration:underline;padding:0;font-size:.85rem}
+.buy{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:var(--bg);border-radius:12px;padding:6px 10px;margin-bottom:8px;font-weight:700}
+.buy svg{width:46px;height:46px}
+
 /* envelope */
 .env{background:var(--note);border:2px dashed var(--gold);border-radius:14px;padding:10px 12px}
 .opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
@@ -342,6 +369,53 @@ lena(){return `<svg viewBox="0 0 64 64" width="64" height="64" xmlns="http://www
 <circle cx="23" cy="40" r="2.4" fill="#f4a3a3" opacity=".6"/><circle cx="41" cy="40" r="2.4" fill="#f4a3a3" opacity=".6"/>
 <path d="M18 52 q14 8 28 0 v10 h-28z" fill="#2559a8"/><rect x="18" y="50" width="28" height="6" rx="3" fill="#f0c419"/>
 </svg>`},
+riesenrad(){return `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Riesenrad">
+<circle cx="50" cy="44" r="34" fill="none" stroke="#c8102e" stroke-width="3"/><circle cx="50" cy="44" r="27" fill="none" stroke="#c8102e" stroke-width="1.5"/>
+<g stroke="#c8102e" stroke-width="1.5">${[0,30,60,90,120,150].map(a=>{const r=a*Math.PI/180;return `<line x1="${50-34*Math.cos(r)}" y1="${44-34*Math.sin(r)}" x2="${50+34*Math.cos(r)}" y2="${44+34*Math.sin(r)}"/>`}).join('')}</g>
+<g fill="#c8102e">${[0,45,90,135,180,225,270,315].map(a=>{const r=a*Math.PI/180;return `<rect x="${50+34*Math.cos(r)-5}" y="${44+34*Math.sin(r)-2}" width="10" height="8" rx="2"/>`}).join('')}</g>
+<circle cx="50" cy="44" r="4" fill="#7a1b1b"/><path d="M50 44 L30 94 M50 44 L70 94" stroke="#7a1b1b" stroke-width="3"/><rect x="20" y="92" width="60" height="5" rx="2" fill="#8a7a5c"/>
+</svg>`},
+schloss(){return `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schloss Schönbrunn">
+<rect x="4" y="44" width="92" height="40" fill="#f2c94c" stroke="#b8902a" stroke-width="1.5"/><rect x="36" y="34" width="28" height="50" fill="#f6d36b" stroke="#b8902a" stroke-width="1.5"/>
+<polygon points="34,35 50,22 66,35" fill="#e0b43c" stroke="#b8902a"/><rect x="2" y="40" width="96" height="5" fill="#d9ad3a"/>
+<g fill="#5a7a58">${[10,20,74,84].map(x=>`<rect x="${x}" y="52" width="6" height="10" rx="2"/><rect x="${x}" y="68" width="6" height="10" rx="2"/>`).join('')}${[41,53].map(x=>`<rect x="${x}" y="44" width="6" height="10" rx="2"/>`).join('')}</g>
+<path d="M44 84 v-14 q6 -8 12 0 v14z" fill="#6b5a3c"/><rect x="0" y="84" width="100" height="16" fill="#9cc58a"/><path d="M10 92 h80" stroke="#c9b98f" stroke-width="4"/>
+</svg>`},
+torte(){return `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sachertorte">
+<ellipse cx="50" cy="80" rx="42" ry="9" fill="#e8e2d6" stroke="#b8ae9c"/>
+<path d="M14 46 h72 v26 q-36 12 -72 0z" fill="#4a2616"/><path d="M14 58 h72" stroke="#e08a2e" stroke-width="2.5"/><ellipse cx="50" cy="46" rx="36" ry="9" fill="#5b2f1b"/>
+<ellipse cx="50" cy="44" rx="10" ry="4" fill="#3b1d10" stroke="#c99a2e"/><text x="50" y="46" font-size="5" text-anchor="middle" fill="#c99a2e" font-family="Nunito,sans-serif" font-weight="800">SACHER</text>
+<path d="M66 30 q10 -4 14 4 q-6 6 -14 -4z" fill="#fff" stroke="#ddd"/>
+</svg>`},
+mozart(){return `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Musik">
+<rect x="8" y="58" width="84" height="30" rx="4" fill="#23202a"/><g fill="#fff">${[0,1,2,3,4,5,6,7,8,9,10].map(i=>`<rect x="${12+i*7.4}" y="62" width="6.4" height="24" rx="1"/>`).join('')}</g>
+<g fill="#23202a">${[0,1,3,4,5,7,8].map(i=>`<rect x="${16.6+i*7.4}" y="62" width="4" height="14"/>`).join('')}</g>
+<g fill="#c8102e"><ellipse cx="30" cy="40" rx="7" ry="5"/><rect x="35" y="12" width="3" height="28"/><ellipse cx="62" cy="34" rx="7" ry="5"/><rect x="67" y="8" width="3" height="26"/><path d="M36 12 L70 8 L70 15 L36 19z"/></g>
+</svg>`},
+donau(){return `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Donau">
+<rect width="100" height="100" fill="#cfe3f5"/><rect y="62" width="100" height="38" fill="#4c8fd0"/>
+<path d="M0 72 q12 -6 25 0 t25 0 t25 0 t25 0 M0 86 q12 -6 25 0 t25 0 t25 0 t25 0" fill="none" stroke="#bfe0ff" stroke-width="2.5"/>
+<path d="M24 60 h50 l-8 10 h-34z" fill="#fff" stroke="#2559a8" stroke-width="2"/><rect x="38" y="48" width="24" height="12" fill="#fff" stroke="#2559a8" stroke-width="2"/><rect x="46" y="38" width="5" height="10" fill="#c8102e"/>
+<g fill="#2559a8"><circle cx="43" cy="54" r="2"/><circle cx="50" cy="54" r="2"/><circle cx="57" cy="54" r="2"/></g>
+</svg>`},
+melange(){return `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Melange">
+<path d="M38 20 q-6 -8 0 -14 M52 20 q-6 -8 0 -14" fill="none" stroke="#b9b0c4" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="50" cy="86" rx="40" ry="8" fill="#e8e2d6" stroke="#b8ae9c"/><path d="M20 30 h60 l-6 46 q-24 8 -48 0z" fill="#fff" stroke="#b8ae9c" stroke-width="2"/>
+<path d="M80 40 q14 0 14 12 q0 12 -16 12" fill="none" stroke="#b8ae9c" stroke-width="5"/><ellipse cx="50" cy="30" rx="30" ry="6" fill="#f4ead9" stroke="#b8ae9c"/><ellipse cx="50" cy="30" rx="22" ry="4" fill="#c79a6b"/>
+<path d="M44 30 q6 -4 12 0 q-6 3 -12 0z" fill="#f4ead9"/><rect x="74" y="74" width="16" height="6" rx="1" fill="#7a4a2a"/>
+</svg>`},
+arrow(d){const r={links:180,rechts:0,geradeaus:-90}[d];return `<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#e4ecfa"/><g transform="rotate(${r} 24 24)"><path d="M10 24 h22" stroke="#2559a8" stroke-width="5" stroke-linecap="round"/><path d="M26 14 l10 10 l-10 10" fill="none" stroke="#2559a8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></svg>`},
+plan(){const P=(x,y,c,t,ty)=>`<circle cx="${x}" cy="${y}" r="11" fill="${c}"/><text x="${x}" y="${ty}" font-size="11" text-anchor="middle" fill="#3a3530" font-weight="800" font-family="Nunito,sans-serif">${t}</text>`;
+return `<svg viewBox="0 0 320 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plan">
+<rect width="320" height="260" rx="12" fill="#e9efe2"/>
+<g fill="#d3cbbb"><rect x="148" y="24" width="24" height="206"/><rect x="40" y="148" width="240" height="22"/><rect x="40" y="78" width="240" height="22"/></g>
+<g stroke="#fff" stroke-width="2" stroke-dasharray="6 6"><line x1="160" y1="26" x2="160" y2="228"/><line x1="42" y1="159" x2="278" y2="159"/><line x1="42" y1="89" x2="278" y2="89"/></g>
+${P(40,159,'#c8102e','die Hofburg',186)}${P(280,159,'#2f7d5b','das Café',186)}${P(40,89,'#2559a8','das Museum',116)}${P(280,89,'#7c5ce6','das Mozarthaus',116)}${P(160,22,'#c99a2e','das Rathaus',50)}
+<text x="200" y="50" font-size="9" fill="#6b6475" font-family="Nunito,sans-serif">Christkindlmarkt ★</text>
+<rect x="140" y="226" width="40" height="22" rx="6" fill="#23202a"/><text x="160" y="241" font-size="10" text-anchor="middle" fill="#fff" font-weight="800" font-family="Nunito,sans-serif">START</text>
+<text x="190" y="244" font-size="10" fill="#c8102e" font-weight="800" font-family="Nunito,sans-serif">Du bist hier.</text>
+<g font-size="9" fill="#8a8170" font-family="Nunito,sans-serif"><text x="178" y="146">Kreuzung 1</text><text x="178" y="76">Kreuzung 2</text></g>
+</svg>`},
 speaker(){return `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>`},
 logo(){return `<svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="11" fill="#c8102e"/><rect x="1" y="14" width="38" height="12" fill="#fff"/><text x="20" y="25" text-anchor="middle" font-family="Fredoka,Nunito,sans-serif" font-weight="600" font-size="12" fill="#c8102e">WIEN</text></svg>`},
 sun(){return `<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>`},
@@ -362,7 +436,7 @@ map(){return `<svg viewBox="0 0 360 210" xmlns="http://www.w3.org/2000/svg" role
 </svg>`}
 };
 /* ===== Dáta, stav, hodnotenie ===== */
-const LESSON='wien26', LESSON_NAME='Servus, Wien! (exkurzia 7. 12. 2026)', SKEY='wien26_v1', SALT='Steffl-136-Punsch';
+const LESSON='wien26', LESSON_NAME='Servus, Wien! (exkurzia 7. 12. 2026)', SKEY='wien26_v2', SALT='Steffl-136-Punsch';
 const IS_STUDENT=!!window.KB_STUDENT;
 let LI=0;
 const tr=p=>Array.isArray(p)?(p[S.lang]??p[0]):p;
@@ -431,24 +505,95 @@ const TEST=[
  {q:['Kde je Christkindlmarkt, kam ideme?','Hol van a Christkindlmarkt, ahová megyünk?'],o:['auf dem Rathausplatz','im Stephansdom','im Museum','auf dem Heldenplatz'],a:0,ex:['Auf dem Rathausplatz – pred radnicou.','Auf dem Rathausplatz – a városháza előtt.']},
  {q:['Čo znamená „Grüß Gott!“?','Mit jelent a „Grüß Gott!”?'],o:[['Dobrý deň!','Jó napot!'],['Dobrú noc!','Jó éjszakát!'],['Ďakujem!','Köszönöm!'],['Prepáčte!','Bocsánat!']],a:0,ex:['V Rakúsku sa tak zdraví namiesto „Guten Tag!“.','Ausztriában így köszönnek a „Guten Tag!” helyett.']},
  {q:['Doplň: „Einen Kinderpunsch, ___!“','Egészítsd ki: „Einen Kinderpunsch, ___!”'],o:['bitte','danke','Tschüss','Servus'],a:0,ex:['bitte = prosím – keď si niečo pýtaš.','bitte = kérem – amikor kérsz valamit.']},
- {q:['Was ist das?','Was ist das?'],pic:'lebkuchen',o:['das Lebkuchenherz','der Stern','die Kerze','die Maroni'],a:0,ex:['das Lebkuchenherz – medovníkové srdce.','das Lebkuchenherz – mézeskalács szív.']}
+ {q:['Was ist das?','Was ist das?'],pic:'lebkuchen',o:['das Lebkuchenherz','der Stern','die Kerze','die Maroni'],a:0,ex:['das Lebkuchenherz – medovníkové srdce.','das Lebkuchenherz – mézeskalács szív.']},
+ {q:['Wo ist das Riesenrad?','Wo ist das Riesenrad?'],o:['im Prater','im Museum','in der Hofburg','auf dem Rathausplatz'],a:0,ex:['Im Prater – obrovské koleso stojí od roku 1897 v zábavnom parku Prater.','Im Prater – az óriáskerék 1897 óta áll a Prater vidámparkban.']},
+ {q:['Čo je Sachertorte?','Mi a Sachertorte?'],o:[['čokoládová torta s marhuľovým lekvárom','baracklekváros csokoládétorta'],['jablková štrúdľa','almás rétes'],['medovník','mézeskalács'],['makovník','mákos kalács']],a:0,ex:['Vymyslel ju v roku 1832 16-ročný Franz Sacher.','1832-ben a 16 éves Franz Sacher találta ki.']},
+ {q:['Was ist eine Melange?','Was ist eine Melange?'],o:['Kaffee mit Milch','Tee mit Zitrone','Kinderpunsch','Kakao'],a:0,ex:['Melange = polovica kávy, polovica mlieka s penou.','Melange = félig kávé, félig habosított tej.']},
+ {q:['Ktoré hlavné mesto leží tiež na Dunaji?','Melyik főváros fekszik szintén a Duna partján?'],o:[['Bratislava','Pozsony'],['Praha','Prága'],['Varšava','Varsó'],['Ľubľana','Ljubljana']],a:0,ex:['Dunaj tečie cez Viedeň, Bratislavu, Budapešť a Belehrad.','A Duna Bécsen, Pozsonyon, Budapesten és Belgrádon folyik át.']},
+ {q:['Lena hovorí: „Geh geradeaus und dann links.“ Kam ideš?','Lena azt mondja: „Geh geradeaus und dann links.” Merre mész?'],o:[['rovno a potom doľava','egyenesen, aztán balra'],['rovno a potom doprava','egyenesen, aztán jobbra'],['doľava a potom rovno','balra, aztán egyenesen'],['späť','vissza']],a:0,ex:['geradeaus = rovno, links = doľava, rechts = doprava.','geradeaus = egyenesen, links = balra, rechts = jobbra.']},
+ {q:['„Das kostet siebzehn Euro.“ Koľko to stojí?','„Das kostet siebzehn Euro.” Mennyibe kerül?'],o:['7 €','17 €','70 €','27 €'],a:1,ex:['siebzehn = 17 (sieben + zehn). 70 = siebzig.','siebzehn = 17 (sieben + zehn). 70 = siebzig.']}
 ];
-const TASKS={s1:ID_ITEMS.map((_,i)=>'id'+i),s2:[...MATCH.map((_,i)=>'m'+i),...RF.map((_,i)=>'rf'+i)],s3:[...WHAT.map((_,i)=>'w'+i),...GAPS.map(g=>g.id)]};
+/* --- Wien-Wissen --- */
+const FACTS=[
+ {id:'riesenrad',name:'das Riesenrad',de:['Das ist das Riesenrad.','Es ist im Prater. Es ist 65 Meter hoch.'],
+  fact:['Obrovské koleso v Prateri otvorili v roku 1897 na 50. výročie vlády cisára Františka Jozefa I. Najvyšší bod má vo výške 64,75 m a jazdí na ňom 15 kabínok.','A Prater óriáskerekét 1897-ben nyitották meg Ferenc József császár trónra lépésének 50. évfordulójára. Legmagasabb pontja 64,75 m, 15 kabinja van.']},
+ {id:'schloss',name:'das Schloss Schönbrunn',de:['Das ist das Schloss Schönbrunn.','Das Schloss hat 1441 Zimmer.'],
+  fact:['Letné sídlo Habsburgovcov – svoju podobu získal za Márie Terézie. V parku je Tiergarten Schönbrunn (1752), najstaršia dodnes fungujúca zoo na svete. Zámok aj park sú od roku 1996 v zozname UNESCO.','A Habsburgok nyári rezidenciája – mai formáját Mária Terézia idején kapta. A parkban van a Tiergarten Schönbrunn (1752), a világ legrégebbi ma is működő állatkertje. A kastély és a park 1996 óta az UNESCO világörökség része.']},
+ {id:'torte',name:'die Sachertorte',de:['Das ist die Sachertorte.','Die Sachertorte ist aus Schokolade.'],
+  fact:['Čokoládovú tortu s marhuľovým lekvárom vymyslel v roku 1832 len 16-ročný učeň Franz Sacher pre kniežaťa Metternicha. Originálny recept je dodnes tajomstvom hotela Sacher.','A baracklekváros csokoládétortát 1832-ben a mindössze 16 éves Franz Sacher szakácstanonc készítette Metternich herceg számára. Az eredeti recept ma is a Hotel Sacher titka.']},
+ {id:'mozart',name:'das Mozarthaus',de:['Das ist das Mozarthaus.','Mozart war Komponist.'],
+  fact:['Mozart žil vo Viedni v rokoch 1781 – 1791. V dome na Domgasse 5, kúsok od Dómu sv. Štefana, býval s rodinou v rokoch 1784 – 1787 a zložil tu operu Figarova svadba. Je to jediný jeho viedenský byt, ktorý sa zachoval.','Mozart 1781 és 1791 között élt Bécsben. A Domgasse 5. alatti házban, a Szent István-dóm közelében 1784 és 1787 között lakott a családjával, és itt írta a Figaro házassága című operát. Ez az egyetlen megmaradt bécsi lakása.']},
+ {id:'donau',name:'die Donau',de:['Das ist die Donau.','Die Donau fließt auch durch Bratislava.'],
+  fact:['Dunaj je po Volge druhá najdlhšia rieka Európy (asi 2 850 km). Tečie cez 10 krajín – viac ako ktorákoľvek iná rieka na svete – a cez 4 hlavné mestá: Viedeň, Bratislavu, Budapešť a Belehrad.','A Duna a Volga után Európa második leghosszabb folyója (kb. 2850 km). 10 országon folyik át – többön, mint bármely más folyó a világon –, és 4 fővároson: Bécsen, Pozsonyon, Budapesten és Belgrádon.']},
+ {id:'melange',name:'die Melange',de:['Das ist eine Melange.','Die Melange ist Kaffee mit Milch.'],
+  fact:['Melange je polovica kávy a polovica mlieka s penou – najobľúbenejšia káva vo viedenskej kaviarni. Viedenská kaviarenská kultúra je od roku 2011 nehmotným kultúrnym dedičstvom (UNESCO).','A Melange félig kávé, félig habosított tej – a bécsi kávéházak legkedveltebb kávéja. A bécsi kávéházi kultúra 2011 óta szellemi kulturális örökség (UNESCO).']}
+];
+const WER=[
+ {de:'Ich bin rund und sehr groß. Ich bin im Prater.',ok:'das Riesenrad',o:['das Riesenrad','die Hofburg','die Donau','die Melange'],t:['Som okrúhle a veľmi veľké. Som v Prateri.','Kerek vagyok és nagyon nagy. A Praterben vagyok.']},
+ {de:'Ich bin süß und braun. Ich bin aus Schokolade.',ok:'die Sachertorte',o:['die Sachertorte','das Lebkuchenherz','die Maroni','die Melange'],t:['Som sladká a hnedá. Som z čokolády.','Édes és barna vagyok. Csokoládéból vagyok.']},
+ {de:'Ich bin ein Fluss. Ich fließe durch Wien, Bratislava und Budapest.',ok:'die Donau',o:['die Donau','der Prater','der Ring','der Rathausplatz'],t:['Som rieka. Tečiem cez Viedeň, Bratislavu a Budapešť.','Folyó vagyok. Bécsen, Pozsonyon és Budapesten folyok át.']},
+ {de:'Ich bin ein Schloss. Ich habe 1441 Zimmer und einen Zoo.',ok:'das Schloss Schönbrunn',o:['das Schloss Schönbrunn','das Rathaus','der Stephansdom','das Mozarthaus'],t:['Som zámok. Mám 1441 izieb a zoo.','Kastély vagyok. 1441 szobám és egy állatkertem van.']},
+ {de:'Ich bin warm. Ich bin Kaffee mit Milch.',ok:'die Melange',o:['die Melange','der Kinderpunsch','die Sachertorte','die Kerze'],t:['Som teplá. Som káva s mliekom.','Meleg vagyok. Kávé vagyok tejjel.']},
+ {de:'Ich bin eine Kirche. Mein Turm ist 136 Meter hoch.',ok:'der Stephansdom',o:['der Stephansdom','das Riesenrad','das Rathaus','die Hofburg'],t:['Som kostol. Moja veža je vysoká 136 metrov.','Templom vagyok. A tornyom 136 méter magas.']}
+];
+/* --- Orientierung --- */
+const DIRS=[{d:'links',t:['doľava','balra']},{d:'rechts',t:['doprava','jobbra']},{d:'geradeaus',t:['rovno','egyenesen']}];
+const ARROWS=['rechts','geradeaus','links'];
+const PLACES2=['die Hofburg','das Café','das Museum','das Mozarthaus','das Rathaus'];
+const ROUTE=[
+ {de:'Geh geradeaus und dann links.',ok:'die Hofburg',t:['Choď rovno a potom doľava.','Menj egyenesen, aztán balra.']},
+ {de:'Geh geradeaus und dann rechts.',ok:'das Café',t:['Choď rovno a potom doprava.','Menj egyenesen, aztán jobbra.']},
+ {de:'Geh geradeaus, geradeaus und dann rechts.',ok:'das Mozarthaus',t:['Choď rovno, rovno a potom doprava.','Menj egyenesen, egyenesen, aztán jobbra.']},
+ {de:'Geh immer geradeaus.',ok:'das Rathaus',t:['Choď stále rovno.','Menj mindig egyenesen.']},
+ {de:'Geh geradeaus, geradeaus und dann links.',ok:'das Museum',t:['Choď rovno, rovno a potom doľava.','Menj egyenesen, egyenesen, aztán balra.']}
+];
+const ASK={de:'Entschuldigung, wo ist das Mozarthaus?',ok:'Geradeaus, geradeaus und dann rechts.',o:['Geradeaus und dann rechts.','Geradeaus, geradeaus und dann rechts.','Geradeaus, geradeaus und dann links.'],t:['Prepáčte, kde je Mozartov dom?','Elnézést, hol van a Mozart-ház?']};
+/* --- Zahlen und Preise --- */
+const NUMS=['eins','zwei','drei','vier','fünf','sechs','sieben','acht','neun','zehn','elf','zwölf','dreizehn','vierzehn','fünfzehn','sechzehn','siebzehn','achtzehn','neunzehn','zwanzig'];
+const PREAD=[
+ {de:'Die Melange kostet fünf Euro.',ok:'5 €',o:['5 €','15 €','50 €']},
+ {de:'Die Maroni kosten sieben Euro.',ok:'7 €',o:['7 €','17 €','70 €']},
+ {de:'Das Lebkuchenherz kostet zwölf Euro.',ok:'12 €',o:['2 €','12 €','20 €']}
+];
+const PLIS=[
+ {de:'Der Kinderpunsch kostet vier Euro.',ok:'4 €',o:['4 €','14 €','40 €']},
+ {de:'Die Kerze kostet dreizehn Euro.',ok:'13 €',o:['3 €','13 €','30 €']},
+ {de:'Der Christbaum kostet zwanzig Euro.',ok:'20 €',o:['2 €','12 €','20 €']}
+];
+const DLG2=[
+ {w:'v',p:['Grüß Gott! Was möchtest du?'],t:['Dobrý deň! Čo si želáš?','Jó napot! Mit szeretnél?']},
+ {w:'d',p:['',' Ich möchte Maroni, ','.'],g:[['Grüß Gott!','Tschüss!','Gute Nacht!','Danke!'],['bitte','danke','Euro','Stern']],t:['Dobrý deň! Chcel(a) by som gaštany, prosím.','Jó napot! Gesztenyét szeretnék, kérem.']},
+ {w:'v',p:['Gern. Sonst noch etwas?'],t:['Rád(a). Ešte niečo?','Szívesen. Még valamit?']},
+ {w:'d',p:['Ja, ein ',', bitte. ',' kostet das?'],g:[['Lebkuchenherz','Christbaum','Rathaus','Riesenrad'],['Was','Wie','Wo','Wer']],t:['Áno, jedno medovníkové srdce, prosím. Koľko to stojí?','Igen, egy mézeskalács szívet kérek. Mennyibe kerül?']},
+ {w:'v',p:['Die Maroni kosten fünf Euro, das Herz ',' sieben Euro. Zusammen ',' Euro.'],g:[['kostet','heißt','wohnt','kommt'],['zwölf','zwei','zwanzig','elf']],t:['Gaštany stoja päť eur, srdce stojí sedem eur. Spolu dvanásť eur.','A gesztenye öt euró, a szív hét euró. Összesen tizenkét euró.']},
+ {w:'d',p:['Hier, bitte. Danke! ','!'],g:[['Schöne Weihnachten','Guten Morgen','Gute Nacht','Guten Appetit']],t:['Nech sa páči. Ďakujem! Pekné Vianoce!','Tessék. Köszönöm! Boldog karácsonyt!']},
+ {w:'v',p:['Danke, dir auch! ','!'],g:[['Tschüss','Hallo','Guten Tag','Grüß Gott']],t:['Ďakujem, aj tebe! Ahoj!','Köszönöm, neked is! Szia!']}
+];
+const GAPS2=[];DLG2.forEach((l,i)=>(l.g||[]).forEach((o,j)=>GAPS2.push({id:`h${i}_${j}`,ok:o[0],o})));
+const TASKS={s1:ID_ITEMS.map((_,i)=>'id'+i),s2:[...MATCH.map((_,i)=>'m'+i),...RF.map((_,i)=>'rf'+i)],
+ w:WER.map((_,i)=>'qb'+i),
+ o:[...ARROWS.map((_,i)=>'od'+i),...ROUTE.map((_,i)=>'or'+i),'ask'],
+ s3:[...WHAT.map((_,i)=>'w'+i),...GAPS.map(g=>g.id)],
+ p:[...PREAD.map((_,i)=>'pa'+i),...PLIS.map((_,i)=>'pb'+i),...GAPS2.map(g=>g.id)]};
+const ST_ORDER=['s1','s2','w','o','s3','p'];
 const TASK_MAX=Object.values(TASKS).reduce((a,b)=>a+b.length,0);
 const STATIONS=[
- {id:'s1',no:1,min:5,n:['Spoznaj Viedeň','Ismerd meg Bécset'],de:'Wien entdecken'},
- {id:'s2',no:2,min:4,n:['Slová a vety','Szavak és mondatok'],de:'Wörter'},
- {id:'s3',no:3,min:4,n:['Na vianočných trhoch','A karácsonyi vásáron'],de:'Am Christkindlmarkt'},
- {id:'s4',no:4,min:5,n:['Test a odovzdanie','Teszt és leadás'],de:'Test'},
+ {id:'s1',no:1,min:3,n:['Spoznaj Viedeň','Ismerd meg Bécset'],de:'Wien entdecken'},
+ {id:'s2',no:2,min:3,n:['Slová a vety','Szavak és mondatok'],de:'Wörter'},
+ {id:'w',no:3,min:3,n:['Zaujímavosti','Érdekességek'],de:'Wien-Wissen'},
+ {id:'o',no:4,min:3,n:['Orientácia v meste','Tájékozódás a városban'],de:'Wo ist …?'},
+ {id:'s3',no:5,min:3,n:['Na vianočných trhoch','A karácsonyi vásáron'],de:'Am Christkindlmarkt'},
+ {id:'p',no:6,min:4,n:['Čísla a ceny','Számok és árak'],de:'Zahlen und Preise'},
+ {id:'s4',no:7,min:4,n:['Test a odovzdanie','Teszt és leadás'],de:'Test'},
  {id:'s5',no:'★',min:2,n:['Mini hra','Minijáték'],de:'Wien-Blitz'}
 ];
-const RANKS=[[0,'Tourist'],[40,'Entdecker'],[90,'Wien-Fan'],[140,'Wien-Kenner'],[190,'Wien-Profi']];
+const RANKS=[[0,'Tourist'],[80,'Entdecker'],[170,'Wien-Fan'],[260,'Wien-Kenner'],[350,'Wien-Profi']];
 const GRADES=[[90,1,'výborný','jeles'],[70,2,'chválitebný','jó'],[50,3,'dobrý','közepes'],[35,4,'dostatočný','elégséges'],[0,5,'nedostatočný','elégtelen']];
 const gradeOf=p=>GRADES.find(g=>p>=g[0]);
 
 /* --- stav --- */
 const DEF=()=>({v:1,lang:LI,theme:'',xp:0,open:'intro',a:{},hyp:null,flip:{},mSel:null,mDone:{},stDone:{},
- test:{i:0,ans:[]},name:'',cls:'',act:0,stT:{},stAt:{},game:{best:0,played:0},note:null,board:false});
+ test:{i:0,ans:[]},name:'',cls:'',act:0,stT:{},stAt:{},game:{best:0,played:0},note:null,board:false,txt:{}});
 let S=DEF();
 function load(){try{const j=JSON.parse(localStorage.getItem(SKEY)||'null');if(j&&j.v===1)S=Object.assign(DEF(),j);}catch(e){}}
 function save(){try{localStorage.setItem(SKEY,JSON.stringify(S));}catch(e){}}
@@ -459,16 +604,16 @@ function rank(){let r=RANKS[0];RANKS.forEach(x=>{if(S.xp>=x[0])r=x});return r[1]
 function answer(id,choice,ok){if(S.a[id])return false;S.a[id]={c:choice,ok:!!ok};if(ok)addXP(5);checkStations();return true;}
 function stPts(st){return TASKS[st].reduce((s,id)=>s+(S.a[id]&&S.a[id].ok?1:0),0);}
 function stAnswered(st){return TASKS[st].every(id=>S.a[id]);}
-function checkStations(){['s1','s2','s3'].forEach(st=>{if(!S.stDone[st]&&stAnswered(st)){S.stDone[st]=1;S.stAt[st]=S.act;addXP(10);toast(['Stanica splnená! +10 XP','Állomás teljesítve! +10 XP'])}});}
+function checkStations(){ST_ORDER.forEach(st=>{if(!S.stDone[st]&&stAnswered(st)){S.stDone[st]=1;S.stAt[st]=S.act;addXP(10);toast(['Stanica splnená! +10 XP','Állomás teljesítve! +10 XP'])}});}
 function testDone(){return !!S.test.fin;}
 function testPts(){return S.test.ans.filter(x=>x&&x.ok).length;}
 function result(){
- const tp=stPts('s1')+stPts('s2')+stPts('s3');
+ const tp=ST_ORDER.reduce((s,k)=>s+stPts(k),0);
  const pT=Math.round(tp/TASK_MAX*100), pQ=Math.round(testPts()/TEST.length*100);
  const pct=Math.round((tp/TASK_MAX*50)+(testPts()/TEST.length*50));
  const g=gradeOf(pct);
- const r={lesson:LESSON,ver:1,name:S.name.trim(),cls:S.cls.trim(),date:new Date().toISOString().slice(0,16).replace('T',' '),
-  s1:[stPts('s1'),TASKS.s1.length],s2:[stPts('s2'),TASKS.s2.length],s3:[stPts('s3'),TASKS.s3.length],
+ const r={lesson:LESSON,ver:2,name:S.name.trim(),cls:S.cls.trim(),date:new Date().toISOString().slice(0,16).replace('T',' '),
+  ...Object.fromEntries(ST_ORDER.map(k=>[k,[stPts(k),TASKS[k].length]])),
   tasks:[tp,TASK_MAX],test:[testPts(),TEST.length],pTasks:pT,pTest:pQ,pct,grade:g[1],active:Math.round(S.act),
   stT:Object.fromEntries(Object.entries(S.stT).map(([k,v])=>[k,Math.round(v)])),xp:S.xp,lang:S.lang?'HU':'SK'};
  r.check=sign(r);return r;}
@@ -523,6 +668,8 @@ function stHead(id){const s=STATIONS.find(x=>x.id===id);const done=(id==='s4'?te
  return `<div class="st-head"><div class="st-no">${s.no}</div><div><h2>${esc(tr(s.n))}</h2><div class="muted small de">${s.de}</div></div>
  ${done?`<span class="stamp">${L('Hotovo','Kész')} ✓</span>`:`<span class="min">≈ ${s.min} min</span>`}</div>`;}
 function nextBtn(to,label){return `<div class="btns"><button class="btn" data-a="go" data-v="${to}">${label} →</button></div>`;}
+function nextSt(id){const i=STATIONS.findIndex(s=>s.id===id),n=STATIONS[i+1];if(!n)return '';
+ const lab=n.id==='s4'?L('Ďalej – test','Tovább – teszt'):L(`Ďalej – stanica ${n.no}`,`Tovább – ${n.no}. állomás`);return nextBtn(n.id,lab);}
 
 function renderIntro(){
  return `<section class="card intro">
@@ -539,8 +686,10 @@ function renderIntro(){
   <li>${L('pomenovať ich po nemecky aj s členom (der/die/das)','megnevezni őket németül névelővel (der/die/das)')}</li>
   <li>${L('povedať 2 – 3 zaujímavosti o Viedni','elmondani 2 – 3 érdekességet Bécsről')}</li>
   <li>${L('pozdraviť a kúpiť si niečo na trhu po nemecky','köszönni és vásárolni valamit németül a vásáron')}</li>
+  <li>${L('nájsť cestu podľa pokynov links / rechts / geradeaus','utat találni a links / rechts / geradeaus utasítások alapján')}</li>
+  <li>${L('rozumieť cenám do 20 €','megérteni az árakat 20 €-ig')}</li>
  </ul>
- <div class="plan"><span>1 · 5 min</span><span>2 · 4 min</span><span>3 · 4 min</span><span>4 · Test 5 min</span><span>★ ${L('hra','játék')}</span></div>
+ <div class="plan">${STATIONS.map(s=>`<span>${s.no==='★'?'★ '+L('hra','játék'):s.no+' · '+(s.id==='s4'?'Test ':'')+s.min+' min'}</span>`).join('')}</div>
  <p class="small muted" style="margin-top:12px">${L('Jazyk pokynov môžeš kedykoľvek prepnúť hore (SK / HU). Nemčina ostáva po nemecky. 🔊 prečíta slovo nahlas – použi slúchadlá.','Az utasítások nyelvét fent bármikor átválthatod (SK / HU). A német szöveg németül marad. A 🔊 gomb felolvassa a szót – használj fülhallgatót.').replace('🔊','<b>Anhören</b>')}</p>
  ${nextBtn('s1',L('Štart – stanica 1','Indulás – 1. állomás'))}
  </section>`;
@@ -578,7 +727,7 @@ function renderS2(){
   <h3>${L('Je to pravda (richtig) alebo nie (falsch)?','Igaz (richtig) vagy hamis (falsch)?')}</h3>
   ${RF.map((r,i)=>{const id='rf'+i,rec=S.a[id];const b=(v,lab)=>{let c='';if(rec){if(v===r.ok)c='ok';else if(rec.c===v)c='bad';}return `<button class="opt ${c}" data-a="rf" data-v="${i}" data-b="${v?1:0}" ${rec?'aria-disabled="true"':''}>${lab}</button>`};
    return `<div class="rf"><span class="s">${sayBtn(r.de)} ${esc(r.de)}${rec?`<span class="small muted" style="display:block;font-weight:400">${esc(tr(r.t))}</span>`:''}</span><span class="opts">${b(true,'richtig ✓')}${b(false,'falsch ✗')}</span></div>`}).join('')}</div>`;
- return `<section class="card st">${stHead('s2')}<div class="st-body">${m}${rf}${nextBtn('s3',L('Ďalej – stanica 3','Tovább – 3. állomás'))}</div></section>`;
+ return `<section class="card st">${stHead('s2')}<div class="st-body">${m}${rf}${nextSt('s2')}</div></section>`;
 }
 
 function renderS3(){
@@ -597,7 +746,68 @@ function renderS3(){
     html+=rec?`<span class="gap ${rec.ok?'ok':'bad'}">${esc(gs[k][0])}</span>`:`<span class="gap">…</span>`;}});
    const chips=gs.map((o,k)=>{const id=`g${i}_${k}`;return S.a[id]?'':`<div class="gapopts">${shuf(o,id).map(w=>`<button class="opt" data-a="ans" data-id="${id}" data-v="${esc(w)}">${esc(w)}</button>`).join('')}</div>`}).join('');
    return `<div class="ln ${l.w}"><span class="who">${l.w.toUpperCase()}</span><div class="tx">${html} ${done?sayBtn(l.p.map((p,k)=>p+(k<gs.length?gs[k][0]:'')).join('')):''}${chips}${done?`<span class="tr">${esc(tr(l.t))}</span>`:''}</div></div>`}).join('')}</div></div>`;
- return `<section class="card st">${stHead('s3')}<div class="st-body">${voc}${what}${dlg}${nextBtn('s4',L('Ďalej – test','Tovább – teszt'))}</div></section>`;
+ return `<section class="card st">${stHead('s3')}<div class="st-body">${voc}${what}${dlg}${nextSt('s3')}</div></section>`;
+}
+function dlgHTML(D,pfx){
+ return `<div class="dlg">${D.map((l,i)=>{const gs=l.g||[];let html='';const done=gs.every((_,j)=>S.a[`${pfx}${i}_${j}`]);
+  l.p.forEach((part,k)=>{html+=esc(part);if(k<gs.length){const id=`${pfx}${i}_${k}`,rec=S.a[id];
+   html+=rec?`<span class="gap ${rec.ok?'ok':'bad'}">${esc(gs[k][0])}</span>`:`<span class="gap">…</span>`;}});
+  const chips=gs.map((o,k)=>{const id=`${pfx}${i}_${k}`;return S.a[id]?'':`<div class="gapopts">${shuf(o,id).map(w=>`<button class="opt" data-a="ans" data-id="${id}" data-v="${esc(w)}">${esc(w)}</button>`).join('')}</div>`}).join('');
+  return `<div class="ln ${l.w}"><span class="who">${l.w.toUpperCase()}</span><div class="tx">${html} ${done?sayBtn(l.p.map((p,k)=>p+(k<gs.length?gs[k][0]:'')).join('')):''}${chips}${done?`<span class="tr">${esc(tr(l.t))}</span>`:''}</div></div>`}).join('')}</div>`;}
+const ptsOf=ids=>ids.filter(id=>S.a[id]&&S.a[id].ok).length;
+
+function renderW(){
+ const cards=`<div class="act"><span class="tag">${L('Otáčacie karty','Fordítókártyák')}</span>
+  <h3>${L('Šesť vecí, ktoré pozná každý Viedenčan','Hat dolog, amit minden bécsi ismer')}</h3><p class="hint">${L('Otoč všetky karty – v hádankách nižšie budeš tieto informácie potrebovať.','Fordítsd meg az összes kártyát – a lenti találós kérdésekhez szükséged lesz rájuk.')}</p>
+  <div class="flips">${FACTS.map(p=>{const k='f_'+p.id,on=S.flip[k];return `<div class="flip sm ${on?'on':''}" role="button" tabindex="0" data-a="flip" data-v="${k}" aria-expanded="${!!on}">
+   <span class="pic">${PIC[p.id]()}</span>
+   <span class="cap"><span>${art(p.name)}</span>${on?sayBtn(p.de.join(' ')):`<span class="turn">${L('Otoč','Fordítsd meg')} ↻</span>`}</span>
+   ${on?`<div class="back">${p.de.map(x=>`<p class="de">${esc(x)}</p>`).join('')}<p class="muted">${esc(tr(p.fact))}</p></div>`:''}</div>`}).join('')}</div></div>`;
+ const wer=`<div class="act"><span class="tag r">Wer bin ich?</span><span class="pts">${ptsOf(TASKS.w)}/${TASKS.w.length} b</span>
+  <h3>${L('Hádanka – kto som?','Találós kérdés – ki vagyok?')}</h3><p class="hint">${L('Prečítaj si nemeckú hádanku a vyber správnu odpoveď. Preklad uvidíš až po odpovedi. Počíta sa prvý pokus.','Olvasd el a német találós kérdést, és válaszd ki a helyes választ. A fordítást csak a válasz után látod. Az első próbálkozás számít.')}</p>
+  ${WER.map((q,i)=>{const id='qb'+i,rec=S.a[id];return `<div class="riddle"><span class="num">${i+1}</span> <span class="de" style="display:inline">${esc(q.de)}</span> ${sayBtn(q.de)}
+   ${rec?`<span class="tr">${esc(tr(q.t))}</span>`:''}${optList(id,shuf(q.o,id),q.ok,'art')}</div>`}).join('')}</div>`;
+ return `<section class="card st">${stHead('w')}<div class="st-body">${cards}${wer}${nextSt('w')}</div></section>`;
+}
+
+function renderO(){
+ const words=`<div class="act"><span class="tag">${L('Smer','Irány')}</span>
+  <h3>${L('Kam mám ísť?','Merre menjek?')}</h3>
+  <div class="dirs">${DIRS.map(d=>`<div class="dir">${PIC.arrow(d.d)}<div class="w">${d.d} ${sayBtn(d.d)}</div><div class="t">${esc(tr(d.t))}</div></div>`).join('')}</div>
+  <div class="rf"><span class="s">${sayBtn('Entschuldigung, wo ist das Rathaus?')} Entschuldigung, wo ist …?</span><span class="muted small">${L('Prepáčte, kde je …?','Elnézést, hol van …?')}</span></div>
+  <div class="rf"><span class="s">${sayBtn('die Kreuzung')} <span class="art-die">die</span> Kreuzung</span><span class="muted small">${L('križovatka','kereszteződés')}</span></div>
+  <h3 style="margin-top:12px">${L('Ktoré slovo patrí k šípke?','Melyik szó illik a nyílhoz?')}</h3><span class="pts">${ptsOf(TASKS.o.slice(0,3))}/3 b</span>
+  <div class="idgrid">${ARROWS.map((d,i)=>`<div class="iditem"><div style="padding:10px 10px 0;display:flex;align-items:center;gap:8px"><span class="num">${i+1}</span><span style="width:56px">${PIC.arrow(d)}</span></div>${optList('od'+i,shuf(['links','rechts','geradeaus'],'od'+i),d).replace('class="opts"','class="opts" style="padding:0 10px 10px"')}</div>`).join('')}</div></div>`;
+ const route=`<div class="act"><span class="tag g">${L('Cesta po meste','Út a városban')}</span><span class="pts">${ptsOf(TASKS.o.slice(3))}/${TASKS.o.length-3} b</span>
+  <h3>${L('Kde budeš? Choď podľa pokynov.','Hol leszel? Kövesd az utasításokat.')}</h3>
+  <p class="hint">${L('Vždy začínaš na START. Každé „geradeaus“ = prejdi k ďalšej križovatke (Kreuzung). „Immer geradeaus“ = stále rovno až na koniec. Plán je zjednodušený.','Mindig a STARTtól indulsz. Minden „geradeaus” = menj a következő kereszteződésig (Kreuzung). „Immer geradeaus” = mindig egyenesen a végéig. A térkép egyszerűsített.')}</p>
+  <div class="plan2">${PIC.plan()}</div>
+  ${ROUTE.map((r,i)=>{const id='or'+i,rec=S.a[id];return `<div class="riddle"><span class="num">${i+1}</span> <span class="de" style="display:inline">${esc(r.de)}</span> ${sayBtn(r.de)}
+   ${rec?`<span class="tr">${esc(tr(r.t))}</span>`:''}${optList(id,shuf(PLACES2,id),r.ok,'art')}</div>`}).join('')}
+  <h3 style="margin-top:12px">${L('A teraz naopak – turista sa pýta teba','Most fordítva – egy turista téged kérdez')}</h3>
+  ${(()=>{const rec=S.a.ask;return `<div class="riddle"><span class="num">6</span> <span class="de" style="display:inline">${esc(ASK.de)}</span> ${sayBtn(ASK.de)}${rec?`<span class="tr">${esc(tr(ASK.t))}</span>`:''}
+   <span class="tr">${L('Čo mu odpovieš? Pozri sa na plán.','Mit válaszolsz? Nézd meg a térképet.')}</span>${optList('ask',shuf(ASK.o,'ask'),ASK.ok)}</div>`})()}</div>`;
+ return `<section class="card st">${stHead('o')}<div class="st-body">${words}${route}${nextSt('o')}</div></section>`;
+}
+
+function renderP(){
+ const nums=`<div class="act"><span class="tag">${L('Čísla 1 – 20','Számok 1 – 20')}</span>
+  <h3>${L('Ťukni na číslo a vypočuj si ho','Koppints a számra és hallgasd meg')}</h3>
+  <p class="hint">${L('Pozor: 13 – 19 = číslo + zehn (dreizehn, vierzehn …). 16 = sechzehn, 17 = siebzehn (bez -s, -en).','Figyelem: 13 – 19 = szám + zehn (dreizehn, vierzehn …). 16 = sechzehn, 17 = siebzehn (-s, -en nélkül).')}</p>
+  <div class="nums">${NUMS.map((w,i)=>`<div class="nm" role="button" tabindex="0" data-a="say" data-v="${w}"><b>${i+1}</b><span>${w}</span></div>`).join('')}</div></div>`;
+ const read=`<div class="act"><span class="tag r">${L('Čítaj a vyber','Olvasd és válassz')}</span><span class="pts">${ptsOf(TASKS.p.slice(0,3))}/3 b</span>
+  <h3>${L('Koľko to stojí?','Mennyibe kerül?')}</h3><p class="hint">${L('Ceny v úlohách sú vymyslené.','A feladatokban szereplő árak kitaláltak.')}</p>
+  ${PREAD.map((q,i)=>{const id='pa'+i;return `<div class="riddle"><span class="num">${i+1}</span> <span class="tagp">${esc(q.de)}</span>${optList(id,q.o,q.ok)}</div>`}).join('')}</div>`;
+ const lis=`<div class="act"><span class="tag y">${L('Počúvaj','Hallgasd')}</span><span class="pts">${ptsOf(TASKS.p.slice(3,6))}/3 b</span>
+  <h3>${L('Vypočuj si cenu a vyber','Hallgasd meg az árat és válassz')}</h3><p class="hint">${L('Použi slúchadlá. Ak zvuk nefunguje, ťukni na „Nemám zvuk“.','Használj fülhallgatót. Ha nincs hang, koppints a „Nincs hangom” gombra.')}</p>
+  ${PLIS.map((q,i)=>{const id='pb'+i,show=S.a[id]||S.txt[id];return `<div class="riddle"><span class="num">${i+1}</span> <button class="listen" data-a="say" data-v="${esc(q.de)}">${PIC.speaker()} Anhören</button>
+   ${show?`<span class="de" style="margin-top:6px">${esc(q.de)}</span>`:`<button class="lnk" data-a="txt" data-v="${id}">${L('Nemám zvuk – ukáž text','Nincs hangom – mutasd a szöveget')}</button>`}${optList(id,q.o,q.ok)}</div>`}).join('')}</div>`;
+ const dlg=`<div class="act"><span class="tag g">${L('Dialóg 2 – pre šikovných','2. párbeszéd – ügyeseknek')}</span><span class="pts">${ptsOf(TASKS.p.slice(6))}/${GAPS2.length} b</span>
+  <h3>${L('Kupuješ gaštany a medovníkové srdce. Doplň slová.','Gesztenyét és mézeskalács szívet veszel. Egészítsd ki a szavakat.')}</h3>
+  <div class="buy">${PIC.maroni()} die Maroni + ${PIC.lebkuchen()} das Lebkuchenherz</div>
+  <p class="hint">V = Verkäufer (${L('predavač','eladó')}) · D = du (${L('ty','te')}) · ${L('Teraz sú 4 možnosti a preklad uvidíš až na konci riadku.','Most 4 lehetőség van, a fordítást csak a sor végén látod.')}</p>
+  ${dlgHTML(DLG2,'h')}</div>`;
+ return `<section class="card st">${stHead('p')}<div class="st-body">${nums}${read}${lis}${dlg}${nextSt('p')}</div></section>`;
 }
 /* ===== Stanica 4 (test, výsledok), mini hra, panel učiteľa, init ===== */
 const FRAMED=(()=>{try{return window.self!==window.top}catch(e){return true}})();
@@ -614,11 +824,11 @@ function renderS4(){
    <div class="btns"><button class="btn" data-a="tnext">${i+1<TEST.length?L('Ďalšia otázka','Következő kérdés'):L('Vyhodnotiť','Kiértékelés')} →</button></div>`:''}
   <p class="hint" style="margin-top:10px">${L('Počíta sa prvý pokus. Odpoveď sa už nedá zmeniť.','Az első próbálkozás számít. A választ már nem lehet megváltoztatni.')}</p></div>`;
  }else{
-  const r=result(),g=gradeOf(r.pct);const miss=['s1','s2','s3'].filter(s=>!stAnswered(s));
+  const r=result(),g=gradeOf(r.pct);const miss=ST_ORDER.filter(s=>!stAnswered(s));
   h+=`<div class="act"><span class="tag g">${L('Výsledok','Eredmény')}</span>
   <h3>${L('Test je hotový!','Kész a teszt!')} ${r.test[0]}/${r.test[1]}</h3>
   ${TEST.map((q,k)=>`<span class="chip" style="margin:2px;${S.test.ans[k].ok?'':'opacity:.55'}">${k+1} ${S.test.ans[k].ok?'✓':'✗'}</span>`).join('')}
-  ${miss.length?`<div class="fb bad">${L('Pozor: v stanici','Figyelem: az állomás(ok)ban')} ${miss.map(s=>s.slice(1)).join(', ')} ${L('máš nevyplnené úlohy – počítajú sa za 0 b. Vráť sa a dokonči ich.','kitöltetlen feladatok vannak – 0 pontot érnek. Menj vissza és fejezd be őket.')}</div>`:''}
+  ${miss.length?`<div class="fb bad">${L('Pozor: v stanici','Figyelem: az állomás(ok)ban')} ${miss.map(s=>STATIONS.find(x=>x.id===s).no).join(', ')} ${L('máš nevyplnené úlohy – počítajú sa za 0 b. Vráť sa a dokonči ich.','kitöltetlen feladatok vannak – 0 pontot érnek. Menj vissza és fejezd be őket.')}</div>`:''}
   <div class="form"><label class="f">${L('Meno a priezvisko','Név')}<input type="text" data-in="name" value="${esc(S.name)}" autocomplete="name" maxlength="40"></label>
    <label class="f">${L('Trieda','Osztály')}<select data-in="cls"><option value="">–</option>${['II.A','II.B','II.C'].map(c=>`<option ${S.cls===c?'selected':''}>${c}</option>`).join('')}</select></label></div>
   <div class="sum"><div>${L('Úlohy','Feladatok')}<b>${r.tasks[0]}/${r.tasks[1]}</b>${r.pTasks} %</div><div>Test<b>${r.test[0]}/${r.test[1]}</b>${r.pTest} %</div>
@@ -630,7 +840,7 @@ function renderS4(){
    <button class="btn alt" data-a="copy" id="cpb" ${S.name.trim()&&S.cls?'':'disabled'}>${L('Kopírovať kód','Kód másolása')}</button></div>
   <div id="codebox"></div>
   <div class="cert" id="cert"><div class="small">${L('Certifikát','Oklevél')} · Wien-Expedition 2026</div><div class="nm" id="certn">${esc(S.name)||'…'}</div>
-   <div>${L('pozná Viedeň a vie si po nemecky kúpiť Kinderpunsch!','ismeri Bécset és németül vesz magának gyerekpuncsot!')}</div><div class="fd" style="margin-top:6px">${rank()} · ${S.xp} XP</div>
+   <div>${L('pozná Viedeň, nájde cestu a vie si po nemecky nakúpiť na trhu!','ismeri Bécset, megtalálja az utat és németül vásárol a vásáron!')}</div><div class="fd" style="margin-top:6px">${rank()} · ${S.xp} XP</div>
    ${FRAMED?`<p class="small muted">${L('Odfoť si ho.','Fotózd le.')}</p>`:`<div class="btns" style="justify-content:center"><button class="btn alt small" data-a="print">${L('Vytlačiť','Nyomtatás')}</button></div>`}</div>
   <h3 style="margin-top:14px">${L('Úloha na exkurziu','Feladat a kirándulásra')}</h3>
   <p>${L('Vo Viedni sa odfoť pri jednom z miest a napíš k fotke po nemecky: ','Bécsben készíts egy fotót az egyik helynél, és írd hozzá németül: ')}<span class="de">Das ist der/die/das … Es ist groß / alt / schön.</span></p>
@@ -645,7 +855,7 @@ const toCode=r=>'WIEN26:'+btoa(unescape(encodeURIComponent(JSON.stringify(r))));
 const fromCode=c=>JSON.parse(decodeURIComponent(escape(atob(c.trim().replace(/^WIEN26:/,'')))));
 
 /* --- mini hra --- */
-const POOL=[...PLACES.map(p=>({k:p.pic,de:p.name})),...VOC.map(v=>({k:v.id,de:v.de}))];
+const POOL=[...PLACES.map(p=>({k:p.pic,de:p.name})),...VOC.map(v=>({k:v.id,de:v.de})),...FACTS.map(f=>({k:f.id,de:f.name}))];
 const G={run:false,t:45,score:0,cur:null,lock:false,last:null};
 function gNew(){let c;do{c=POOL[Math.floor(Math.random()*POOL.length)]}while(G.last&&c.k===G.last&&POOL.length>1);G.last=c.k;
  const others=POOL.filter(p=>p.k!==c.k).sort(()=>Math.random()-.5).slice(0,3);G.cur={ok:c,opts:[c,...others].sort(()=>Math.random()-.5)};G.lock=false;}
@@ -668,35 +878,44 @@ function renderS5(){
 let RES=[];try{RES=JSON.parse(localStorage.getItem(SKEY+'_res')||'[]')}catch(e){}
 let tpClear=false;
 function keyHTML(){
- const ab=(id)=>'';
+ const row=(a,b,c)=>`<tr><td>${a}</td><td>${b}</td><td>${c}</td></tr>`;
  return `<table><tr><th>Časť</th><th>Správne odpovede</th><th>Body</th></tr>
- <tr><td>1 · Detektív obrázkov</td><td>1 die Hofburg · 2 das Rathaus · 3 der Stephansdom · 4 das Naturhistorische Museum</td><td>4</td></tr>
- <tr><td>2 · Spájanie</td><td>${MATCH.map(m=>m[0]+' – '+m[1][0]+' / '+m[1][1]).join(' · ')}</td><td>6</td></tr>
- <tr><td>2 · Richtig/falsch</td><td>${RF.map((r,i)=>(i+1)+' '+(r.ok?'richtig':'falsch')).join(' · ')}</td><td>4</td></tr>
- <tr><td>3 · Was ist das?</td><td>1 der Kinderpunsch · 2 das Lebkuchenherz · 3 der Christbaum · 4 die Maroni</td><td>4</td></tr>
- <tr><td>3 · Dialóg</td><td>${GAPS.map(g=>g.ok).join(' · ')}</td><td>5</td></tr>
- <tr><td>4 · Test</td><td>${TEST.map((q,i)=>(i+1)+' '+tr(q.o[q.a])).join(' · ')}</td><td>8</td></tr></table>`;
+ ${row('1 · Detektív obrázkov','1 die Hofburg · 2 das Rathaus · 3 der Stephansdom · 4 das Naturhistorische Museum',4)}
+ ${row('2 · Spájanie',MATCH.map(m=>m[0]+' – '+m[1][0]+' / '+m[1][1]).join(' · '),6)}
+ ${row('2 · Richtig/falsch',RF.map((r,i)=>(i+1)+' '+(r.ok?'richtig':'falsch')).join(' · '),4)}
+ ${row('3 · Wer bin ich?',WER.map((q,i)=>(i+1)+' '+q.ok).join(' · '),WER.length)}
+ ${row('4 · Šípky','1 rechts · 2 geradeaus · 3 links',3)}
+ ${row('4 · Cesta podľa plánu',ROUTE.map((r,i)=>(i+1)+' '+r.ok).join(' · ')+' · 6 '+ASK.ok,ROUTE.length+1)}
+ ${row('5 · Was ist das?','1 der Kinderpunsch · 2 das Lebkuchenherz · 3 der Christbaum · 4 die Maroni',4)}
+ ${row('5 · Dialóg 1',GAPS.map(g=>g.ok).join(' · '),GAPS.length)}
+ ${row('6 · Čítanie cien',PREAD.map((q,i)=>(i+1)+' '+q.ok).join(' · '),3)}
+ ${row('6 · Počúvanie cien',PLIS.map((q,i)=>(i+1)+' '+q.ok+' ('+q.de+')').join(' · '),3)}
+ ${row('6 · Dialóg 2',GAPS2.map(g=>g.ok).join(' · '),GAPS2.length)}
+ ${row('7 · Test',TEST.map((q,i)=>(i+1)+' '+tr(q.o[q.a])).join(' · '),TEST.length)}</table>`;
 }
 function resTable(){
  if(!RES.length)return `<p class="muted">Zatiaľ nie sú načítané žiadne výsledky.</p>`;
  const rows=RES.slice().sort((a,b)=>(a.cls+a.name).localeCompare(b.cls+b.name,'sk'));
- return `<div class="tbl"><table><tr><th>Meno</th><th>Trieda</th><th>Aktívny čas</th><th>St. 1</th><th>St. 2</th><th>St. 3</th><th>Úlohy</th><th>Test</th><th>Spolu</th><th>Známka</th><th>Kontrola</th></tr>
- ${rows.map(r=>{const v=verify(r);return `<tr><td>${esc(r.name)}</td><td>${esc(r.cls)}</td><td>${fmtT(r.active)}</td><td>${r.s1.join('/')}</td><td>${r.s2.join('/')}</td><td>${r.s3.join('/')}</td><td>${r.tasks.join('/')} (${r.pTasks} %)</td><td>${r.test.join('/')} (${r.pTest} %)</td><td><b>${r.pct} %</b></td><td><b>${r.grade}</b></td><td class="${v==='ok'?'okc':'badc'}">${v==='ok'?'OK':v==='mod'?'upravený':'iná hodina'}</td></tr>`}).join('')}</table></div>
+ return `<div class="tbl"><table><tr><th>Meno</th><th>Trieda</th><th>Aktívny čas</th>${ST_ORDER.map(k=>`<th>St. ${STATIONS.find(x=>x.id===k).no}</th>`).join('')}<th>Úlohy</th><th>Test</th><th>Spolu</th><th>Známka</th><th>Kontrola</th></tr>
+ ${rows.map(r=>{const v=verify(r);return `<tr><td>${esc(r.name)}</td><td>${esc(r.cls)}</td><td>${fmtT(r.active)}</td>${ST_ORDER.map(k=>`<td>${(r[k]||['–','–']).join('/')}</td>`).join('')}<td>${r.tasks.join('/')} (${r.pTasks} %)</td><td>${r.test.join('/')} (${r.pTest} %)</td><td><b>${r.pct} %</b></td><td><b>${r.grade}</b></td><td class="${v==='ok'?'okc':'badc'}">${v==='ok'?'OK':v==='mod'?'upravený':'iná hodina'}</td></tr>`}).join('')}</table></div>
  <p class="small muted">Priemer: ${(RES.reduce((s,r)=>s+r.grade,0)/RES.length).toFixed(2)} · počet: ${RES.length}</p>`;
 }
 function renderTP(){
  const tp=document.getElementById('tp');
  tp.innerHTML=`<div class="tp-h"><h2 style="flex:1">Pre učiteľa · ${esc(LESSON_NAME)}</h2><button class="btn alt small" data-a="tpclose">Zavrieť ✕</button></div><div class="tp-b">
- <section><h3>Cieľ a zaradenie</h3><p>Krátka (15 – 20 min) príprava na exkurziu do Viedne pre skupinu A1.1 (Momente A1.1). Žiaci pracujú na vlastnom mobile. Krajinovedné slová (die Hofburg, der Christkindlmarkt …) sú navyše k lekcii – učia sa ich receptívne. Precvičuje sa: podstatné mená s členom der/die/das (farby ako v Momente), pozdravy (Grüß Gott, Servus, Tschüss), bitte/danke, čísla do 20 pri cene, veta <i>Das ist …</i> – overte, či zodpovedá lekcii, ktorú práve preberáte.</p></section>
- <section><h3>Priebeh (18 min + hra)</h3><table><tr><th>Čas</th><th>Časť</th><th>Čo robí učiteľ</th></tr>
- <tr><td>0 – 2</td><td>Úvod, mapa trasy</td><td>Žiaci otvoria odkaz, zvolia SK/HU. Ukážte trasu: Bus → Hofburg → NHM → Rathausplatz.</td></tr>
- <tr><td>2 – 7</td><td>1 · Wien entdecken</td><td>Tip v obálke, 4 karty, detektív obrázkov. Spýtajte sa: <i>Wie hoch ist der Stephansdom?</i></td></tr>
- <tr><td>7 – 11</td><td>2 · Wörter</td><td>Spájanie (pripomeňte farby členov), richtig/falsch.</td></tr>
- <tr><td>11 – 15</td><td>3 · Christkindlmarkt</td><td>Slová so zvukom (slúchadlá), dialóg. Dvaja žiaci môžu dialóg zahrať.</td></tr>
- <tr><td>15 – 20</td><td>4 · Test a odovzdanie</td><td>8 otázok, meno, trieda, stiahnutie súboru → EduPage.</td></tr>
+ <section><h3>Cieľ a zaradenie</h3><p>Príprava (20 – 25 min) na exkurziu do Viedne pre skupinu A1.1 (Momente A1.1). Žiaci pracujú na vlastnom mobile. Krajinovedné slová (die Hofburg, der Christkindlmarkt …) sú navyše k lekcii – učia sa ich receptívne. Precvičuje sa: podstatné mená s členom der/die/das (farby ako v Momente), pozdravy (Grüß Gott, Servus, Tschüss), bitte/danke, čísla do 20 a ceny, smery links/rechts/geradeaus, veta <i>Das ist …</i> – overte, či zodpovedá lekcii, ktorú práve preberáte.</p></section>
+ <section><h3>Priebeh (≈ 23 min + hra)</h3><table><tr><th>Čas</th><th>Časť</th><th>Čo robí učiteľ</th></tr>
+ <tr><td>0 – 1</td><td>Úvod, mapa trasy</td><td>Žiaci otvoria odkaz, zvolia SK/HU. Ukážte trasu: Bus → Hofburg → NHM → Rathausplatz.</td></tr>
+ <tr><td>1 – 4</td><td>1 · Wien entdecken</td><td>Tip v obálke, 4 karty, detektív obrázkov. <i>Wie hoch ist der Stephansdom?</i></td></tr>
+ <tr><td>4 – 7</td><td>2 · Wörter</td><td>Spájanie (farby členov), richtig/falsch.</td></tr>
+ <tr><td>7 – 10</td><td>3 · Wien-Wissen</td><td>6 kariet (Riesenrad, Schönbrunn, Sachertorte, Mozarthaus, Donau, Melange) a hádanky <i>Wer bin ich?</i> Rýchlejší môžu vymyslieť vlastnú hádanku pre spolužiaka.</td></tr>
+ <tr><td>10 – 13</td><td>4 · Wo ist …?</td><td>links/rechts/geradeaus, cesta podľa zjednodušeného plánu. Na konci hodiny sa dá zahrať naživo v triede („Geh geradeaus und dann links!“).</td></tr>
+ <tr><td>13 – 16</td><td>5 · Christkindlmarkt</td><td>Slová so zvukom, dialóg 1.</td></tr>
+ <tr><td>16 – 19</td><td>6 · Zahlen und Preise</td><td>Čísla 1 – 20 (pozor na 16, 17 a -zehn/-zig), čítanie a počúvanie cien, ťažší dialóg 2 so 4 možnosťami.</td></tr>
+ <tr><td>19 – 23</td><td>7 · Test a odovzdanie</td><td>${TEST.length} otázok, meno, trieda, stiahnutie súboru → EduPage.</td></tr>
  <tr><td>rýchli / doma</td><td>★ Wien-Blitz</td><td>Hra na 45 s, len XP.</td></tr></table></section>
  <section><h3>Kľúč správnych odpovedí</h3>${keyHTML()}</section>
- <section><h3>Hodnotenie</h3><p>Úlohy v staniciach 1 – 3: 23 b (počíta sa prvý pokus) = 50 %. Test: 8 otázok (prvý pokus) = 50 %. Stupnica ako pri slovíčkach: <b>1</b> ≥ 90 % · <b>2</b> ≥ 70 % · <b>3</b> ≥ 50 % · <b>4</b> ≥ 35 % · <b>5</b> &lt; 35 %. Aktívny čas (stránka viditeľná, žiak za poslednú minútu klikal/písal/posúval) je len informatívny – pomôže odhaliť, či niekto test len „preklikal“. Mini hra a XP sa do známky nepočítajú.</p></section>
+ <section><h3>Hodnotenie</h3><p>Úlohy v staniciach 1 – 6: ${TASK_MAX} b (počíta sa prvý pokus) = 50 %. Test: ${TEST.length} otázok (prvý pokus) = 50 %. Stupnica ako pri slovíčkach: <b>1</b> ≥ 90 % · <b>2</b> ≥ 70 % · <b>3</b> ≥ 50 % · <b>4</b> ≥ 35 % · <b>5</b> &lt; 35 %. Aktívny čas (stránka viditeľná, žiak za poslednú minútu klikal/písal/posúval) je len informatívny – pomôže odhaliť, či niekto test len „preklikal“. Mini hra a XP sa do známky nepočítajú.</p></section>
  <section><h3>Výsledky triedy</h3>
  <p class="small">Žiaci odovzdajú súbor <span class="mono">wien26_IIC_Meno.json</span> (napr. ako odpoveď na úlohu v EduPage) alebo kód začínajúci <span class="mono">WIEN26:</span>. Načítajte viac súborov naraz alebo vložte kódy (každý na nový riadok).${FRAMED?' <b>V náhľade v Claude sa súbory nedajú sťahovať – na spracovanie výsledkov otvorte učiteľský súbor HTML.</b>':''}</p>
  <div class="btns"><label class="btn alt small">Načítať súbory .json<input type="file" accept=".json,application/json" multiple data-in="files" style="display:none"></label></div>
@@ -706,7 +925,8 @@ function renderTP(){
  <section><h3>Tipy</h3><ul>
  <li>Žiacka verzia nemá tlačidlo „Pre učiteľa“. Panel otvoríte <b>5 rýchlymi ťuknutiami na logo</b> vľavo hore alebo adresou končiacou <span class="mono">#ucitel</span>.</li>
  <li>Postup sa ukladá len v prehliadači žiaka. Keď si žiak zatvorí stránku, po otvorení pokračuje tam, kde skončil.</li>
- <li>Bez slúchadiel bude v triede hluk – tlačidlo Anhören (reproduktor) je nepovinné.</li>
+ <li>Bez slúchadiel bude v triede hluk – tlačidlo Anhören (reproduktor) je nepovinné. Pri počúvaní cien (stanica 6) môže žiak bez zvuku ťuknúť na „Nemám zvuk – ukáž text“; úloha sa potom stáva čítaním.</li>
+ <li>Verzia 2 (rozšírená) ukladá postup pod novým kľúčom – žiak, ktorý robil prvú verziu, začína odznova.</li>
  <li>Kto nemá mobil, pracuje vo dvojici; súbor potom odovzdá každý pod svojím menom až po vlastnom teste.</li></ul>
  <div class="btns"><button class="btn small alt" data-a="board">${S.board?'Vypnúť':'Zapnúť'} režim tabule (väčšie písmo)</button>
  ${tpClear?`<button class="btn small" data-a="reset2">Naozaj vymazať postup v tomto prehliadači</button><button class="btn small alt" data-a="reset0">Nie</button>`:`<button class="btn small alt" data-a="reset1">Vymazať postup…</button>`}</div></section>
@@ -714,15 +934,22 @@ function renderTP(){
  <li>wien.info – Stephansdom (136 m, 343 schodov, severná veža 68 m), Rathaus (1872 – 1883, veža ≈ 98 m), Weihnachtsmärkte 2026</li>
  <li>austria.info – Hofburg (sídlo spolkového prezidenta, Sisi múzeum, Španielska jazdecká škola)</li>
  <li>nhm-wien.ac.at, wien.info – Naturhistorisches Museum (otvorené 1889, ≈ 30 mil. predmetov, Venuša z Willendorfu)</li>
- <li>news.at, wien.orf.at – Christkindlmarkt Rathausplatz 13. 11. – 26. 12. 2026, denne 10 – 22 h, 97 stánkov, strom 31 m</li></ul></section>
+ <li>news.at, wien.orf.at – Christkindlmarkt Rathausplatz 13. 11. – 26. 12. 2026, denne 10 – 22 h, 97 stánkov, strom 31 m</li>
+ <li>austria.info, wien.info – Riesenrad (otvorené 1897, 64,75 m, 15 kabínok)</li>
+ <li>austria.info – Schloss Schönbrunn (UNESCO 1996, Tiergarten 1752 – najstaršia zoo na svete); austria-forum.org – 1441 miestností</li>
+ <li>bmluk.gv.at (Ministerstvo poľnohospodárstva AT, Tradičné potraviny) – Sachertorte 1832, 16-ročný Franz Sacher, marhuľový lekvár</li>
+ <li>mozarthausvienna.at, wien.info – Mozarthaus, Domgasse 5, 1784 – 1787, Figarova svadba; vo Viedni 1781 – 1791</li>
+ <li>austria.info, planet-wissen.de – Donau ≈ 2850 km, 10 krajín</li>
+ <li>austria.info, wien.info – Wiener Kaffeehauskultur, nehmotné kultúrne dedičstvo UNESCO 2011; Melange</li>
+ <li>Ceny v stanici 6 sú vymyslené (ilustračné).</li></ul></section>
  </div>`;
 }
 function openTP(){renderTP();const d=document.getElementById('tp');if(!d.open){try{d.showModal()}catch(e){d.setAttribute('open','')}}}
 function addRes(list){let n=0;list.forEach(r=>{if(!r||!r.lesson)return;const i=RES.findIndex(x=>x.name===r.name&&x.cls===r.cls);if(i>=0)RES[i]=r;else RES.push(r);n++});
  try{localStorage.setItem(SKEY+'_res',JSON.stringify(RES))}catch(e){}renderTP();toast(`Načítané: ${n}`);}
-function csv(){const H=['Meno','Trieda','Dátum','Aktívny čas','Stanica 1','Stanica 2','Stanica 3','Úlohy b','Úlohy %','Test b','Test %','Spolu %','Známka','Kontrola'];
+function csv(){const H=['Meno','Trieda','Dátum','Aktívny čas',...ST_ORDER.map(k=>'Stanica '+STATIONS.find(x=>x.id===k).no),'Úlohy b','Úlohy %','Test b','Test %','Spolu %','Známka','Kontrola'];
  const q=v=>'"'+String(v).replace(/"/g,'""')+'"';
- const rows=RES.map(r=>[r.name,r.cls,r.date,fmtT(r.active),r.s1.join('/'),r.s2.join('/'),r.s3.join('/'),r.tasks[0],r.pTasks,r.test[0],r.pTest,r.pct,r.grade,verify(r)==='ok'?'OK':'upravený'].map(q).join(';'));
+ const rows=RES.map(r=>[r.name,r.cls,r.date,fmtT(r.active),...ST_ORDER.map(k=>(r[k]||['',''])[0]+'/'+(r[k]||['',''])[1]),r.tasks[0],r.pTasks,r.test[0],r.pTest,r.pct,r.grade,verify(r)==='ok'?'OK':'upravený'].map(q).join(';'));
  download('wien26_vysledky.csv','﻿'+[H.map(q).join(';'),...rows].join('\r\n'),'text/csv;charset=utf-8');}
 
 /* --- render a udalosti --- */
@@ -730,7 +957,7 @@ function render(){
  const ae=document.activeElement;const fk=ae&&ae.dataset&&ae.dataset.a?`[data-a="${ae.dataset.a}"]${ae.dataset.v!=null?`[data-v="${CSS.escape(ae.dataset.v)}"]`:''}${ae.dataset.id?`[data-id="${ae.dataset.id}"]`:''}`:null;
  document.documentElement.lang=S.lang?'hu':'sk';document.body.classList.toggle('board',!!S.board);
  renderHeader();
- const v={intro:renderIntro,s1:renderS1,s2:renderS2,s3:renderS3,s4:renderS4,s5:renderS5}[S.open]||renderIntro;
+ const v={intro:renderIntro,s1:renderS1,s2:renderS2,w:renderW,o:renderO,s3:renderS3,p:renderP,s4:renderS4,s5:renderS5}[S.open]||renderIntro;
  document.getElementById('app').innerHTML=v();
  document.getElementById('foot').innerHTML=`Nemecký jazyk · A1.1 · ${L('Exkurzia Viedeň','Bécsi kirándulás')} 2026 · © Miroslav Lajgút<br>${L('Ilustrácie sú štylizované kresby.','Az illusztrációk stilizált rajzok.')}`;
  if(fk){const el=document.querySelector(fk);if(el&&ae.matches(':focus-visible'))el.focus({preventScroll:true});}
@@ -749,10 +976,18 @@ document.addEventListener('click',e=>{
  case 'go':if(G.run)G.run=false;S.open=v;save();render();scrollTo({top:0,behavior:'instant'});return;
  case 'pin':S.note=v;break;
  case 'say':speak(v);return;
+ case 'txt':S.txt[v]=1;break;
  case 'hyp':if(!S.hyp)S.hyp=v;break;
  case 'flip':S.flip[v]=S.flip[v]?0:1;if(v==='steffl'&&S.flip[v]&&S.hyp&&!S.hypR){S.hypR=1;if(S.hyp==='136 m')addXP(5);}break;
  case 'ans':{const id=el.dataset.id;let ok;
   if(id.startsWith('id'))ok=ID_ITEMS[+id.slice(2)].ok===v;
+  else if(id.startsWith('qb'))ok=WER[+id.slice(2)].ok===v;
+  else if(id.startsWith('od'))ok=ARROWS[+id.slice(2)]===v;
+  else if(id.startsWith('or'))ok=ROUTE[+id.slice(2)].ok===v;
+  else if(id==='ask')ok=ASK.ok===v;
+  else if(id.startsWith('pa'))ok=PREAD[+id.slice(2)].ok===v;
+  else if(id.startsWith('pb'))ok=PLIS[+id.slice(2)].ok===v;
+  else if(id.startsWith('h'))ok=GAPS2.find(g=>g.id===id).ok===v;
   else if(id.startsWith('w'))ok=VOC.find(x=>x.id===WHAT[+id.slice(1)].id).de===v;
   else ok=GAPS.find(g=>g.id===id).ok===v;
   answer(id,v,ok);break;}
