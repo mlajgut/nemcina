@@ -16,7 +16,7 @@ Súbor interaktívnych vyučovacích hodín nemeckého jazyka pre gymnázium. Ka
 
 | # | Hodina | Obsah |
 |---|---|---|
-| 1 | [Servus, Wien! – exkurzia do Viedne](https://mlajgut.github.io/nemcina/hodiny/ii-wien-exkurzia.html) | Príprava na exkurziu (A1.1): pamiatky Viedne, slovíčka a vety, vianočné trhy, test a mini hra |
+| 1 | [Servus, Wien! – exkurzia do Viedne](https://mlajgut.github.io/nemcina/hodiny/ii-wien-exkurzia.html) | Príprava na exkurziu (A1.1): pamiatky a zaujímavosti Viedne, orientácia v meste (links/rechts/geradeaus), čísla a ceny do 20 €, dva rozhovory na vianočných trhoch, test a mini hra |
 
 ## Ako hodiny fungujú
 
