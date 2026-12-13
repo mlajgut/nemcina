@@ -9,6 +9,8 @@ Súbor interaktívnych vyučovacích hodín nemeckého jazyka pre gymnázium. Ka
 | Trieda | Forma štúdia | Jazyk pokynov |
 |---|---|---|
 | 2. ročník (II.A, II.B, II.C) | štvorročné gymnázium | slovenčina / maďarčina (prepínač v hodine) |
+| IV.E | obchodná akadémia | slovenčina / maďarčina (prepínač v hodine) |
+| Kvarta | osemročné gymnázium | slovenčina / maďarčina (prepínač v hodine) |
 
 ## Hodiny
 
@@ -18,11 +20,17 @@ Súbor interaktívnych vyučovacích hodín nemeckého jazyka pre gymnázium. Ka
 |---|---|---|
 | 1 | [Servus, Wien! – exkurzia do Viedne](https://mlajgut.github.io/nemcina/hodiny/ii-wien-exkurzia.html) | Príprava na exkurziu (A1.1): pamiatky a zaujímavosti Viedne, orientácia v meste (links/rechts/geradeaus), čísla a ceny do 20 €, dva rozhovory na vianočných trhoch, test a mini hra |
 
+### Všetky skupiny
+
+| # | Hodina | Obsah |
+|---|---|---|
+| 1 | [Weihnachten und Neujahr](https://mlajgut.github.io/nemcina/hodiny/weihnachten-neujahr.html) | Vianoce a Nový rok (A1): slovná zásoba s výslovnosťou, tradície na Slovensku, v Nemecku a Rakúsku, piesne Stille Nacht a Leise rieselt der Schnee, vianočný list, test a mini hra; vstup s kódom hodiny, meno, trieda a PIN |
+
 ## Ako hodiny fungujú
 
 - Hodina sa otvorí kliknutím na odkaz – netreba nič inštalovať ani sa registrovať.
-- Postup žiaka (splnené úlohy, body) sa ukladá **len v jeho prehliadači** (localStorage).
-- Hodiny **nezbierajú ani neodosielajú** odpovede žiakov na žiadny server.
+- Postup žiaka (splnené úlohy, body) sa ukladá v jeho prehliadači (localStorage).
+- Väčšina hodín nezbiera ani neodosiela odpovede žiakov. Hodiny s prihlásením (meno, trieda a PIN, napr. *Weihnachten und Neujahr*) posielajú postup, výsledok a písomné odpovede do školskej Google tabuľky vyučujúceho, aby žiak mohol pokračovať aj doma. Iné údaje sa nezbierajú. PIN sa v tabuľke ukladá len ako odtlačok.
 - Zverejnené sú žiacke verzie hodín; učiteľské verzie s metodickými poznámkami a učiteľským panelom nie sú súčasťou repozitára.
 
 ## Štruktúra repozitára

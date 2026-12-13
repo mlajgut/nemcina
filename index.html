@@ -67,7 +67,7 @@
   .sec-head{display:flex;align-items:center;gap:14px;margin-bottom:4px;flex-wrap:wrap}
   h2{font-family:var(--fh);font-weight:700;font-size:1.75rem;letter-spacing:-.02em;margin:0}
   .badge{font-size:.78rem;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--bs);color:var(--bc)}
-  .sek{--bs:var(--teal-s);--bc:var(--teal)} .iic{--bs:var(--blue-s);--bc:var(--blue)}
+  .sek{--bs:var(--teal-s);--bc:var(--teal)} .iic{--bs:var(--blue-s);--bc:var(--blue)} .spol{--bs:var(--coral-s);--bc:var(--coral)}
   .sub{color:var(--mut);margin:4px 0 18px}
 
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
@@ -120,6 +120,7 @@
     <div class="seg" role="group" aria-label="Filter podľa triedy">
       <button type="button" data-f="all" aria-pressed="true">Všetky</button>
       <button type="button" data-f="ii" aria-pressed="false">2. ročník</button>
+      <button type="button" data-f="spol" aria-pressed="false">Všetky skupiny</button>
     </div>
     <div class="count" id="count"></div>
   </div>
@@ -135,12 +136,22 @@
           <div class="foot"><span class="tags"><span class="tag">SK</span><span class="tag">HU</span><span class="tag">TEST</span></span><span class="go">Otvoriť <i>→</i></span></div></a>
       </div>
     </section>
+    <section class="spol" data-g="spol">
+      <div class="sec-head"><h2>Všetky skupiny</h2><span class="badge">II.A · II.B · II.C · IV.E · Kvarta</span></div>
+      <p class="sub">Spoločné hodiny pre všetky skupiny – pokyny SK / HU, vstup s kódom hodiny od učiteľa.</p>
+      <div class="grid">
+        <a class="card c-teal" href="hodiny/weihnachten-neujahr.html">
+          <div class="row"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l6 8h-3l4 6h-3l3 4H5l3-4H5l4-6H6z"/><path d="M12 20v2"/></svg></span><span class="no">01</span></div>
+          <b>Weihnachten und Neujahr</b><p>Vianoce a Nový rok (A1): slovná zásoba s výslovnosťou, tradície na Slovensku, v Nemecku a Rakúsku, piesne, vianočný list, test a mini hra.</p>
+          <div class="foot"><span class="tags"><span class="tag">SK</span><span class="tag">HU</span><span class="tag">TEST</span></span><span class="go">Otvoriť <i>→</i></span></div></a>
+      </div>
+    </section>
   </main>
 
   <footer>
     <div class="fgrid">
       <div><b>Ako pracovať</b><p>Otvor hodinu a postupuj po úlohách. Postup sa ukladá v tvojom prehliadači.</p></div>
-      <div><b>Súkromie</b><p>Hodiny nezbierajú ani neodosielajú odpovede žiakov a nevyžadujú prihlásenie.</p></div>
+      <div><b>Súkromie</b><p>Väčšina hodín nič nezbiera. Hodiny s prihlásením (meno, trieda, PIN) posielajú postup a výsledok len do školskej tabuľky vyučujúceho, aby si mohol pokračovať aj doma.</p></div>
       <div><b>Tvorba</b><p>Pri tvorbe bola použitá umelá inteligencia (Claude, Anthropic); obsah pripravil, upravil a overil autor.</p></div>
     </div>
     <p class="copy">© 2026 Miroslav Lajgút · Gymnázium Ivana Kraska – Ivan Krasko Gimnázium a Obchodná akadémia – Kereskedelmi Akadémia, Rimavská Sobota · Všetky práva vyhradené</p>
