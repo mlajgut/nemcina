@@ -1,0 +1,1967 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Miroslav Lajgút">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Weihnachten und Neujahr – Vianoce a Nový rok</title>
+<meta name="claude:search" content="Interaktívna hodina nemčiny (A1) na dištančné vyučovanie 21. 12. 2026: Vianoce, Advent, Nikolaus, Silvester a Nový rok. Slovná zásoba s výslovnosťou, tradície na Slovensku, v Nemecku a Rakúsku, piesne Stille Nacht a Leise rieselt der Schnee, interaktívny pracovný list, vianočný list, test a odoslanie výsledku do tabuľky učiteľa cez PIN. Dvojjazyčne SK/HU.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=JetBrains+Mono:wght@500;700&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+:root{
+  --desk:#EDF1FA;--paper:#FFFFFF;--paper2:#F5F7FD;--ink:#1E1B3A;--muted:#55527A;--line:#1E1B3A;--hair:#D2D8EC;--soft:#E3E8FA;--shadow:#1E1B3A;
+  --doc:#1F7A4D;--draw:#C2283F;--test:#7E47DB;
+  --sun:#FFC93C;--mint:#2EC4B6;--coral:#FF8A80;--sky:#62D2F3;--lilac:#CDAEF7;--peach:#FFB98F;--lime:#C3E670;--rose:#F8AED3;
+  --on-bright:#1E1B3A;
+  --ok:#11743C;--okbg:#DCF2E4;--bad:#BF2830;--badbg:#FBE3E3;--warn:#8A5700;--warnbg:#FFF0C9;--stamp:#C3233F;
+  --fh:"Fredoka","Trebuchet MS",system-ui,sans-serif;
+  --fb:"Nunito","Segoe UI",system-ui,sans-serif;
+  --fm:"JetBrains Mono",ui-monospace,Consolas,"Courier New",monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --desk:#13122A;--paper:#1E1C3F;--paper2:#191838;--ink:#F0EEFF;--muted:#B6B2DE;--line:#8D86D6;--hair:#35325F;--soft:#2A2756;--shadow:#06050F;
+  --doc:#6EDDA4;--draw:#FF8A9A;--test:#BC9BFF;
+  --ok:#62DE9B;--okbg:#163A29;--bad:#FF8E8E;--badbg:#47192A;--warn:#FFCB6B;--warnbg:#3D2E12;--stamp:#FF7590;color-scheme:dark}}
+:root[data-theme="dark"]{
+  --desk:#13122A;--paper:#1E1C3F;--paper2:#191838;--ink:#F0EEFF;--muted:#B6B2DE;--line:#8D86D6;--hair:#35325F;--soft:#2A2756;--shadow:#06050F;
+  --doc:#6EDDA4;--draw:#FF8A9A;--test:#BC9BFF;
+  --ok:#62DE9B;--okbg:#163A29;--bad:#FF8E8E;--badbg:#47192A;--warn:#FFCB6B;--warnbg:#3D2E12;--stamp:#FF7590;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{font-size:17px;scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 128px)}
+html.board{font-size:20px}
+body{margin:0;background:var(--desk);color:var(--ink);font-family:var(--fb);font-size:1rem;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-family:var(--fh);line-height:1.15;margin:0;text-wrap:balance;font-weight:600}
+p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-radius:8px}
+.i{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.18em}
+.mono{font-family:var(--fm);font-size:.92em}
+kbd{font-family:var(--fh);font-weight:600;font-size:.92em;background:var(--paper);color:var(--ink);border:2px solid var(--line);border-bottom-width:4px;border-radius:7px;padding:0 .45em;white-space:nowrap}
+.wrap{width:100%;max-width:1120px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:60;background:var(--paper);border-bottom:3px solid var(--line)}
+.top-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding-block:9px 6px}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto;min-width:0;border:0;background:none;padding:0;text-align:left;color:var(--ink)}
+.brand svg{width:40px;height:40px;flex:none}
+.brand b{display:block;font-family:var(--fh);font-weight:700;font-size:1.06rem;line-height:1.1}
+.brand small{display:block;font-size:.76rem;font-weight:800;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+.xp{display:flex;align-items:center;gap:8px;border:2px solid var(--line);border-radius:12px;padding:4px 10px 4px 6px;background:var(--paper2);font-weight:800;font-size:.86rem;font-variant-numeric:tabular-nums}
+.xp-rank{font-family:var(--fh);font-weight:600;background:var(--sun);color:var(--on-bright);border-radius:8px;padding:1px 8px;white-space:nowrap}
+.xp-num b{font-family:var(--fh);font-size:1.05rem}
+.xp-bar{width:64px;height:8px;border-radius:99px;background:var(--soft);overflow:hidden;border:1px solid var(--hair)}
+.xp-bar i{display:block;height:100%;width:0;background:var(--mint);transition:width .5s}
+.iconbtn{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--line);background:var(--paper);border-radius:10px;padding:5px 10px;font-weight:800;font-size:.85rem;min-height:36px;color:var(--ink)}
+.iconbtn.sq{width:38px;justify-content:center;padding:0}
+.path{display:flex;gap:6px;overflow-x:auto;padding-block:2px 9px;scrollbar-width:thin}
+.path a{flex:none;display:flex;align-items:center;gap:7px;text-decoration:none;font-weight:800;font-size:.82rem;padding:3px 10px 3px 3px;border:2px solid var(--line);border-radius:10px;background:var(--paper)}
+.path a .n,.plan a .n{display:grid;place-items:center;width:24px;height:24px;border-radius:7px;background:var(--c);color:var(--on-bright);font-family:var(--fh);font-weight:600;font-size:.82rem}
+.path a.done{background:color-mix(in srgb,var(--ok) 12%,var(--paper));border-color:var(--ok)}
+.path a.done .n{background:var(--ok);color:var(--paper)}
+.path a.locked{opacity:.55}
+@media (max-width:640px){.brand .bt{display:none}.xp-bar{display:none}.top-row{gap:6px}}
+/* hero */
+main{padding-block:26px 40px}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px;align-items:center}
+.kicker{display:inline-block;font-weight:800;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.hero h1{font-weight:700;font-size:clamp(2.1rem,6vw,3.6rem);letter-spacing:-.02em}
+.hero .h1b{display:block;font-size:.48em;font-weight:600;letter-spacing:0;margin-top:6px}
+.hero .h1b .a{color:var(--doc)}.hero .h1b .b{color:var(--draw)}
+.story{font-size:1.08rem;max-width:62ch;margin-top:14px}
+.hero-art{width:100%;max-width:420px;height:auto;justify-self:center;overflow:visible}
+.ha-float{animation:float 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.ha-float.f2{animation-delay:-1.6s}.ha-float.f3{animation-delay:-3.2s}
+@keyframes float{50%{transform:translateY(-9px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.team-h{font-family:var(--fh);font-weight:600;font-size:1.05rem;margin:22px 0 10px}
+.team{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.member{display:flex;flex-direction:column;align-items:center;gap:4px;border:2px solid var(--line);border-radius:14px;background:var(--paper);padding:10px 6px 9px;text-align:center;color:var(--ink)}
+.member .ava{width:58px;height:58px}
+.member b{font-family:var(--fh);font-weight:600;font-size:1.02rem}
+.member small{font-size:.76rem;font-weight:800;color:var(--muted);line-height:1.2}
+.member[aria-pressed="true"]{background:color-mix(in srgb,var(--sun) 28%,var(--paper));box-shadow:3px 3px 0 var(--shadow)}
+.bubble{margin-top:12px;border:2px solid var(--line);border-radius:16px;background:var(--paper);padding:12px 14px;display:flex;gap:12px;align-items:flex-start}
+.bubble .ava{width:46px;height:46px;flex:none}
+.bubble q{font-family:var(--fh);font-weight:500;font-size:1.1rem;quotes:"„" "“"}
+.bubble .go{display:inline-flex;align-items:center;gap:6px;margin-top:6px;font-weight:800;font-size:.86rem;color:var(--muted);text-decoration:none;border-bottom:2px dotted var(--hair)}
+.goals{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:26px}
+.panel{border:2px solid var(--line);border-radius:18px;background:var(--paper);padding:16px 18px}
+.panel h3{font-size:1.15rem;margin-bottom:8px}
+.goals ul{margin:0;padding-left:1.2em;display:grid;gap:4px}
+.plan{display:flex;flex-wrap:wrap;gap:6px}
+.plan a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;border:2px solid var(--line);border-radius:10px;padding:3px 9px 3px 3px;font-weight:800;font-size:.84rem;background:var(--paper)}
+.plan a em{font-style:normal;color:var(--muted);font-weight:700}
+.plan-note{font-size:.86rem;color:var(--muted);margin-top:8px}
+.part{display:flex;align-items:center;gap:10px;margin-top:56px;font-family:var(--fh);font-weight:600;font-size:1.05rem;color:var(--muted)}
+.part::after{content:"";flex:1;border-top:3px dotted var(--hair)}
+.part b{color:var(--ink);background:var(--c);border:2px solid var(--line);border-radius:10px;padding:2px 12px;color:var(--on-bright)}
+/* folders */
+.lvl{position:relative;margin-top:62px;background:var(--paper);border:3px solid var(--line);border-radius:0 22px 22px 22px;box-shadow:7px 7px 0 var(--shadow);padding:22px 24px 26px}
+.part+.lvl{margin-top:58px}
+.lvl-tab{position:absolute;left:-3px;bottom:100%;display:flex;align-items:center;gap:9px;background:var(--c);color:var(--on-bright);border:3px solid var(--line);border-bottom:0;border-radius:14px 14px 0 0;padding:5px 16px 4px 6px;font-family:var(--fh);font-weight:600;font-size:1rem;max-width:calc(100% - 120px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lvl-tab .n{display:grid;place-items:center;width:28px;height:28px;border-radius:8px;background:var(--paper);color:var(--ink);border:2px solid var(--line);font-weight:700;flex:none}
+.stamp{position:absolute;right:20px;top:-26px;transform:rotate(-7deg);border:3px solid var(--stamp);color:var(--stamp);background:color-mix(in srgb,var(--paper) 88%,transparent);font-family:var(--fh);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:1rem;padding:2px 12px;border-radius:9px;pointer-events:none}
+.stamp.new{animation:stamp .55s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes stamp{0%{transform:rotate(-7deg) scale(2.4);opacity:0}60%{opacity:1}100%{transform:rotate(-7deg) scale(1)}}
+.lvl-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px 18px;flex-wrap:wrap}
+.lvl-ttl{min-width:0;flex:1 1 420px}
+.lvl-head h2{font-size:clamp(1.45rem,3.4vw,2rem)}
+.lead{color:var(--muted);max-width:70ch;margin-top:8px;font-size:1.02rem}
+.tchip{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--line);background:var(--paper2);border-radius:10px;padding:4px 10px;font-weight:800;font-size:.85rem;font-variant-numeric:tabular-nums}
+.tchip em{font-style:normal;background:var(--c);color:var(--on-bright);border-radius:6px;padding:0 6px;font-size:.76rem;text-transform:uppercase;letter-spacing:.05em}
+.lockmsg{margin-top:14px;padding:12px 14px;border:2px dashed var(--hair);border-radius:14px;font-weight:700;color:var(--muted)}
+/* activities */
+.act{border-top:2px dashed var(--hair);padding-top:20px;margin-top:22px}
+.act-h{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-bottom:6px}
+.act-h h3{font-size:1.22rem}
+.kind{font-size:.72rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;padding:2px 9px;border-radius:99px;background:var(--soft);color:var(--muted)}
+.how{color:var(--muted);font-size:.94rem;margin:0 0 12px;max-width:75ch}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.mt{margin-top:14px}
+.small{font-size:.88rem;color:var(--muted)}
+.wl{border:2px dashed var(--warn);background:var(--warnbg);border-radius:14px;padding:10px 14px;margin:18px 0 0;font-weight:700}
+.wl b{font-family:var(--fh);font-weight:600;margin-right:6px}
+.note{border-left:6px solid var(--sky);background:color-mix(in srgb,var(--sky) 14%,var(--paper));border-radius:0 12px 12px 0;padding:10px 14px;margin:12px 0;max-width:80ch}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;font-family:var(--fh);font-weight:600;font-size:1rem;border:3px solid var(--line);border-radius:12px;padding:7px 16px;background:var(--sun);color:var(--on-bright);box-shadow:3px 3px 0 var(--shadow);transition:transform .08s,box-shadow .08s}
+.btn:active:not(:disabled){transform:translate(3px,3px);box-shadow:0 0 0 var(--shadow)}
+.btn.ghost{background:var(--paper);color:var(--ink)}
+.btn.mint{background:var(--mint)}.btn.sky{background:var(--sky)}.btn.coral{background:var(--coral)}
+.btn.small-b{font-size:.9rem;padding:4px 11px;border-width:2px;box-shadow:2px 2px 0 var(--shadow)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+/* options */
+.opts{display:grid;gap:8px}
+.opts.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.opt{display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:2px solid var(--line);background:var(--paper);border-radius:12px;padding:9px 13px;font-weight:700;color:var(--ink)}
+.opt:hover:not([aria-disabled="true"]){background:var(--paper2)}
+.opt .mk{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:8px;border:2px solid var(--line);font-family:var(--fh);font-weight:600;font-size:.85rem;background:var(--paper2)}
+.opt.ok{background:var(--okbg);border-color:var(--ok)}
+.opt.ok .mk{background:var(--ok);border-color:var(--ok);color:var(--paper)}
+.opt.no{background:var(--badbg);border-color:var(--bad)}
+.opt.no .mk{background:var(--bad);border-color:var(--bad);color:var(--paper)}
+.opt[aria-disabled="true"]{cursor:default}
+.opt[aria-disabled="true"]:not(.ok):not(.no){opacity:.6}
+.fb{margin-top:12px;padding:10px 14px;border-radius:12px;border:2px solid var(--hair);background:var(--paper2);font-weight:600;max-width:80ch}
+.fb.ok{border-color:var(--ok);background:var(--okbg)}
+.fb.no{border-color:var(--bad);background:var(--badbg)}
+.fb.warn{border-color:var(--warn);background:var(--warnbg)}
+.fb b{font-family:var(--fh);font-weight:600}
+.shake{animation:shake .38s}
+@keyframes shake{20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+/* sorting */
+.pool{display:flex;flex-wrap:wrap;gap:8px;min-height:46px}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--line);background:var(--paper);border-radius:12px;padding:6px 12px;font-weight:800;color:var(--ink);font-size:.95rem;text-align:left}
+.chip[aria-pressed="true"]{background:color-mix(in srgb,var(--sun) 35%,var(--paper));box-shadow:3px 3px 0 var(--shadow);transform:translate(-1px,-1px)}
+.chip.placed{border-color:var(--ok);cursor:default;font-size:.86rem;padding:3px 10px}
+.chip.missed{border-color:var(--warn)}
+.zones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.zone{display:flex;flex-direction:column;align-items:stretch;gap:8px;text-align:left;border:3px dashed var(--zc,var(--line));border-radius:16px;padding:12px;min-height:120px;background:color-mix(in srgb,var(--zc,var(--soft)) 7%,var(--paper));color:var(--ink)}
+.zone.armed{border-style:solid;box-shadow:0 0 0 4px color-mix(in srgb,var(--zc,var(--sun)) 25%,transparent)}
+.zone h4{font-size:1.05rem}
+.zone .in{display:flex;flex-wrap:wrap;gap:6px}
+/* word window */
+.win{border:3px solid var(--line);border-radius:14px;overflow:hidden;background:var(--paper);max-width:640px}
+.win svg{display:block;width:100%;height:auto}
+.wsv .fr{fill:var(--paper);stroke:var(--line);stroke-width:2}
+.wsv .t1{fill:var(--doc)}.wsv .t2{fill:color-mix(in srgb,var(--doc) 12%,var(--paper))}
+.wsv .ln{stroke:var(--hair);stroke-width:5;stroke-linecap:round}
+.wsv .tx{fill:var(--ink);font:700 12px var(--fb)}.wsv .txw{fill:#fff;font:700 12px var(--fb)}
+.wsv .pg{fill:#fff;stroke:var(--hair);stroke-width:2}
+.wsv .bg{fill:var(--paper2)}
+.wsv .ic{fill:var(--soft);stroke:var(--hair)}
+.wsv .num circle{fill:var(--sun);stroke:var(--line);stroke-width:2}.wsv .num text{fill:var(--on-bright);font:700 14px var(--fh);text-anchor:middle}
+.labels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;margin-top:12px;max-width:640px}
+.lab{display:flex;align-items:center;gap:8px}
+.lab .no{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--sun);border:2px solid var(--line);font-family:var(--fh);font-weight:700;flex:none;color:var(--on-bright)}
+.lab select{flex:1;min-width:0;border:2px solid var(--line);border-radius:10px;padding:5px 8px;background:var(--paper);font-weight:700}
+.lab select.ok{border-color:var(--ok);background:var(--okbg)}.lab select.no{border-color:var(--bad);background:var(--badbg)}
+/* quiz rows */
+.qrow{border:2px solid var(--hair);border-radius:14px;padding:12px 14px;margin-top:10px;background:var(--paper2)}
+.qrow .q{font-weight:800;margin-bottom:8px}
+.pair{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:center;margin-top:8px}
+.pair select{border:2px solid var(--line);border-radius:10px;padding:5px 8px;background:var(--paper);font-weight:700;min-width:0;width:100%}
+.pair select.ok{border-color:var(--ok);background:var(--okbg)}.pair select.no{border-color:var(--bad);background:var(--badbg)}
+/* test */
+.tcard{border:3px solid var(--line);border-radius:18px;padding:16px 18px;background:var(--paper2);max-width:760px}
+.tprog{display:flex;gap:5px;margin-bottom:12px}
+.tprog i{flex:1;height:8px;border-radius:99px;background:var(--soft)}
+.tprog i.ok{background:var(--ok)}.tprog i.no{background:var(--bad)}.tprog i.cur{background:var(--sun)}
+.ttop{font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.tq{font-family:var(--fh);font-size:1.25rem;font-weight:500;margin:6px 0 12px}
+.grade{display:inline-block;font-family:var(--fh);font-weight:700;font-size:1.4rem;border:3px solid var(--line);border-radius:12px;padding:2px 14px;background:var(--sun);color:var(--on-bright)}
+.topics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}
+.topics div{border:2px solid var(--hair);border-radius:12px;padding:8px;text-align:center;font-weight:800;font-size:.85rem;background:var(--paper)}
+.topics b{display:block;font-family:var(--fh);font-size:1.2rem}
+/* envelope */
+.env{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;max-width:620px}
+.sealed{display:flex;align-items:center;gap:10px;border:2px dashed var(--line);border-radius:14px;padding:10px 14px;background:var(--paper2);font-weight:800;max-width:620px}
+/* zoom */
+.zoomwrap{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:16px;align-items:center}
+.zoombox{width:100%;aspect-ratio:1;border:3px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.zoombox svg{width:100%;height:100%;display:block}
+input[type=range]{width:100%;accent-color:var(--draw)}
+/* tools */
+.tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.tool{display:flex;flex-direction:column;align-items:center;gap:4px;border:2px solid var(--line);border-radius:12px;background:var(--paper);padding:8px 4px;font-weight:800;font-size:.85rem;color:var(--ink);text-align:center}
+.tool svg{width:30px;height:30px;color:var(--draw);fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tool.ok{background:var(--okbg);border-color:var(--ok)}.tool.no{background:var(--badbg);border-color:var(--bad)}
+.tool[aria-disabled="true"]{cursor:default}
+.taskbox{border:3px solid var(--line);border-radius:14px;padding:10px 14px;background:color-mix(in srgb,var(--draw) 10%,var(--paper));font-family:var(--fh);font-size:1.15rem;margin-bottom:10px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+/* logo builder */
+.builder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,260px);gap:18px;align-items:start}
+.bgrp{margin-bottom:10px}
+.bgrp h4{font-size:.95rem;margin-bottom:6px}
+.bgrp .row{gap:6px}
+.pick{border:2px solid var(--line);border-radius:10px;background:var(--paper);padding:4px 10px;font-weight:800;font-size:.88rem;color:var(--ink)}
+.pick[aria-pressed="true"]{background:color-mix(in srgb,var(--sun) 40%,var(--paper));box-shadow:2px 2px 0 var(--shadow)}
+.sw{width:30px;height:30px;border-radius:8px;border:2px solid var(--line);padding:0}
+.sw[aria-pressed="true"]{box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--ink)}
+.preview{border:3px solid var(--line);border-radius:16px;background:#fff;padding:8px}
+.preview svg{width:100%;height:auto;display:block}
+.minis{display:flex;gap:10px;align-items:end;margin-top:8px;justify-content:center}
+.minis div{background:#fff;border:2px solid var(--hair);border-radius:8px;padding:3px}
+.checks{display:grid;gap:4px;margin-top:10px;font-weight:700;font-size:.92rem}
+.checks span{display:flex;gap:8px;align-items:center}
+.checks .y{color:var(--ok)}.checks .n{color:var(--warn)}
+.textin{border:2px solid var(--line);border-radius:10px;padding:5px 10px;background:var(--paper);font-weight:800;width:110px;font-family:var(--fm)}
+/* order */
+.steps{display:grid;gap:8px;max-width:640px}
+.step{display:flex;align-items:center;gap:10px;border:2px solid var(--line);border-radius:12px;padding:8px 12px;background:var(--paper);font-weight:700;text-align:left;color:var(--ink);width:100%}
+.step .o{display:grid;place-items:center;width:28px;height:28px;border-radius:8px;border:2px dashed var(--line);font-family:var(--fh);font-weight:700;flex:none}
+.step.set .o{border-style:solid;background:var(--sun);color:var(--on-bright)}
+.step.ok{border-color:var(--ok);background:var(--okbg)}.step.no{border-color:var(--bad);background:var(--badbg)}
+/* final */
+.form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,160px);gap:10px;max-width:520px}
+.form label{display:grid;gap:4px;font-weight:800;font-size:.9rem}
+.form input{border:2px solid var(--line);border-radius:10px;padding:7px 10px;background:var(--paper);min-width:0}
+.sum{width:100%;max-width:620px;border-collapse:collapse;margin-top:12px}
+.sum td,.sum th{border-bottom:2px solid var(--hair);padding:6px 8px;text-align:left}
+.sum td:last-child{text-align:right;font-weight:800;font-variant-numeric:tabular-nums}
+.cert{margin-top:16px;border:4px double var(--line);border-radius:18px;padding:22px;text-align:center;background:var(--paper2);max-width:620px}
+.cert h3{font-size:1.6rem}.cert .nm{font-family:var(--fh);font-size:1.8rem;font-weight:700;margin:6px 0}
+/* game */
+.arena{border:3px solid var(--line);border-radius:18px;padding:16px;background:var(--paper2);max-width:640px;text-align:center}
+.gq{font-family:var(--fh);font-size:1.35rem;margin:10px 0 14px;min-height:2.6em}
+.gbtns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gbtns .btn{font-size:1.15rem;padding:14px}
+.gbar{height:10px;border-radius:99px;background:var(--soft);overflow:hidden}
+.gbar i{display:block;height:100%;background:var(--coral);width:100%}
+/* teacher */
+.tpanel{position:fixed;inset:0;z-index:90;background:color-mix(in srgb,var(--shadow) 55%,transparent);display:flex;justify-content:flex-end}
+.tpanel .tp{width:min(760px,100%);height:100%;overflow:auto;background:var(--paper);border-left:3px solid var(--line);padding:20px max(20px,env(safe-area-inset-right,0px)) 40px 20px}
+.tp h2{font-size:1.5rem}.tp h3{font-size:1.12rem;margin:20px 0 6px}
+.tp ul,.tp ol{margin:0;padding-left:1.2em}
+.tp p{margin-bottom:6px}
+.tt{width:100%;border-collapse:collapse;font-size:.9rem}
+.tt th,.tt td{border:1px solid var(--hair);padding:5px 7px;text-align:left;vertical-align:top}
+.tt th{background:var(--paper2)}
+.tscroll{overflow-x:auto}
+.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--ink);color:var(--paper);padding:10px 18px;border-radius:12px;font-weight:800;opacity:0;visibility:hidden;transition:.25s;z-index:95;max-width:calc(100% - 32px)}
+.toast.on{opacity:1;visibility:visible;transform:translate(-50%,0)}
+footer{text-align:center;color:var(--muted);font-weight:700;font-size:.86rem;padding:20px 16px 40px}
+@media (max-width:760px){
+  .hero,.goals,.builder,.zoomwrap{grid-template-columns:minmax(0,1fr)}
+  .hero-art{max-width:300px}
+  .team{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .zones{grid-template-columns:minmax(0,1fr)}
+  .labels,.opts.two,.env{grid-template-columns:minmax(0,1fr)}
+  .tools{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .topics{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .lvl{padding:18px 14px 22px;box-shadow:4px 4px 0 var(--shadow)}
+  .form{grid-template-columns:minmax(0,1fr)}
+  .gbtns{grid-template-columns:minmax(0,1fr)}
+}
+@media print{
+  body *{visibility:hidden}
+  #cert,#cert *{visibility:visible}
+  #cert{position:absolute;left:0;top:0;width:100%;border-color:#000}
+  .top{display:none}
+}
+.gtools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.step.chk .o{border-radius:50%}
+.step.chk[aria-pressed="true"]{border-color:var(--ok);background:var(--okbg)}
+.step.chk[aria-pressed="true"] .o{border-style:solid;background:var(--ok);color:#fff}
+.step small{display:block;font-weight:600;color:var(--muted)}
+.prog{height:12px;border-radius:99px;background:var(--soft);overflow:hidden;border:2px solid var(--line);max-width:640px}
+.prog i{display:block;height:100%;background:var(--ok);transition:width .3s}
+@media (max-width:620px){.gtools{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.login{position:fixed;inset:0;z-index:60;background:color-mix(in srgb,var(--desk) 92%,transparent);display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top)) 16px;overflow:auto}
+.login[hidden]{display:none}
+.login .box{background:var(--paper);border:3px solid var(--line);border-radius:20px;box-shadow:6px 6px 0 var(--shadow);padding:22px;max-width:460px;width:100%}
+.login label{display:grid;gap:4px;font-weight:800;margin-top:10px}
+.login input,.login select{font:inherit;font-size:16px;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:var(--paper2);color:var(--ink);min-height:44px}
+.login .err{color:var(--bad);font-weight:800;min-height:1.4em;margin:8px 0 0}
+.sync{font-size:.78rem;font-weight:800;border:2px solid var(--line);border-radius:99px;padding:2px 10px;background:var(--paper);white-space:nowrap;max-width:42vw;overflow:hidden;text-overflow:ellipsis}
+.sync.ok{background:var(--okbg)}.sync.off,.sync.local{background:var(--warnbg)}
+.teo{border:2px solid var(--line);border-radius:14px;background:var(--paper2);padding:12px 16px;max-width:75ch}
+.teo p{margin:.3em 0}
+.tipcmp{margin-top:8px}
+.quick{margin:18px 0}
+.qk{display:grid;gap:8px;max-width:760px}
+.qk .row{justify-content:space-between}
+@media (max-width:620px){.sync{max-width:30vw}}
+/* === NEJ Weihnachten additions === */
+.say{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;border:2px solid var(--line);background:var(--sky);color:var(--on-bright);padding:0;flex:none;vertical-align:middle}
+.say svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.say.slow{background:var(--lime)}
+.say.on{animation:pulse .9s infinite}
+@keyframes pulse{50%{transform:scale(1.12)}}
+.de{font-weight:800}
+.art-der{color:#1d5fd1}.art-die{color:#c2283f}.art-das{color:#1f8a4d}
+:root[data-theme="dark"] .art-der{color:#8fb4ff}:root[data-theme="dark"] .art-die{color:#ff8a9a}:root[data-theme="dark"] .art-das{color:#6edda4}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .art-der{color:#8fb4ff}:root:not([data-theme="light"]) .art-die{color:#ff8a9a}:root:not([data-theme="light"]) .art-das{color:#6edda4}}
+.tr{font-size:.86rem;color:var(--muted);font-weight:700}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+@media (max-width:480px){.vgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.vcard{min-height:0;padding:8px}.vcard .w{font-size:.98rem}}
+.vcard{position:relative;border:2px solid var(--line);border-radius:14px;background:var(--paper);padding:10px 10px 9px;display:flex;flex-direction:column;gap:4px;min-height:118px}
+.vcard .pic{width:46px;height:46px}
+.vcard .top2{display:flex;justify-content:space-between;align-items:flex-start;gap:6px}
+.vcard .w{font-family:var(--fh);font-size:1.08rem;font-weight:600;line-height:1.2}
+.vcard .flip{border:0;background:none;padding:0;text-align:left;color:var(--muted);font-weight:800;font-size:.8rem;text-decoration:underline dotted}
+.vcard.seen{border-color:var(--ok)}
+.vcard .note2{font-size:.76rem;color:var(--muted)}
+.fillin{display:inline-block;border:0;border-bottom:3px solid var(--line);background:var(--paper2);border-radius:6px 6px 0 0;padding:1px 6px;min-width:6ch;max-width:100%;font-weight:800;font-family:var(--fb)}
+.fillin.ok{border-color:var(--ok);background:var(--okbg)}.fillin.no{border-color:var(--bad);background:var(--badbg)}
+.lyr{border:2px solid var(--line);border-radius:14px;background:var(--paper2);padding:12px 14px;max-width:640px}
+.lyr .ln2{display:flex;align-items:center;gap:8px;padding:3px 0;flex-wrap:wrap}
+.lyr .ln2 span{font-family:var(--fh);font-size:1.08rem}
+.yt{display:inline-flex;align-items:center;gap:7px;font-weight:800;border:2px solid var(--line);border-radius:10px;padding:4px 12px;background:var(--coral);color:var(--on-bright);text-decoration:none}
+.read p{display:flex;gap:8px;align-items:flex-start;margin:4px 0}
+.read p span{flex:1}
+.ws{border:2px dashed var(--warn);background:var(--warnbg);border-radius:14px;padding:12px 14px;margin-top:18px}
+.ws>h4{font-size:1.05rem;margin-bottom:6px}
+.ws .wsl{display:grid;gap:8px}
+.ws textarea,.ws input.t{width:100%;border:2px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--paper);font-weight:700;min-width:0}
+.ws textarea{min-height:150px;resize:vertical;line-height:1.5}
+.wrow{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:center}
+.wrow .no2{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--sun);border:2px solid var(--line);font-family:var(--fh);font-weight:700;color:var(--on-bright)}
+.bank{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.bank span{border:2px solid var(--hair);border-radius:9px;padding:1px 9px;font-weight:800;background:var(--paper)}
+.diff{display:inline-block;font-size:.74rem;font-weight:800;border-radius:99px;padding:1px 9px;border:2px solid var(--line)}
+.diff.a{background:var(--lime);color:var(--on-bright)}.diff.b{background:var(--lilac);color:var(--on-bright)}
+.check2{display:grid;gap:3px;font-weight:700;font-size:.92rem;margin-top:8px}
+.check2 .y{color:var(--ok)}.check2 .n{color:var(--muted)}
+.scene{border:3px solid var(--line);border-radius:14px;overflow:hidden;background:#13284a;max-width:560px}
+.scene svg{display:block;width:100%;height:auto}
+.tl{display:grid;gap:8px;max-width:720px}
+.tl .r{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;align-items:center}
+.tl .d{font-family:var(--fh);font-weight:700;border:2px solid var(--line);border-radius:10px;padding:4px 6px;text-align:center;background:var(--paper2)}
+.tl select{border:2px solid var(--line);border-radius:10px;padding:6px 8px;background:var(--paper);font-weight:700;width:100%;min-width:0}
+.tl select.ok{border-color:var(--ok);background:var(--okbg)}.tl select.no{border-color:var(--bad);background:var(--badbg)}
+.rf{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;border-bottom:2px dashed var(--hair);padding:6px 0}
+.rf .row{gap:6px;flex-wrap:nowrap}
+.rf button{min-width:72px}
+.rf button.ok{background:var(--okbg);border-color:var(--ok)}.rf button.no{background:var(--badbg);border-color:var(--bad)}
+.karte{border:4px double var(--line);border-radius:18px;padding:18px;max-width:560px;background:var(--kbg,var(--paper2));color:var(--ink);text-align:center}
+.karte h3{font-size:1.6rem;margin-bottom:6px}
+.karte pre{white-space:pre-wrap;font-family:var(--fb);font-weight:700;text-align:left;margin:10px 0 0}
+.qk .st{font-family:var(--fh);font-size:1.15rem}
+.wc{font-weight:800;font-size:.85rem}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+.snow i{position:absolute;top:-10px;width:7px;height:7px;border-radius:50%;background:#fff;opacity:.75;animation:fall linear infinite}
+:root:not([data-theme="dark"]) .snow i{background:#9fb5dd}
+@keyframes fall{to{transform:translateY(105vh)}}
+main,header{position:relative;z-index:2}
+.voicewarn{margin-top:10px}
+@media (max-width:640px){.tl .r{grid-template-columns:76px minmax(0,1fr)}.wrow{grid-template-columns:auto minmax(0,1fr)}.wrow .say{grid-column:2;justify-self:start}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+  <symbol id="i-teach" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v12M6 10l6 6 6-6M5 20h14"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-spk" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/></symbol>
+  <symbol id="i-turtle" viewBox="0 0 24 24"><path d="M4 15c0-4 3.5-7 8-7s8 3 8 7z"/><path d="M20 13h2M6 15l-1 3M18 15l1 3M8 11l2 4M16 11l-2 4M12 8v7"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></symbol>
+ </defs>
+</svg>
+<div class="snow" id="snow" aria-hidden="true"></div>
+<div class="login" id="login" role="dialog" aria-modal="true" aria-labelledby="lgh"></div>
+<header class="top">
+ <div class="wrap">
+  <div class="top-row">
+   <button class="brand" id="brand" type="button" aria-label="Logo">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="42" height="42" rx="11" fill="var(--peach)" stroke="var(--line)" stroke-width="3"/><path d="M24 8l12 18h-6l8 12H10l8-12h-6z" fill="#1F7A4D" stroke="var(--line)" stroke-width="2.5" stroke-linejoin="round"/><rect x="21" y="38" width="6" height="5" fill="#8a5a2b" stroke="var(--line)" stroke-width="2"/><circle cx="24" cy="8" r="3.5" fill="#FFC93C" stroke="var(--line)" stroke-width="2"/></svg>
+    <span class="bt"><b id="brandT">Weihnachten &amp; Neujahr</b><small id="brandS">Nemčina · A1</small></span>
+   </button>
+   <div class="xp" aria-live="polite"><span class="xp-rank" id="rank"></span><span class="xp-num"><b id="xp">0</b> XP</span><span class="xp-bar"><i id="xpbar"></i></span></div>
+   <span class="sync" id="sync" hidden></span>
+   <button class="iconbtn" id="langBtn" type="button" data-a="lang">HU</button>
+   <button class="iconbtn" id="teachBtn" type="button" data-a="teacher"><svg class="i"><use href="#i-teach"/></svg><span id="teachT">Pre učiteľa</span></button>
+   <button class="iconbtn sq" id="themeBtn" type="button" data-a="theme" aria-label="Svetlé alebo tmavé farby"><svg class="i"><use href="#i-moon"/></svg></button>
+  </div>
+  <nav class="path" id="path" aria-label="Šanóny"></nav>
+ </div>
+</header>
+<main class="wrap" id="main"></main>
+<footer id="foot"></footer>
+<div class="tpanel" id="tpanel" hidden></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>window.KB_STUDENT=true;</script>
+<script>
+/* =====================================================================
+   Pokračovanie hodiny cez meno + triedu + PIN – vzorový kód pre hodinu
+   Protokol „inf-pokracovanie“ verzia 1 (server: Code.gs v Google tabuľke)
+   Autor: Miroslav Lajgút - Informatika - Sekunda
+
+   Použitie v hodine (stručne):
+     const SYNC = PinSync({
+       url: PIN_URL,                       // adresa webovej aplikácie (…/exec)
+       hodina: LESSON_ID, nazov: LESSON_TITLE,
+       getData: () => S,                   // celý stav hodiny (objekt)
+       setData: o => { S = o; save(); renderAll(); },
+       info: () => ({ stav, sanon, hotove, body, aktivny_s, sedenia }),
+       onStatus: (druh, text) => { ...zobraziť v hlavičke... },
+       onConflict: ulozene => { ...ponúknuť „Načítať novšiu“ / „Ponechať túto“... }
+     });
+     SYNC.start(meno, trieda, pin).then(r => ...)   // pri štarte hodiny
+     SYNC.zmena()                                    // po každej zmene stavu (napr. v save())
+     SYNC.vysledok(obj)                              // po teste: jednotný výsledok inf-vysledok
+   ===================================================================== */
+function PinSync(cfg) {
+  'use strict';
+  var INTERVAL = 2 * 60 * 1000;      // na server najviac raz za 2 min (+ pri skrytí/zatvorení stránky)
+  var RETRY = 60 * 1000;             // po výpadku internetu skúsiť znova o 1 min
+  var on = /^https:\/\/script\.google(usercontent)?\.com\//.test(cfg.url || '');
+  var who = null, rev = 0, dirty = false, busy = false, again = false, blocked = false, timer = null, retry = null;
+  var dev = '';
+  try {
+    dev = localStorage.getItem('inf:zariadenie') || '';
+    if (!dev) { dev = Date.now().toString(36) + Math.random().toString(36).slice(2, 6); localStorage.setItem('inf:zariadenie', dev); }
+  } catch (e) { dev = 'x' + Math.random().toString(36).slice(2, 6); }
+
+  function status(druh, text) { if (cfg.onStatus) cfg.onStatus(druh, text); }
+  function body(o) {
+    return JSON.stringify(Object.assign({ hodina: cfg.hodina, nazov: cfg.nazov, zariadenie: dev }, who, o));
+  }
+  function call(o) {
+    // bez hlavičky Content-Type => jednoduchá požiadavka bez CORS preflightu (Apps Script ju prijme)
+    return fetch(cfg.url, { method: 'POST', body: body(o) }).then(function (r) {
+      if (!r.ok) throw new Error('http ' + r.status);
+      return r.json();
+    });
+  }
+  function hhmm(ms) {
+    var d = new Date(ms);
+    return d.toLocaleDateString('sk-SK', { day: 'numeric', month: 'numeric' }) + ' o ' +
+      d.toLocaleTimeString('sk-SK', { hour: '2-digit', minute: '2-digit' });
+  }
+
+  /* štart: nájde uloženú hodinu alebo založí novú.
+     Výsledok: {stav:'nacitane'|'novy'|'lokalne'|'vypnute'} alebo {stav:'chyba', err:'pin'|...} */
+  function start(meno, trieda, pin) {
+    who = { meno: String(meno || '').trim(), trieda: String(trieda || '').trim(), pin: String(pin || '') };
+    if (!on) return Promise.resolve({ stav: 'vypnute' });
+    status('wait', 'Hľadám tvoju uloženú hodinu…');
+    return call({ a: 'load' }).then(function (r) {
+      if (!r.ok) {
+        who = null;
+        status('', '');
+        return { stav: 'chyba', err: r.err };
+      }
+      if (r.novy) { rev = 0; blocked = false; push(); return { stav: 'novy' }; }
+      var o = null;
+      try { o = JSON.parse(r.data); } catch (e) {}
+      rev = r.rev || 0; blocked = false;
+      if (o) cfg.setData(o);
+      status('ok', 'Pokračuješ tam, kde si skončil (uložené ' + hhmm(r.ulozene) + ').');
+      return { stav: 'nacitane', ulozene: r.ulozene };
+    }).catch(function () {
+      // bez internetu: pracuje sa v tomto počítači, uloží sa neskôr
+      status('off', 'Bez internetu – ukladám len v tomto počítači, skúsim znova.');
+      dirty = true; retry = setTimeout(push, RETRY);
+      return { stav: 'lokalne' };
+    });
+  }
+
+  /* zavolať po každej zmene stavu */
+  function zmena() {
+    if (!on || !who || blocked) return;
+    dirty = true;
+    if (!busy) status('pend', 'Uložené v počítači, na server do 2 min.');
+    if (!timer) timer = setTimeout(function () { timer = null; if (dirty) push(); }, INTERVAL);
+  }
+
+  function push(force) {
+    if (!on || !who || (blocked && !force)) return Promise.resolve(false);
+    if (busy) { again = true; return Promise.resolve(false); }
+    clearTimeout(timer); timer = null; clearTimeout(retry);
+    busy = true; dirty = false; status('wait', 'Ukladám…');
+    return call({ a: 'save', rev: rev, force: !!force, data: JSON.stringify(cfg.getData()), info: cfg.info() })
+      .then(function (r) {
+        busy = false;
+        if (r.ok) {
+          rev = r.rev; blocked = false;
+          status('ok', 'Uložené o ' + new Date().toLocaleTimeString('sk-SK', { hour: '2-digit', minute: '2-digit' }));
+        } else if (r.err === 'conflict') {
+          blocked = true; status('local', 'Na inom zariadení je novšia verzia.');
+          if (cfg.onConflict) cfg.onConflict(r.ulozene);
+        } else if (r.err === 'pin') {
+          blocked = true; status('local', 'PIN nesedí s uloženou hodinou. Povedz to učiteľovi.');
+        } else throw new Error(r.err || 'server');
+        if (again) { again = false; zmena(); }
+        return r.ok;
+      })
+      .catch(function () {
+        busy = false; dirty = true; again = false;
+        status('off', 'Neuložené na server – chýba internet, skúsim znova.');
+        retry = setTimeout(push, RETRY);
+        return false;
+      });
+  }
+
+  /* konflikt: 'nacitat' = vziať verziu zo servera, 'ponechat' = prepísať server touto */
+  function vyries(volba) {
+    if (volba === 'ponechat') return push(true);
+    return call({ a: 'load' }).then(function (r) {
+      if (r.ok && !r.novy) {
+        var o = null; try { o = JSON.parse(r.data); } catch (e) {}
+        rev = r.rev; blocked = false;
+        if (o) cfg.setData(o);
+        status('ok', 'Načítaná novšia verzia.');
+      }
+      return r.ok;
+    });
+  }
+
+  /* pri skrytí alebo zatvorení stránky: odošle neuložené zmeny */
+  function beacon() {
+    if (!on || !who || blocked || !dirty || !navigator.sendBeacon) return;
+    clearTimeout(timer); timer = null;
+    try {
+      var ok = navigator.sendBeacon(cfg.url, new Blob([body({ a: 'save', rev: rev, data: JSON.stringify(cfg.getData()), info: cfg.info() })], { type: 'text/plain' }));
+      if (ok) dirty = false;
+    } catch (e) {}
+  }
+  if (typeof document !== 'undefined') {
+    document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') beacon(); });
+    addEventListener('pagehide', beacon);
+    addEventListener('online', function () { if (dirty) push(); });
+  }
+
+  /* výsledok po teste do listu Výsledky (JSON súbor na stiahnutie ostáva ako záloha) */
+  function vysledok(obj) {
+    if (!on || !who) return Promise.resolve({ ok: false, err: 'vypnute' });
+    return push().then(function () { return call({ a: 'vysledok', vysledok: obj }); })
+      .catch(function () { return { ok: false, err: 'siet' }; });
+  }
+
+  return { start: start, zmena: zmena, push: push, vyries: vyries, beacon: beacon, vysledok: vysledok,
+    get zapnute() { return on; }, get prihlaseny() { return !!who; } };
+}
+
+/* ===== Weihnachten & Neujahr – NEJ A1 – core ===== */
+var LESSON = 'nej-weihnachten-neujahr';
+var LESSON_TITLE = 'Weihnachten und Neujahr (NEJ A1)';
+var PIN_URL = 'https://script.google.com/macros/s/AKfycbwR1zheRkP8iKRunRlikHY_4cskwVmK_TGFEo22PRevhd7FE8mR3qTclhnyDlaj9QD3MQ/exec';
+var CLASSES = ['II.A', 'II.B', 'II.C', 'IV.E', 'Kvarta'];
+var HU_CLASSES = ['II.C', 'IV.E'];
+var TIME_GOAL_MIN = 35;
+/* vstupný kód hodiny – uložený len ako odtlačok (FNV-1a z kódu malými písmenami + soľ) */
+var ENTRY_HASH = '1jji8ep';
+function entryHash(c) { var t = String(c || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, '') + '|NEJ-W26'; var h = 2166136261; for (var i = 0; i < t.length; i++) { h ^= t.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return (h >>> 0).toString(36); }
+function entryOk() { try { return localStorage.getItem('nej:w26:kod') === ENTRY_HASH; } catch (e) { return false; } }
+var STUDENT = !!window.KB_STUDENT;
+var IN_FRAME = (function () { try { return window.self !== window.top; } catch (e) { return true; } })();
+var KEYBASE = 'nej:weihnachten:v1';
+var KEY = KEYBASE;
+var SYNC = null, LOGGED = false;
+var LI = 0; /* 0 = SK, 1 = HU */
+
+function tr(p) { return Array.isArray(p) ? (p[LI] != null ? p[LI] : p[0]) : p; }
+function $(s, r) { return (r || document).querySelector(s); }
+function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+function normKey(s) { return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\s+/g, ' ').trim(); }
+/* German answer comparison: case-insensitive, ß=ss, umlauts kept but ae/oe/ue accepted */
+function normDe(s) {
+  return String(s || '').toLowerCase().replace(/ß/g, 'ss').replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue')
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/[.,!?;:„“"'()]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+function hash(s) { var h = 2166136261; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return h >>> 0; }
+function shuffle(arr, seed) {
+  var a = arr.slice(), x = hash(String(seed) + '|' + LESSON) || 1;
+  for (var i = a.length - 1; i > 0; i--) { x ^= x << 13; x >>>= 0; x ^= x >>> 17; x ^= x << 5; x >>>= 0; var j = x % (i + 1); var t = a[i]; a[i] = a[j]; a[j] = t; }
+  return a;
+}
+
+/* ===== state ===== */
+function fresh() {
+  return {v:1, name:'', cls:'', lang:null, xp:0, xpGot:{}, done:{}, doneAt:{}, pts:{}, ans:{}, tips:{}, seen:{},
+    ws:{u1:{}, u2:{}, u3:{}, brief:'', briefA:{}, stufe:'', karte:{motiv:0, gruss:0, text:''}, meinung:{lied:'', adj:'', satz:''}},
+    test:{cur:0, ans:[], first:null}, quick:null, game:{best:0, first:null, runs:0}, bonus:{},
+    time:{total:0, sec:{}}, sedenia:[], sent:null, theme:''};
+}
+var S = fresh();
+function saveLocal() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+function load() {
+  try { var o = JSON.parse(localStorage.getItem(KEY) || 'null'); if (o && o.v === 1) { var th = S.theme; S = Object.assign(fresh(), o); if (!S.theme) S.theme = th; } else { var th2 = S.theme; S = fresh(); S.theme = th2; } }
+  catch (e) { S = fresh(); }
+}
+function save() { saveLocal(); if (SYNC && LOGGED) SYNC.zmena(); }
+
+/* ===== XP & ranks ===== */
+var RANKS = [[0, ['Schneeflocke', 'Hópehely']], [100, ['Lebkuchen', 'Mézeskalács']], [250, ['Kerze', 'Gyertya']], [400, ['Stern', 'Csillag']], [550, ['Weihnachtsprofi', 'Karácsonyi profi']]];
+function rankOf(x) { var r = RANKS[0]; RANKS.forEach(function (k) { if (x >= k[0]) r = k; }); return r; }
+function addXP(n, key) {
+  if (key) { if (S.xpGot[key] != null) return; S.xpGot[key] = n; }
+  S.xp += n; renderXP(); if (n > 0) toast('+' + n + ' XP');
+}
+function renderXP() {
+  var r = rankOf(S.xp), i = RANKS.indexOf(r), nx = RANKS[i + 1];
+  $('#xp').textContent = S.xp; $('#rank').textContent = tr(r[1]);
+  $('#xpbar').style.width = (nx ? Math.round((S.xp - r[0]) / (nx[0] - r[0]) * 100) : 100) + '%';
+}
+var toastT = null;
+function toast(t) { var el = $('#toast'); el.textContent = t; el.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(function () { el.classList.remove('on'); }, 1800); }
+
+/* ===== points ===== */
+function setPts(k, got, max) { if (S.pts[k]) return; S.pts[k] = [got, max]; addXP(Math.round(got / max * 20) + 5, 'p:' + k); save(); }
+
+/* ===== registry ===== */
+var R = {}, A = {}, IN = {}, CH = {};
+function rr(id) {
+  if (!R[id]) return;
+  var ae = document.activeElement, sel = null;
+  if (ae && ae.closest && ae.closest('#a-' + id)) {
+    sel = ae.id ? '#' + ae.id : (ae.getAttribute('data-a') ? '[data-a="' + ae.getAttribute('data-a') + '"]' + (ae.getAttribute('data-k') ? '[data-k="' + ae.getAttribute('data-k') + '"]' : '') + (ae.getAttribute('data-v') ? '[data-v="' + ae.getAttribute('data-v') + '"]' : '') : null);
+  }
+  R[id]();
+  if (sel) { var el = $('#a-' + id + ' ' + sel) || $(sel); if (el) try { el.focus({preventScroll:true}); } catch (e) {} }
+}
+
+/* ===== text-to-speech (de-DE) ===== */
+var VOICE = null, VOICE_OK = null, SPEAKING = null;
+function pickVoice() {
+  if (!('speechSynthesis' in window)) { VOICE_OK = false; return; }
+  var v = speechSynthesis.getVoices();
+  if (!v.length) return;
+  var de = v.filter(function (x) { return /^de(-|_|$)/i.test(x.lang); });
+  VOICE = de.filter(function (x) { return /de-DE/i.test(x.lang) && /google|natural|online/i.test(x.name); })[0] || de.filter(function (x) { return /de-DE/i.test(x.lang); })[0] || de[0] || null;
+  VOICE_OK = !!VOICE;
+}
+if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.onvoiceschanged = function () { pickVoice(); var w = $('#voicewarn'); if (w) w.hidden = VOICE_OK !== false; }; }
+function say(text, slow, btn) {
+  if (!('speechSynthesis' in window)) { toast(tr(['Tento prehliadač nevie čítať nahlas.', 'Ez a böngésző nem tud felolvasni.'])); return; }
+  speechSynthesis.cancel();
+  $$('.say.on').forEach(function (b) { b.classList.remove('on'); });
+  var u = new SpeechSynthesisUtterance(text);
+  u.lang = 'de-DE'; if (VOICE) u.voice = VOICE; u.rate = slow ? 0.6 : 0.9;
+  if (btn) { btn.classList.add('on'); u.onend = u.onerror = function () { btn.classList.remove('on'); }; }
+  speechSynthesis.speak(u);
+}
+function spk(text, slowToo) {
+  var t = esc(text);
+  return '<button class="say" type="button" data-a="say" data-t="' + t + '" aria-label="' + esc(tr(['Vypočuť: ', 'Meghallgatni: '])) + t + '" title="' + esc(tr(['Vypočuť', 'Meghallgatni'])) + '"><svg aria-hidden="true"><use href="#i-spk"/></svg></button>' +
+    (slowToo ? '<button class="say slow" type="button" data-a="say" data-slow="1" data-t="' + t + '" aria-label="' + esc(tr(['Pomaly: ', 'Lassan: '])) + t + '" title="' + esc(tr(['Pomaly', 'Lassan'])) + '"><svg aria-hidden="true"><use href="#i-turtle"/></svg></button>' : '');
+}
+A.say = function (el) { say(el.getAttribute('data-t'), el.getAttribute('data-slow') === '1', el); };
+
+/* German word with coloured article */
+function deW(w) {
+  var m = /^(der|die|das)\s+(.*)$/.exec(w);
+  return m ? '<span class="de"><span class="art-' + m[1] + '">' + m[1] + '</span> ' + esc(m[2]) + '</span>' : '<span class="de">' + esc(w) + '</span>';
+}
+
+/* ===== active time ===== */
+var lastAct = Date.now(), curSec = 'intro';
+['click', 'keydown', 'scroll', 'touchstart', 'input'].forEach(function (ev) { addEventListener(ev, function () { lastAct = Date.now(); }, {passive:true, capture:true}); });
+setInterval(function () {
+  if (!LOGGED || document.visibilityState !== 'visible' || !document.hasFocus() || Date.now() - lastAct > 60000) return;
+  S.time.total++; S.time.sec[curSec] = (S.time.sec[curSec] || 0) + 1;
+  if (S.sedenia.length) S.sedenia[S.sedenia.length - 1].s++;
+  if (S.time.total % 10 === 0) { saveLocal(); renderTimes(); }
+  if (S.time.total % 30 === 0 && SYNC) SYNC.zmena();
+}, 1000);
+function fmt(s) { s = s || 0; var m = Math.floor(s / 60); return m + ':' + String(s % 60).padStart(2, '0'); }
+function renderTimes() {
+  $$('[data-time]').forEach(function (el) {
+    var id = el.getAttribute('data-time'), sec = SECS.filter(function (s) { return s.id === id; })[0];
+    el.innerHTML = '<svg class="i"><use href="#i-clock"/></svg>' + fmt(S.time.sec[id]) + (sec && sec.min ? ' / ' + sec.min + ' min' : '') + ' <em>' + tr(['aktívne', 'aktív']) + '</em>';
+  });
+  var tt = $('#totalTime'); if (tt) tt.textContent = fmt(S.time.total);
+}
+/* ===== sections & layout ===== */
+var SECS = [
+  {id:'s1', n:1, req:true, c:'var(--mint)', min:10, de:'Wortschatz', name:['Slovná zásoba', 'Szókincs'], lead:['Naučíš sa 20 vianočných a novoročných slov aj so členom (der, die, das). Ku každému slovu je reproduktor – vypočuj si, ako sa číta, a opakuj nahlas.', 'Megtanulsz 20 karácsonyi és újévi szót névelővel együtt (der, die, das). Minden szónál van hangszóró – hallgasd meg a kiejtést, és mondd utána hangosan.']},
+  {id:'s2', n:2, req:true, c:'var(--coral)', min:10, de:'Traditionen', name:['Tradície: Slovensko, Nemecko, Rakúsko', 'Hagyományok: Szlovákia, Németország, Ausztria'], lead:['Kto nosí darčeky? Kedy príde Mikuláš? Čo sa je na Štedrý večer? Porovnáš, ako sa oslavuje u nás a ako v Nemecku a Rakúsku.', 'Ki hozza az ajándékot? Mikor jön a Mikulás? Mit eszünk szenteste? Összehasonlítod, hogyan ünneplünk mi, és hogyan Németországban és Ausztriában.']},
+  {id:'s3', n:3, req:true, c:'var(--sky)', min:8, de:'Weihnachtslieder', name:['Vianočné piesne', 'Karácsonyi dalok'], lead:['Dve známe piesne: Stille Nacht a Leise rieselt der Schnee. A na záver pieseň z rozprávky, ktorú poznáš z televízie každé Vianoce.', 'Két ismert dal: Stille Nacht és Leise rieselt der Schnee. A végén pedig egy dal abból a meséből, amelyet minden karácsonykor látsz a tévében.']},
+  {id:'s4', n:4, req:true, c:'var(--lilac)', min:8, de:'Mein Weihnachtsbrief', name:['Môj vianočný list', 'Karácsonyi levelem'], lead:['Lena a Jonas čakajú na odpoveď. Napíšeš im krátky list o Vianociach u nás a vyrobíš vianočnú pohľadnicu.', 'Lena és Jonas várják a válaszodat. Rövid levelet írsz nekik a mi karácsonyunkról, és készítesz egy karácsonyi képeslapot.']},
+  {id:'s5', n:5, req:true, c:'var(--sun)', min:7, de:'Test und Abgabe', name:['Test a odovzdanie', 'Teszt és beküldés'], lead:['8 otázok. Počíta sa prvý pokus. Potom sa tvoj výsledok sám odošle učiteľovi.', '8 kérdés. Az első próbálkozás számít. Utána az eredményed magától elmegy a tanárnak.']},
+  {id:'game', n:6, req:false, c:'var(--peach)', min:3, de:'Schneeballschlacht', name:['Mini hra', 'Minijáték'], lead:['Snehová guľovačka: 45 sekúnd, čo najviac správnych slov. Len pre radosť a XP, do známky sa nepočíta.', 'Hógolyócsata: 45 másodperc, minél több helyes szó. Csak a játék és az XP kedvéért, a jegybe nem számít.']},
+  {id:'s6', n:7, req:false, c:'var(--rose)', min:5, de:'Silvester & Glücksbringer', name:['Bonus: Silvester a talizmany', 'Bónusz: szilveszter és szerencsehozók'], lead:['Pre rýchlych alebo na doma: čo prináša šťastie v novom roku a čo si želáš na rok 2027.', 'A gyorsaknak vagy otthonra: mi hoz szerencsét az új évben, és mit kívánsz 2027-re.']}
+];
+var REQ = SECS.filter(function (s) { return s.req; });
+function reqDone() { return REQ.filter(function (s) { return S.done[s.id]; }).length; }
+function contentDone() { return ['s1', 's2', 's3', 's4'].every(function (k) { return S.done[k]; }); }
+function isLocked(id) {
+  if (id === 's5') return !contentDone() && !S.unlockTest;
+  if (id === 'game') return !(S.test && S.test.first);
+  return false;
+}
+function markDone(id) {
+  if (S.done[id]) return;
+  S.done[id] = 1; S.doneAt[id] = new Date().toISOString(); addXP(30, 'done:' + id); save();
+  renderAll(); var st = $('#' + id + ' .stamp'); if (st) st.classList.add('new');
+  toast(tr(['Šanón hotový!', 'Kész a dosszié!']));
+}
+function act(id, kind, title, how, extra) {
+  return '<div class="act" id="act-' + id + '"><div class="act-h"><h3>' + title + '</h3><span class="kind">' + esc(tr(kind)) + '</span>' + (extra || '') + '</div>' + (how ? '<p class="how">' + tr(how) + '</p>' : '') + '<div id="a-' + id + '"></div></div>';
+}
+function wsBox(n, title, inner) {
+  return '<div class="ws"><h4>' + tr(['Pracovný list – úloha ', 'Munkalap – ']) + n + (LI ? '. feladat' : '') + ': ' + title + '</h4>' + inner + '</div>';
+}
+function secFrame(s, body) {
+  var locked = isLocked(s.id);
+  var h = '<div class="part" style="--c:' + s.c + '"><b>' + (s.req ? tr(['Šanón ', 'Dosszié ']) + s.n : (s.id === 'game' ? tr(['Mini hra', 'Minijáték']) : 'Bonus')) + '</b></div>' +
+    '<section class="lvl" id="' + s.id + '" style="--c:' + s.c + '" aria-labelledby="h-' + s.id + '">' +
+    '<div class="lvl-tab"><span class="n">' + s.n + '</span>' + esc(s.de) + '</div>' +
+    (S.done[s.id] ? '<div class="stamp">' + tr(['Hotovo', 'Kész']) + '</div>' : '') +
+    '<div class="lvl-head"><div class="lvl-ttl"><h2 id="h-' + s.id + '">' + esc(s.de) + ' <span class="tr">· ' + esc(tr(s.name)) + '</span></h2><p class="lead">' + esc(tr(s.lead)) + '</p></div>' +
+    '<span class="tchip" data-time="' + s.id + '"></span></div>';
+  if (locked) {
+    h += '<div class="lockmsg"><svg class="i"><use href="#i-lock"/></svg> ' + (s.id === 's5' ? tr(['Test sa odomkne, keď dokončíš šanóny 1 – 4. Chýba: ', 'A teszt akkor nyílik meg, ha befejezed az 1–4. dossziét. Hiányzik: ']) + ['s1', 's2', 's3', 's4'].filter(function (k) { return !S.done[k]; }).map(function (k) { return '<a href="#' + k + '">' + tr(['Šanón ', 'Dosszié ']) + k.slice(1) + '</a>'; }).join(', ') : tr(['Mini hra sa odomkne po dokončení testu.', 'A minijáték a teszt után nyílik meg.'])) + '</div>';
+  } else h += body();
+  return h + '</section>';
+}
+
+/* ===== header & intro ===== */
+function renderPath() {
+  $('#path').innerHTML = '<a href="#intro" style="--c:var(--sun)"><span class="n">★</span>' + tr(['Úvod', 'Bevezető']) + '</a>' + SECS.map(function (s) {
+    return '<a href="#' + s.id + '" style="--c:' + s.c + '" class="' + (S.done[s.id] ? 'done' : '') + (isLocked(s.id) ? ' locked' : '') + '"><span class="n">' + (S.done[s.id] ? '✓' : s.n) + '</span>' + esc(s.de) + '</a>';
+  }).join('');
+  $('#langBtn').textContent = LI ? 'SK' : 'HU';
+  $('#langBtn').setAttribute('aria-label', LI ? 'Prepnúť do slovenčiny' : 'Váltás magyarra');
+  $('#brandS').textContent = tr(['Nemčina · A1', 'Német nyelv · A1']);
+  $('#teachT').textContent = tr(['Pre učiteľa', 'Tanárnak']);
+  $('#foot').innerHTML = esc(tr(['Interaktívna hodina nemčiny · Miroslav Lajgút · december 2026', 'Interaktív németóra · Miroslav Lajgút · 2026. december']));
+  document.documentElement.lang = LI ? 'hu' : 'sk';
+  renderHeader();
+}
+var TEAM = [
+  {id:'lena', n:'Lena', who:['Graz, Rakúsko', 'Graz, Ausztria'], col:'#FF8A80', hair:'#B5562B', de:'Hallo! Ich bin Lena aus Graz. Bei uns bringt das Christkind die Geschenke!', t:['Ahoj! Som Lena z Grazu. U nás nosí darčeky Ježiško!', 'Szia! Lena vagyok Grazból. Nálunk a Jézuska hozza az ajándékot!'], go:'s2'},
+  {id:'jonas', n:'Jonas', who:['Lipsko, Nemecko', 'Lipcse, Németország'], col:'#62D2F3', hair:'#3A2A1E', de:'Hi! Ich bin Jonas aus Leipzig. Bei uns kommt der Weihnachtsmann.', t:['Ahoj! Som Jonas z Lipska. U nás chodí Weihnachtsmann (Santa).', 'Szia! Jonas vagyok Lipcséből. Nálunk a Weihnachtsmann (Télapó) jön.'], go:'s2'},
+  {id:'sofia', n:'Sofia', who:['naša trieda', 'a mi osztályunk'], col:'#C3E670', hair:'#6B3E1F', de:'Ich lerne zuerst die Wörter. Der, die oder das?', t:['Najprv sa naučím slovíčka. Der, die alebo das?', 'Először megtanulom a szavakat. Der, die vagy das?'], go:'s1'},
+  {id:'bence', n:'Bence', who:['naša trieda', 'a mi osztályunk'], col:'#CDAEF7', hair:'#1E1B3A', de:'Ich schreibe Lena und Jonas einen Weihnachtsbrief.', t:['Napíšem Lene a Jonasovi vianočný list.', 'Karácsonyi levelet írok Lenának és Jonasnak.'], go:'s4'}
+];
+function ava(m, sz) {
+  return '<svg class="ava" viewBox="0 0 60 60" aria-hidden="true"' + (sz ? ' width="' + sz + '" height="' + sz + '"' : '') + '><circle cx="30" cy="30" r="28" fill="' + m.col + '" stroke="var(--line)" stroke-width="2.5"/><circle cx="30" cy="33" r="14" fill="#F6D2B5" stroke="var(--line)" stroke-width="2"/><path d="M16 31c0-12 28-12 28 0c-4-5-10-7-14-7s-10 2-14 7z" fill="' + m.hair + '" stroke="var(--line)" stroke-width="2"/><circle cx="25" cy="34" r="1.8" fill="#1E1B3A"/><circle cx="35" cy="34" r="1.8" fill="#1E1B3A"/><path d="M25 40q5 4 10 0" fill="none" stroke="#1E1B3A" stroke-width="2" stroke-linecap="round"/>' +
+    (m.id === 'lena' || m.id === 'jonas' ? '<path d="M14 22l16-14 16 14z" fill="#C2283F" stroke="var(--line)" stroke-width="2"/><circle cx="30" cy="8" r="3.5" fill="#fff" stroke="var(--line)" stroke-width="1.5"/><rect x="13" y="20" width="34" height="5" rx="2.5" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>' : '') + '</svg>';
+}
+var bubbleOf = null;
+function introHTML() {
+  var g = [
+    ['Pomenujem 20 vianočných a novoročných slov aj so členom.', 'Meg tudok nevezni 20 karácsonyi és újévi szót névelővel.'],
+    ['Porovnám vianočné tradície na Slovensku, v Nemecku a Rakúsku.', 'Összehasonlítom a szlovákiai, németországi és ausztriai karácsonyi hagyományokat.'],
+    ['Vypočujem si 2 piesne a viem správne vysloviť ich prvú slohu.', 'Meghallgatok 2 dalt, és helyesen ki tudom ejteni az első versszakukat.'],
+    ['Napíšem krátky vianočný list a novoročné prianie po nemecky.', 'Rövid karácsonyi levelet és újévi jókívánságot írok németül.']
+  ];
+  return '<section class="hero" id="intro" aria-labelledby="h1"><div>' +
+    '<span class="kicker">' + tr(['Nemčina A1 · dištančná hodina · 21. decembra 2026', 'Német A1 · távoktatás · 2026. december 21.']) + '</span>' +
+    '<h1 id="h1">Frohe Weihnachten! ' + spk('Frohe Weihnachten!') + '<span class="h1b"><span class="a">' + tr(['Vianoce', 'Karácsony']) + '</span> &amp; <span class="b">' + tr(['Nový rok', 'Újév']) + '</span></span></h1>' +
+    '<p class="story">' + tr(['Naša trieda si dopisuje s Lenou z <b>Grazu</b> (Rakúsko) a s Jonasom z <b>Lipska</b> (Nemecko). Pred Vianocami nám napísali: <b>„Wie feiert ihr Weihnachten in der Slowakei?“</b> – Ako oslavujete Vianoce na Slovensku? Tvoja misia: nauč sa slovíčka, porovnaj tradície, vypočuj si piesne a napíš im <b>vianočný list</b>.',
+      'Osztályunk levelez Lenával <b>Grazból</b> (Ausztria) és Jonasszal <b>Lipcséből</b> (Németország). Karácsony előtt ezt írták: <b>„Wie feiert ihr Weihnachten in der Slowakei?”</b> – Hogyan ünneplitek a karácsonyt Szlovákiában? Küldetésed: tanuld meg a szavakat, hasonlítsd össze a hagyományokat, hallgasd meg a dalokat, és írj nekik <b>karácsonyi levelet</b>.']) + '</p>' +
+    '<h3 class="team-h">' + tr(['Kto je kto – ťukni na postavu', 'Ki kicsoda – koppints egy szereplőre']) + '</h3>' +
+    '<div class="team" id="team">' + TEAM.map(function (m) { return '<button class="member" data-a="who" data-k="' + m.id + '" aria-pressed="' + (bubbleOf === m.id) + '">' + ava(m) + '<b>' + m.n + '</b><small>' + esc(tr(m.who)) + '</small></button>'; }).join('') + '</div>' +
+    '<div class="bubble" id="bubble"' + (bubbleOf ? '' : ' hidden') + '>' + bubbleHTML() + '</div></div>' +
+    heroArt() + '</section>' +
+    '<div class="wl" style="border-color:var(--bad);background:var(--badbg)"><b>PIN!</b> ' + tr(['Do hodiny si sa prihlásil menom, triedou a PIN-om. <b>PIN si zapíš</b> – len s ním sa môžeš do hodiny vrátiť neskôr alebo na inom zariadení a pokračovať tam, kde si skončil.', 'Névvel, osztállyal és PIN-kóddal léptél be. <b>Írd fel a PIN-kódot</b> – csak vele tudsz később vagy másik eszközön visszatérni, és ott folytatni, ahol abbahagytad.']) + '</div>' +
+    '<div class="note">' + tr(['<b>Reproduktor:</b> modré tlačidlo prečíta nemčinu nahlas, zelená korytnačka pomaly. Počúvaj a opakuj nahlas – aj doma to ide! Nasaď si slúchadlá, ak nie si sám.', '<b>Hangszóró:</b> a kék gomb hangosan felolvassa a német szöveget, a zöld teknős lassan. Hallgasd és mondd utána hangosan! Ha nem vagy egyedül, használj fülhallgatót.']) + ' ' + spk('Hallo! Ich lerne Deutsch.', true) +
+    '<p class="small voicewarn" id="voicewarn"' + (VOICE_OK === false ? '' : ' hidden') + '>' + tr(['Tvoje zariadenie nemá nemecký hlas. Skús iný prehliadač (Chrome, Edge) alebo mobil.', 'Az eszközödön nincs német hang. Próbálj másik böngészőt (Chrome, Edge) vagy mobilt.']) + '</p></div>' +
+    '<div class="goals"><div class="panel"><h3>' + tr(['Na konci hodiny…', 'Az óra végén…']) + '</h3><ul>' + g.map(function (x) { return '<li>' + esc(tr(x)) + '</li>'; }).join('') + '</ul></div>' +
+    '<div class="panel"><h3>' + tr(['Plán (45 min)', 'Terv (45 perc)']) + '</h3><div class="plan">' +
+    '<a href="#quick" style="--c:var(--sun)"><span class="n">⚡</span>' + tr(['Rýchlovka', 'Villámkör']) + ' <em>2 min</em></a>' +
+    SECS.map(function (s) { return '<a href="#' + s.id + '" style="--c:' + s.c + '"><span class="n">' + s.n + '</span>' + esc(s.de) + ' <em>' + s.min + ' min' + (s.req ? '' : ' · ' + (s.id === 'game' ? 'XP' : 'bonus')) + '</em></a>'; }).join('') +
+    '</div><p class="plan-note">' + tr(['Žlté rámčeky <b>Pracovný list</b> sú tvoj pracovný list – píšeš priamo sem. Na konci si ho stiahneš. Hodnotí sa ako projekt: test 40 %, úlohy 40 %, aktívna práca 20 % (cieľ ' + TIME_GOAL_MIN + ' min).', 'A sárga <b>Munkalap</b> keretek a munkalapod – közvetlenül ide írsz. A végén letöltheted. Projektként értékeljük: teszt 40 %, feladatok 40 %, aktív munka 20 % (cél ' + TIME_GOAL_MIN + ' perc).']) + '</p></div></div>' +
+    '<div class="quick" id="quick"><div class="panel"><div class="act-h"><h3>' + tr(['Rýchlovka: pravda alebo mýtus?', 'Villámkör: igaz vagy mítosz?']) + '</h3><span class="kind">90 s · XP</span></div><p class="how">' + tr(['8 výrokov o Vianociach. Ťukaj rýchlo, do známky sa nepočíta.', '8 állítás a karácsonyról. Gyorsan koppints, a jegybe nem számít.']) + '</p><div id="a-quick"></div></div></div>';
+}
+function bubbleHTML() {
+  var m = TEAM.filter(function (x) { return x.id === bubbleOf; })[0]; if (!m) return '';
+  return ava(m) + '<div><q lang="de">' + esc(m.de) + '</q> ' + spk(m.de, true) + '<p class="small">' + esc(tr(m.t)) + '</p><a class="go" href="#' + m.go + '">' + tr(['Ísť na šanón ', 'Ugrás a dossziéhoz: ']) + m.go.slice(1) + ' →</a></div>';
+}
+A.who = function (el) { bubbleOf = el.getAttribute('data-k'); $$('#team .member').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-k') === bubbleOf)); }); var b = $('#bubble'); b.hidden = false; b.innerHTML = bubbleHTML(); addXP(2, 'who:' + bubbleOf); save(); };
+function heroArt() {
+  return '<svg class="hero-art" viewBox="0 0 400 340" aria-hidden="true"><ellipse cx="200" cy="318" rx="160" ry="14" fill="var(--hair)"/>' +
+    '<g class="ha-float"><path d="M170 40l60 90h-30l45 70h-30l50 80H85l50-80h-30l45-70h-30z" fill="#1F7A4D" stroke="var(--line)" stroke-width="4" stroke-linejoin="round"/>' +
+    '<rect x="160" y="280" width="30" height="30" fill="#8a5a2b" stroke="var(--line)" stroke-width="3.5"/>' +
+    '<path d="M175 14l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z" fill="#FFC93C" stroke="var(--line)" stroke-width="3" stroke-linejoin="round"/>' +
+    '<circle cx="150" cy="150" r="9" fill="#C2283F" stroke="var(--line)" stroke-width="2.5"/><circle cx="205" cy="175" r="9" fill="#62D2F3" stroke="var(--line)" stroke-width="2.5"/><circle cx="130" cy="235" r="9" fill="#FFC93C" stroke="var(--line)" stroke-width="2.5"/><circle cx="225" cy="250" r="9" fill="#C2283F" stroke="var(--line)" stroke-width="2.5"/><circle cx="180" cy="105" r="8" fill="#CDAEF7" stroke="var(--line)" stroke-width="2.5"/></g>' +
+    '<g class="ha-float f2"><rect x="270" y="230" width="70" height="60" rx="6" fill="#FF8A80" stroke="var(--line)" stroke-width="3.5"/><rect x="298" y="230" width="14" height="60" fill="#FFC93C" stroke="var(--line)" stroke-width="2.5"/><path d="M305 230c-20-25-35-5-5 0c30-5 15-25-5 0" fill="none" stroke="var(--line)" stroke-width="3"/></g>' +
+    '<g class="ha-float f3"><rect x="40" y="200" width="60" height="80" rx="8" fill="var(--paper)" stroke="var(--line)" stroke-width="3.5"/><path d="M40 210l30 25 30-25" fill="none" stroke="var(--line)" stroke-width="3"/><text x="70" y="268" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="700" font-size="14" fill="var(--ink)">Graz</text></g></svg>';
+}
+
+/* ===== quick: true / myth ===== */
+var QUICK = [
+  {t:['V Rakúsku nosí darčeky Ježiško (das Christkind).', 'Ausztriában a Jézuska (das Christkind) hozza az ajándékot.'], a:1, e:['Pravda. V Rakúsku aj v južnom Nemecku nosí darčeky Christkind, na severe Nemecka Weihnachtsmann.', 'Igaz. Ausztriában és Dél-Németországban a Christkind hozza az ajándékot, Észak-Németországban a Weihnachtsmann.']},
+  {t:['Pieseň „Stille Nacht“ vznikla v Nemecku.', 'A „Stille Nacht” című dal Németországban született.'], a:0, e:['Mýtus. Vznikla v roku 1818 v Oberndorfe pri Salzburgu v Rakúsku.', 'Mítosz. 1818-ban született Oberndorfban, Salzburg mellett, Ausztriában.']},
+  {t:['V Nemecku sa darčeky rozbaľujú až 25. decembra ráno.', 'Németországban csak december 25-én reggel bontják ki az ajándékokat.'], a:0, e:['Mýtus. Ako u nás – večer 24. decembra (die Bescherung). Ráno 25. decembra je to v Anglicku a USA.', 'Mítosz. Mint nálunk – december 24-én este (die Bescherung). December 25-én reggel Angliában és az USA-ban.']},
+  {t:['Krampus je strašidelný spoločník Mikuláša v Rakúsku.', 'A Krampusz a Mikulás ijesztő kísérője Ausztriában.'], a:1, e:['Pravda. Chodí večer 5. decembra (Krampusnacht), podobne ako u nás čert.', 'Igaz. December 5-én este jár (Krampusnacht), hasonlóan a mi ördögünkhöz.']},
+  {t:['Silvester má meno podľa pápeža Silvestra I.', 'A szilveszter I. Szilveszter pápáról kapta a nevét.'], a:1, e:['Pravda. Zomrel 31. decembra 335.', 'Igaz. 335. december 31-én halt meg.']},
+  {t:['Adventný veniec má 4 sviečky – jednu na každú adventnú nedeľu.', 'Az adventi koszorún 4 gyertya van – minden adventi vasárnapra egy.'], a:1, e:['Pravda. Každú nedeľu sa zapáli o jednu viac.', 'Igaz. Minden vasárnap eggyel többet gyújtunk meg.']},
+  {t:['„Guten Rutsch!“ znamená „Dobrú chuť!“', 'A „Guten Rutsch!” azt jelenti: „Jó étvágyat!”'], a:0, e:['Mýtus. Je to prianie pred Novým rokom: „Šťastný vstup do nového roka!“ Dobrú chuť = Guten Appetit!', 'Mítosz. Újév előtti jókívánság: „Boldog új évet!” Jó étvágyat = Guten Appetit!']},
+  {t:['Rozprávka „Tri oriešky pre Popolušku“ (1973) vznikla v spolupráci Československa a NDR (východného Nemecka).', 'A „Három mogyoró Hamupipőkének” (1973) Csehszlovákia és az NDK (Kelet-Németország) közös filmje.'], a:1, e:['Pravda. Preto má aj nemeckú verziu „Drei Haselnüsse für Aschenbrödel“ a v Nemecku a Rakúsku ju dávajú každé Vianoce.', 'Igaz. Ezért van német változata is („Drei Haselnüsse für Aschenbrödel”), és Németországban és Ausztriában minden karácsonykor vetítik.']}
+];
+var qTimer = null;
+R.quick = function () {
+  var q = S.quick, el = $('#a-quick'); if (!el) return;
+  if (!q) { el.innerHTML = '<button class="btn" data-a="qStart">' + tr(['Štart (90 s)', 'Start (90 mp)']) + '</button>'; return; }
+  if (!q.end) {
+    var left = Math.max(0, 90 - Math.floor((Date.now() - q.t0) / 1000)), i = q.a.length, it = QUICK[i];
+    if (left <= 0) { qEnd(); return; }
+    el.innerHTML = '<div class="qk"><div class="row"><span class="tchip">' + left + ' s</span><span class="small">' + (i + 1) + ' / ' + QUICK.length + '</span></div><p class="st">' + esc(tr(it.t)) + '</p><div class="row"><button class="btn mint" data-a="qAns" data-v="1">' + tr(['Pravda', 'Igaz']) + '</button><button class="btn coral" data-a="qAns" data-v="0">' + tr(['Mýtus', 'Mítosz']) + '</button></div></div>';
+    return;
+  }
+  el.innerHTML = '<div class="fb ok"><b>' + q.sc + ' / ' + QUICK.length + '</b> ' + tr(['správne.', 'helyes.']) + '</div><div class="qk mt">' + QUICK.map(function (it, k) {
+    var ok = q.a[k] === it.a;
+    return '<div class="fb ' + (q.a[k] == null ? 'warn' : ok ? 'ok' : 'no') + '" style="margin-top:4px"><b>' + (it.a ? tr(['Pravda', 'Igaz']) : tr(['Mýtus', 'Mítosz'])) + ':</b> ' + esc(tr(it.t)) + '<br><span class="small">' + esc(tr(it.e)) + '</span></div>';
+  }).join('') + '</div>';
+};
+A.qStart = function () { S.quick = {t0:Date.now(), a:[], end:false, sc:0}; save(); rr('quick'); clearInterval(qTimer); qTimer = setInterval(qTick, 1000); };
+function qTick() { var q = S.quick; if (!q || q.end) { clearInterval(qTimer); return; } if (Date.now() - q.t0 >= 90000) qEnd(); else rr('quick'); }
+function qEnd() { var q = S.quick; q.end = true; clearInterval(qTimer); q.sc = QUICK.filter(function (it, k) { return q.a[k] === it.a; }).length; addXP(q.sc * 2, 'quick'); save(); rr('quick'); }
+A.qAns = function (el) { var q = S.quick; if (!q || q.end) return; q.a.push(+el.getAttribute('data-v')); if (q.a.length >= QUICK.length) qEnd(); else { save(); rr('quick'); } };
+
+/* ===== generic MCQ (first option is correct) ===== */
+function mcq(key, q, chosen, act) {
+  var order = shuffle(q.o.map(function (_, i) { return i; }), key), L = 'ABCD', ans = chosen != null;
+  var h = '<div class="opts two" role="group">' + order.map(function (oi, k) {
+    var cls = '', mk = L[k];
+    if (ans) { if (oi === 0) { cls = 'ok'; mk = '✓'; } else if (oi === chosen) { cls = 'no'; mk = '✗'; } }
+    return '<button class="opt ' + cls + '" data-a="' + act + '" data-k="' + key + '" data-v="' + oi + '"' + (ans ? ' aria-disabled="true"' : '') + '><span class="mk">' + mk + '</span><span>' + tr(q.o[oi]) + '</span></button>';
+  }).join('') + '</div>';
+  if (ans && q.fb) h += '<div class="fb ' + (chosen === 0 ? 'ok' : 'no') + '" role="status">' + (chosen === 0 ? '<b>' + tr(['Správne.', 'Helyes.']) + '</b> ' : '<b>' + tr(['Nie.', 'Nem.']) + '</b> ' + tr(['Správne: ', 'Helyes: ']) + '<b>' + tr(q.o[0]) + '</b>. ') + esc(tr(q.fb)) + '</div>';
+  return h;
+}
+
+/* ===== tip (sealed hypothesis) ===== */
+var TIPS = {
+  1: {q:['Weihnachtsbaum = Weihnacht (die) + Baum (der). Aký člen má celé slovo? Tipni.', 'Weihnachtsbaum = Weihnacht (die) + Baum (der). Milyen névelője van az egész szónak? Tippelj!'], o:['der', 'die', 'das'], res:0},
+  2: {q:['Kto nosí darčeky deťom v Rakúsku? Tipni.', 'Ki hozza az ajándékot a gyerekeknek Ausztriában? Tippelj!'], o:['das Christkind', 'der Weihnachtsmann', 'der Nikolaus', 'der Krampus'], res:0}
+};
+function tipHTML(n) {
+  var t = TIPS[n], v = S.tips[n];
+  if (v == null) return '<p style="font-weight:800">' + esc(tr(t.q)) + '</p><p class="small">' + tr(['Tip sa nehodnotí, na konci šanónu ho porovnáš s výsledkom.', 'A tippet nem értékeljük, a dosszié végén összeveted az eredménnyel.']) + '</p><div class="env">' +
+    t.o.map(function (o, i) { return '<button class="opt" data-a="tip" data-k="' + n + '" data-v="' + i + '"><span class="mk">?</span>' + esc(o) + '</button>'; }).join('') + '</div>';
+  return '<div class="sealed">' + tr(['Tvoj tip je zapečatený v obálke: ', 'A tipped le van zárva a borítékba: ']) + '„' + esc(t.o[v]) + (LI ? '”' : '“') + '. ' + tr(['Teraz to over.', 'Most ellenőrizd.']) + '</div>';
+}
+function tipCmp(n) {
+  var t = TIPS[n], v = S.tips[n]; if (v == null) return '';
+  var ok = v === t.res;
+  return '<div class="fb ' + (ok ? 'ok' : 'warn') + ' tipcmp"><b>' + tr(['Tvoj tip: ', 'A tipped: ']) + esc(t.o[v]) + ' – ' + (ok ? tr(['sedel!', 'talált!']) : tr(['nesedel, nevadí, preto skúšame.', 'nem talált, nem baj, ezért próbáljuk ki.'])) + '</b> ' + tr(['Správne: ', 'Helyes: ']) + esc(t.o[t.res]) + '.</div>';
+}
+A.tip = function (el) { var n = +el.getAttribute('data-k'); if (S.tips[n] != null) return; S.tips[n] = +el.getAttribute('data-v'); addXP(5, 'tip' + n); save(); rr('tip' + n); rr('teo' + n); };
+R.tip1 = function () { var e = $('#a-tip1'); if (e) e.innerHTML = tipHTML(1); };
+R.tip2 = function () { var e = $('#a-tip2'); if (e) e.innerHTML = tipHTML(2); };
+/* ===== Š1 Wortschatz ===== */
+var VOC = [
+  {w:'der Advent', sk:'advent', hu:'advent', pic:'adv'},
+  {w:'der Adventskranz', sk:'adventný veniec', hu:'adventi koszorú', pic:'kranz'},
+  {w:'der Adventskalender', sk:'adventný kalendár', hu:'adventi naptár', pic:'kal'},
+  {w:'die Kerze', sk:'sviečka', hu:'gyertya', pic:'kerze'},
+  {w:'der Weihnachtsbaum', sk:'vianočný stromček', hu:'karácsonyfa', pic:'baum', n:['v Rakúsku: der Christbaum', 'Ausztriában: der Christbaum']},
+  {w:'die Kugel', sk:'guľa (ozdoba)', hu:'gömb (dísz)', pic:'kugel'},
+  {w:'der Stern', sk:'hviezda', hu:'csillag', pic:'stern'},
+  {w:'das Geschenk', sk:'darček', hu:'ajándék', pic:'geschenk', n:['množné číslo: die Geschenke', 'többes szám: die Geschenke']},
+  {w:'die Glocke', sk:'zvon, zvonček', hu:'harang, csengő', pic:'glocke'},
+  {w:'der Engel', sk:'anjel', hu:'angyal', pic:'engel'},
+  {w:'der Schnee', sk:'sneh', hu:'hó', pic:'flocke'},
+  {w:'der Schneemann', sk:'snehuliak', hu:'hóember', pic:'schneemann'},
+  {w:'das Plätzchen', sk:'vianočný koláčik', hu:'karácsonyi sütemény', pic:'keks', n:['v Rakúsku: die Kekse', 'Ausztriában: die Kekse']},
+  {w:'der Weihnachtsmarkt', sk:'vianočné trhy', hu:'karácsonyi vásár', pic:'markt'},
+  {w:'der Nikolaus', sk:'Mikuláš', hu:'Mikulás', pic:'niko'},
+  {w:'das Christkind', sk:'Ježiško', hu:'Jézuska', pic:'christkind'},
+  {w:'der Weihnachtsmann', sk:'Santa Claus', hu:'Télapó (Santa)', pic:'santa', n:['nosí darčeky v severnom Nemecku', 'Észak-Németországban hozza az ajándékot']},
+  {w:'der Heiligabend', sk:'Štedrý deň (24. 12.)', hu:'szenteste (dec. 24.)', pic:'abend'},
+  {w:'Silvester', sk:'Silvester (31. 12.)', hu:'szilveszter (dec. 31.)', pic:'uhr', n:['der/das Silvester – oboje je správne', 'der/das Silvester – mindkettő helyes']},
+  {w:'das Feuerwerk', sk:'ohňostroj', hu:'tűzijáték', pic:'feuer'}
+];
+var PHR = [
+  {w:'Frohe Weihnachten!', sk:'Veselé Vianoce!', hu:'Boldog karácsonyt!'},
+  {w:'Schöne Feiertage!', sk:'Pekné sviatky!', hu:'Kellemes ünnepeket!'},
+  {w:'Guten Rutsch!', sk:'Šťastný vstup do nového roka!', hu:'Boldog új évet! (szó szerint: jó csúszást)'},
+  {w:'Ein gutes neues Jahr!', sk:'Šťastný nový rok!', hu:'Boldog új évet!'},
+  {w:'Prosit Neujahr!', sk:'Šťastný nový rok! (Rakúsko, o polnoci)', hu:'Boldog új évet! (Ausztria, éjfélkor)'}
+];
+function vt(v) { return LI ? v.hu : v.sk; }
+function pic(id) {
+  var s = 'stroke="var(--line)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"', P = {
+    adv:'<rect x="8" y="10" width="32" height="30" rx="4" fill="#fff" ' + s + '/><path d="M8 18h32" ' + s + '/><text x="24" y="35" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="13" fill="#C2283F">1.</text>',
+    kranz:'<ellipse cx="24" cy="34" rx="19" ry="8" fill="#1F7A4D" ' + s + '/>' + [11, 20, 28, 37].map(function (x, i) { return '<rect x="' + (x - 2.5) + '" y="' + (i % 2 ? 18 : 20) + '" width="5" height="13" fill="#C2283F" ' + s + '/><path d="M' + x + ' ' + (i % 2 ? 11 : 13) + 'q3 4 0 6q-3-2 0-6z" fill="#FFC93C"/>'; }).join(''),
+    kal:'<rect x="6" y="8" width="36" height="32" rx="3" fill="#C2283F" ' + s + '/>' + [0, 1, 2].map(function (r) { return [0, 1, 2].map(function (c) { return '<rect x="' + (10 + c * 10.5) + '" y="' + (12 + r * 9) + '" width="8" height="7" fill="#fff" stroke="var(--line)" stroke-width="1.2"/>'; }).join(''); }).join(''),
+    kerze:'<rect x="18" y="18" width="12" height="24" rx="2" fill="#fff" ' + s + '/><path d="M24 6q7 7 0 11q-7-4 0-11z" fill="#FFC93C" ' + s + '/>',
+    baum:'<path d="M24 4l13 18h-7l10 15H8l10-15h-7z" fill="#1F7A4D" ' + s + '/><rect x="20" y="37" width="8" height="7" fill="#8a5a2b" ' + s + '/>',
+    kugel:'<circle cx="24" cy="28" r="14" fill="#C2283F" ' + s + '/><rect x="20" y="9" width="8" height="6" fill="#FFC93C" ' + s + '/><path d="M16 24q8-5 16 0" fill="none" stroke="#fff" stroke-width="2"/>',
+    stern:'<path d="M24 4l6 13 14 2-10 10 3 14-13-7-13 7 3-14-10-10 14-2z" fill="#FFC93C" ' + s + '/>',
+    geschenk:'<rect x="8" y="18" width="32" height="24" fill="#62D2F3" ' + s + '/><rect x="6" y="13" width="36" height="7" fill="#62D2F3" ' + s + '/><path d="M24 13v29" stroke="#C2283F" stroke-width="5"/><path d="M24 13c-6-9-14-4-6 0M24 13c6-9 14-4 6 0" fill="none" ' + s + '/>',
+    glocke:'<path d="M24 6c-9 0-12 8-12 16v8l-4 6h32l-4-6v-8c0-8-3-16-12-16z" fill="#FFC93C" ' + s + '/><circle cx="24" cy="40" r="4" fill="#FFC93C" ' + s + '/>',
+    engel:'<path d="M8 20q8-6 12 6M40 20q-8-6-12 6" fill="#fff" ' + s + '/><path d="M24 20l10 22H14z" fill="#fff" ' + s + '/><circle cx="24" cy="15" r="6" fill="#F6D2B5" ' + s + '/><ellipse cx="24" cy="6" rx="7" ry="2.5" fill="none" stroke="#FFC93C" stroke-width="2.5"/>',
+    flocke:'<g ' + s + ' fill="none" stroke="#62D2F3" stroke-width="3"><path d="M24 4v40M7 14l34 20M7 34l34-20"/><path d="M19 8l5 5 5-5M19 40l5-5 5 5"/></g>',
+    schneemann:'<circle cx="24" cy="33" r="11" fill="#fff" ' + s + '/><circle cx="24" cy="15" r="8" fill="#fff" ' + s + '/><path d="M24 15l7 2-7 1z" fill="#FF8A3D"/><rect x="17" y="3" width="14" height="5" fill="#1E1B3A"/>',
+    keks:'<path d="M24 6l5 9 10 1-7 8 2 10-10-5-10 5 2-10-7-8 10-1z" fill="#E0A458" ' + s + '/><circle cx="24" cy="22" r="2" fill="#C2283F"/>',
+    markt:'<path d="M6 20l18-12 18 12z" fill="#C2283F" ' + s + '/><rect x="9" y="20" width="30" height="20" fill="#fff" ' + s + '/><path d="M14 28h20" ' + s + '/><circle cx="18" cy="34" r="3" fill="#FFC93C"/><circle cx="30" cy="34" r="3" fill="#C2283F"/>',
+    niko:'<path d="M14 18l10-14 10 14z" fill="#C2283F" ' + s + '/><circle cx="24" cy="24" r="8" fill="#F6D2B5" ' + s + '/><path d="M14 26q10 22 20 0q-10 6-20 0z" fill="#fff" ' + s + '/><path d="M38 8v36" stroke="#FFC93C" stroke-width="3"/><path d="M38 8q6 0 4 6" fill="none" stroke="#FFC93C" stroke-width="3"/>',
+    christkind:'<path d="M24 18l12 24H12z" fill="#fff" ' + s + '/><circle cx="24" cy="13" r="7" fill="#F6D2B5" ' + s + '/><path d="M17 11q7-8 14 0" fill="#FFC93C" ' + s + '/><path d="M10 22l-4 6M38 22l4 6" stroke="#FFC93C" stroke-width="3"/>',
+    santa:'<circle cx="24" cy="26" r="16" fill="#C2283F" ' + s + '/><circle cx="24" cy="22" r="7" fill="#F6D2B5" ' + s + '/><path d="M15 26q9 16 18 0z" fill="#fff" ' + s + '/><path d="M15 16h18" stroke="#fff" stroke-width="4"/>',
+    abend:'<path d="M32 8a14 14 0 1 0 8 26A12 12 0 0 1 32 8z" fill="#FFC93C" ' + s + '/><circle cx="12" cy="12" r="2" fill="#FFC93C"/><circle cx="18" cy="40" r="2" fill="#FFC93C"/>',
+    uhr:'<circle cx="24" cy="24" r="17" fill="#fff" ' + s + '/><path d="M24 24V11M24 24l1-1" ' + s + '/><text x="24" y="38" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="7" fill="#1E1B3A">00:00</text>',
+    feuer:'<g stroke-width="3" stroke-linecap="round"><path d="M24 24l-12-12M24 24l12-12M24 24V6M24 24l-16 2M24 24l16 2" stroke="#C2283F"/><path d="M24 24l-8 14M24 24l8 14" stroke="#FFC93C"/></g><circle cx="24" cy="24" r="3" fill="#FFC93C"/>'
+  };
+  return '<svg class="pic" viewBox="0 0 48 48" aria-hidden="true">' + (P[id] || '') + '</svg>';
+}
+R.voc = function () {
+  var el = $('#a-voc'); if (!el) return;
+  var n = Object.keys(S.seen).length;
+  el.innerHTML = '<p class="small"><b>' + n + ' / ' + VOC.length + '</b> ' + tr(['slov si si vypočul. Ťukni na reproduktor a slovo zopakuj nahlas. „Preklad“ ukáže význam.', 'szót hallgattál meg. Koppints a hangszóróra, és mondd utána hangosan. A „Fordítás” megmutatja a jelentést.']) + '</p>' +
+    '<div class="vgrid mt">' + VOC.map(function (v, i) {
+      var open = S.seen[i] === 2;
+      return '<div class="vcard' + (S.seen[i] ? ' seen' : '') + '"><div class="top2">' + pic(v.pic) + '<span class="row" style="gap:4px"><button class="say" type="button" data-a="sayV" data-k="' + i + '" aria-label="' + esc(v.w) + '"><svg aria-hidden="true"><use href="#i-spk"/></svg></button><button class="say slow" type="button" data-a="sayV" data-slow="1" data-k="' + i + '" aria-label="' + tr(['pomaly', 'lassan']) + '"><svg aria-hidden="true"><use href="#i-turtle"/></svg></button></span></div>' +
+        '<span class="w">' + deW(v.w) + '</span>' +
+        (open ? '<span class="tr">' + esc(vt(v)) + '</span>' + (v.n ? '<span class="note2">' + esc(tr(v.n)) + '</span>' : '') : '<button class="flip" data-a="flipV" data-k="' + i + '">' + tr(['Preklad', 'Fordítás']) + '</button>') + '</div>';
+    }).join('') + '</div>' +
+    '<h4 class="mt" style="font-size:1.05rem">' + tr(['Vianočné a novoročné priania', 'Karácsonyi és újévi jókívánságok']) + '</h4><div class="read mt">' +
+    PHR.map(function (p) { return '<p>' + spk(p.w, true) + '<span><b>' + esc(p.w) + '</b> <span class="tr">– ' + esc(LI ? p.hu : p.sk) + '</span></span></p>'; }).join('') + '</div>';
+};
+A.sayV = function (el) { var i = +el.getAttribute('data-k'); say(VOC[i].w, el.getAttribute('data-slow') === '1', el); if (!S.seen[i]) { S.seen[i] = 1; vocSeen(); } };
+A.flipV = function (el) { var i = +el.getAttribute('data-k'); S.seen[i] = 2; vocSeen(); rr('voc'); };
+function vocSeen() { save(); var n = Object.keys(S.seen).length; var p = $('#a-voc .small b'); if (p) p.textContent = n + ' / ' + VOC.length; $$('#a-voc .vcard').forEach(function (c, i) { if (S.seen[i]) c.classList.add('seen'); }); if (n >= 15) addXP(15, 'voc15'); }
+
+/* match German -> translation (8) */
+var M1 = [3, 6, 7, 11, 13, 14, 15, 19];
+R.m1 = function () {
+  var el = $('#a-m1'); if (!el) return;
+  var a = S.ans.m1 || {}, chk = !!S.pts.m1;
+  var opts = shuffle(M1, 'm1o');
+  el.innerHTML = '<div class="tl">' + M1.map(function (vi, k) {
+    var v = VOC[vi], val = a[k], cls = chk && val != null ? (+val === vi ? 'ok' : 'no') : '';
+    return '<div class="pair">' + spk(v.w) + '<label class="row" style="flex-wrap:nowrap;gap:8px"><span style="min-width:9.5em">' + deW(v.w) + '</span><select class="' + cls + '" data-ch="m1" data-k="' + k + '" aria-label="' + esc(v.w) + '"><option value="">' + tr(['– vyber –', '– válassz –']) + '</option>' +
+      opts.map(function (oi) { return '<option value="' + oi + '"' + (+val === oi && val !== '' && val != null ? ' selected' : '') + '>' + esc(vt(VOC[oi])) + '</option>'; }).join('') + '</select></label></div>';
+  }).join('') + '</div><div class="row mt"><button class="btn" data-a="m1Chk">' + tr(['Skontrolovať', 'Ellenőrzés']) + '</button>' +
+    (S.pts.m1 ? '<span class="tchip">' + tr(['Prvý pokus: ', 'Első próba: ']) + S.pts.m1[0] + ' / 8</span>' : '') + '</div>' +
+    (chk ? (M1.every(function (vi, k) { return +a[k] === vi; }) ? '<div class="fb ok"><b>' + tr(['Všetko správne!', 'Minden helyes!']) + '</b></div>' : '<div class="fb warn">' + tr(['Červené oprav a skontroluj znova. Body sa počítajú z prvého pokusu.', 'A pirosakat javítsd ki, és ellenőrizd újra. A pontok az első próbából számítanak.']) + '</div>') : '');
+};
+CH.m1 = function (el) { S.ans.m1 = S.ans.m1 || {}; S.ans.m1[+el.getAttribute('data-k')] = el.value === '' ? null : +el.value; el.classList.remove('ok', 'no'); save(); };
+A.m1Chk = function () {
+  var a = S.ans.m1 || {};
+  if (M1.some(function (_, k) { return a[k] == null; })) { toast(tr(['Vyber preklad ku každému slovu.', 'Minden szóhoz válassz fordítást.'])); return; }
+  var g = M1.filter(function (vi, k) { return a[k] === vi; }).length;
+  if (!S.pts.m1) setPts('m1', g, 8);
+  save(); rr('m1'); checkS1();
+};
+
+/* der / die / das sorting */
+var ART = [
+  ['der', 'Stern'], ['die', 'Kerze'], ['das', 'Geschenk'], ['der', 'Weihnachtsbaum'], ['die', 'Weihnachtskerze'],
+  ['das', 'Weihnachtsgeschenk'], ['der', 'Schneemann'], ['die', 'Glocke'], ['das', 'Feuerwerk']
+];
+var artSel = null;
+R.art = function () {
+  var el = $('#a-art'); if (!el) return;
+  var a = S.ans.art || {}, order = shuffle(ART.map(function (_, i) { return i; }), 'art');
+  var pool = order.filter(function (i) { return !a[i]; });
+  el.innerHTML = '<div class="pool" aria-label="' + tr(['Slová', 'Szavak']) + '">' + (pool.length ? pool.map(function (i) {
+    return '<button class="chip" data-a="artPick" data-k="' + i + '" aria-pressed="' + (artSel === i) + '">' + esc(ART[i][1]) + '</button>';
+  }).join('') : '<span class="small">' + tr(['Všetko roztriedené.', 'Minden a helyén.']) + '</span>') + '</div>' +
+    '<div class="zones">' + ['der', 'die', 'das'].map(function (z) {
+      var col = z === 'der' ? '#1d5fd1' : z === 'die' ? '#c2283f' : '#1f8a4d';
+      return '<button class="zone' + (artSel != null ? ' armed' : '') + '" style="--zc:' + col + '" data-a="artDrop" data-v="' + z + '"><h4 class="art-' + z + '">' + z + '</h4><span class="in">' +
+        ART.map(function (w, i) { return a[i] && a[i].z === z ? '<span class="chip placed">' + esc(w[1]) + '</span>' : ''; }).join('') + '</span></button>';
+    }).join('') + '</div>' +
+    (S.pts.art ? '<div class="fb ok"><b>' + tr(['Hotovo – na prvý pokus ', 'Kész – első próbára ']) + S.pts.art[0] + ' / ' + ART.length + '.</b> ' + tr(['Všimni si slová Weihnachts…: majú člen podľa posledného slova.', 'Figyeld meg a Weihnachts… szavakat: a névelőjük az utolsó szóé.']) + '</div>' : (artFb ? '<div class="fb ' + (artFb.ok ? 'ok' : 'no') + '">' + artFb.t + '</div>' : ''));
+};
+var artFb = null;
+A.artPick = function (el) { artSel = +el.getAttribute('data-k'); say(ART[artSel][1]); rr('art'); };
+A.artDrop = function (el) {
+  if (artSel == null) { toast(tr(['Najprv ťukni na slovo.', 'Először koppints egy szóra.'])); return; }
+  var z = el.getAttribute('data-v'), i = artSel, w = ART[i];
+  S.ans.art = S.ans.art || {}; S.ans.artFirst = S.ans.artFirst || {};
+  if (S.ans.artFirst[i] == null) S.ans.artFirst[i] = z === w[0] ? 1 : 0;
+  if (z === w[0]) { S.ans.art[i] = {z:z}; artSel = null; artFb = {ok:true, t:'<b>' + w[0] + ' ' + esc(w[1]) + '</b> ✓'}; }
+  else { artFb = {ok:false, t:tr(['Nie ', 'Nem ']) + '<b>' + z + '</b>. ' + tr(['Skús iný člen.', 'Próbálj másik névelőt.'])}; }
+  if (ART.every(function (_, k) { return S.ans.art[k]; }) && !S.pts.art) {
+    setPts('art', ART.filter(function (_, k) { return S.ans.artFirst[k]; }).length, ART.length);
+  }
+  save(); rr('art'); rr('zav1'); checkS1();
+};
+
+/* Pracovný list – úloha 1: scene */
+var U1 = [
+  {ok:['der weihnachtsbaum', 'der christbaum', 'der tannenbaum'], hint:'der Weihnachtsbaum'},
+  {ok:['der stern'], hint:'der Stern'},
+  {ok:['das geschenk', 'die geschenke'], hint:'das Geschenk'},
+  {ok:['die kerze', 'die kerzen'], hint:'die Kerze'},
+  {ok:['der schneemann'], hint:'der Schneemann'},
+  {ok:['die kugel', 'die kugeln', 'die weihnachtskugel', 'die christbaumkugel'], hint:'die Kugel'}
+];
+function sceneSVG() {
+  var s = 'stroke="#1E1B3A" stroke-width="3" stroke-linejoin="round"';
+  function num(x, y, n) { return '<g><circle cx="' + x + '" cy="' + y + '" r="13" fill="#FFC93C" stroke="#1E1B3A" stroke-width="2.5"/><text x="' + x + '" y="' + (y + 5) + '" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="700" font-size="15" fill="#1E1B3A">' + n + '</text></g>'; }
+  return '<svg viewBox="0 0 560 300" role="img" aria-label="' + tr(['Vianočná izba s očíslovanými vecami 1 až 6', 'Karácsonyi szoba 1-től 6-ig számozott tárgyakkal']) + '">' +
+    '<rect width="560" height="300" fill="#13284a"/><rect y="240" width="560" height="60" fill="#e9eef8"/>' +
+    '<rect x="380" y="40" width="140" height="110" rx="8" fill="#0b1a33" stroke="#e9eef8" stroke-width="5"/><path d="M450 40v110M380 95h140" stroke="#e9eef8" stroke-width="4"/>' +
+    '<circle cx="410" cy="60" r="3" fill="#fff"/><circle cx="495" cy="75" r="3" fill="#fff"/><circle cx="430" cy="125" r="3" fill="#fff"/>' +
+    '<g transform="translate(440 160)"><circle cx="0" cy="60" r="28" fill="#fff" ' + s + '/><circle cx="0" cy="18" r="20" fill="#fff" ' + s + '/><path d="M0 18l14 4-14 3z" fill="#FF8A3D"/><rect x="-14" y="-12" width="28" height="12" fill="#1E1B3A"/><circle cx="-6" cy="12" r="2" fill="#1E1B3A"/><circle cx="6" cy="12" r="2" fill="#1E1B3A"/></g>' +
+    '<path d="M170 40l75 95h-35l55 70h-35l55 50H55l55-50H75l55-70H95z" fill="#1F7A4D" ' + s + '/><rect x="155" y="255" width="30" height="25" fill="#8a5a2b" ' + s + '/>' +
+    '<path d="M170 8l8 16 17 2-12 12 3 17-16-8-16 8 3-17-12-12 17-2z" fill="#FFC93C" ' + s + '/>' +
+    '<circle cx="140" cy="150" r="11" fill="#C2283F" ' + s + '/><circle cx="210" cy="200" r="11" fill="#62D2F3" ' + s + '/><circle cx="120" cy="225" r="11" fill="#CDAEF7" ' + s + '/>' +
+    '<g transform="translate(250 230)"><rect x="0" y="10" width="70" height="50" fill="#FF8A80" ' + s + '/><rect x="-4" y="0" width="78" height="14" fill="#FF8A80" ' + s + '/><path d="M35 0v60" stroke="#FFC93C" stroke-width="8"/></g>' +
+    '<g transform="translate(330 200)"><rect x="0" y="20" width="18" height="45" rx="3" fill="#fff" ' + s + '/><path d="M9 2q10 10 0 16q-10-6 0-16z" fill="#FFC93C" ' + s + '/></g>' +
+    num(125, 90, 1) + num(205, 22, 2) + num(286, 222, 3) + num(365, 210, 4) + num(480, 148, 5) + num(148, 172, 6) + '</svg>';
+}
+R.u1 = function () {
+  var el = $('#a-u1'); if (!el) return;
+  var a = S.ws.u1, chk = !!S.pts.u1;
+  el.innerHTML = wsBox(1, tr(['Čo je na obrázku? Napíš slovo aj so členom.', 'Mi van a képen? Írd le a szót névelővel együtt.']),
+    '<div class="scene">' + sceneSVG() + '</div><p class="small mt">' + tr(['Príklad: <b>der Advent</b>. Člen (der/die/das) je povinný – bez neho je odpoveď len na polovicu správna a nepočíta sa.', 'Példa: <b>der Advent</b>. A névelő (der/die/das) kötelező – nélküle a válasz nem számít.']) + '</p>' +
+    '<div class="wsl mt">' + U1.map(function (u, i) {
+      var v = a[i] || '', ok = U1[i].ok.indexOf(normDe(v)) >= 0, cls = chk ? (ok ? 'ok' : 'no') : '';
+      return '<div class="wrow"><span class="no2">' + (i + 1) + '</span><input class="t fillin ' + cls + '" id="u1-' + i + '" data-in="u1" data-k="' + i + '" value="' + esc(v) + '" autocomplete="off" spellcheck="false" placeholder="der / die / das …">' + (chk ? spk(u.hint) : '') + '</div>';
+    }).join('') + '</div>' +
+    '<div class="row mt"><button class="btn" data-a="u1Chk">' + tr(['Skontrolovať', 'Ellenőrzés']) + '</button>' + (S.pts.u1 ? '<span class="tchip">' + tr(['Prvý pokus: ', 'Első próba: ']) + S.pts.u1[0] + ' / 6</span>' : '') + '</div>' +
+    (chk ? '<div class="fb ' + (U1.every(function (u, i) { return u.ok.indexOf(normDe(a[i])) >= 0; }) ? 'ok">' + tr(['Výborne, všetko sedí.', 'Kiváló, minden stimmel.']) : 'warn">' + tr(['Pri červených skontroluj člen a pravopis. Pomôžu karty vyššie. Riešenie: ', 'A pirosaknál ellenőrizd a névelőt és a helyesírást. Segítenek a fenti kártyák. Megoldás: ']) + U1.map(function (u, i) { return (i + 1) + ' ' + u.hint; }).join(', ')) + '</div>' : ''));
+};
+IN.u1 = function (el) { S.ws.u1[+el.getAttribute('data-k')] = el.value; el.classList.remove('ok', 'no'); saveLocal(); if (SYNC && LOGGED) SYNC.zmena(); };
+A.u1Chk = function () {
+  var a = S.ws.u1;
+  if (U1.some(function (_, i) { return !String(a[i] || '').trim(); })) { toast(tr(['Vyplň všetkých 6 políčok.', 'Töltsd ki mind a 6 mezőt.'])); return; }
+  if (!S.pts.u1) setPts('u1', U1.filter(function (u, i) { return u.ok.indexOf(normDe(a[i])) >= 0; }).length, 6);
+  save(); rr('u1'); checkS1();
+};
+
+/* záver + teória */
+var ZAV1 = {q:['Prečo je to „der Weihnachtsbaum“, hoci „die Weihnacht“?', 'Miért „der Weihnachtsbaum”, ha „die Weihnacht”?'],
+  o:[['Rozhoduje posledné slovo: der Baum.', 'Az utolsó szó dönt: der Baum.'], ['Rozhoduje prvé slovo: die Weihnacht.', 'Az első szó dönt: die Weihnacht.'], ['Všetky vianočné slová majú der.', 'Minden karácsonyi szó der.'], ['Je to náhoda, treba sa to naučiť.', 'Véletlen, meg kell tanulni.']],
+  fb:['Pri zložených slovách určuje člen vždy posledné slovo: das Weihnachtsgeschenk (das Geschenk), die Weihnachtskerze (die Kerze).', 'Az összetett szavaknál mindig az utolsó szó adja a névelőt: das Weihnachtsgeschenk (das Geschenk), die Weihnachtskerze (die Kerze).']};
+R.zav1 = function () {
+  var el = $('#a-zav1'); if (!el) return;
+  if (!S.pts.art) { el.innerHTML = '<div class="lockmsg"><svg class="i"><use href="#i-lock"/></svg> ' + tr(['Záver sa odomkne po triedení der/die/das.', 'A következtetés a der/die/das válogatás után nyílik meg.']) + '</div>'; return; }
+  el.innerHTML = '<div class="qrow"><p class="q">' + esc(tr(ZAV1.q)) + '</p>' + mcq('zav1', ZAV1, S.ans.zav1, 'zav1') + '</div>';
+};
+A.zav1 = function (el) { if (S.ans.zav1 != null) return; S.ans.zav1 = +el.getAttribute('data-v'); setPts('zav1', S.ans.zav1 === 0 ? 1 : 0, 1); save(); rr('zav1'); rr('teo1'); checkS1(); };
+R.teo1 = function () {
+  var el = $('#a-teo1'); if (!el) return;
+  if (S.ans.zav1 == null) { el.innerHTML = '<div class="lockmsg"><svg class="i"><use href="#i-lock"/></svg> ' + tr(['Teória sa odomkne po závere.', 'Az elmélet a következtetés után nyílik meg.']) + '</div>'; return; }
+  el.innerHTML = '<div class="teo">' + tr(['<p><b>Člen podstatného mena</b></p><p>Každé nemecké podstatné meno má člen: <b class="art-der">der</b> (mužský rod), <b class="art-die">die</b> (ženský rod), <b class="art-das">das</b> (stredný rod). Podstatné mená píšeme vždy <b>s veľkým písmenom</b>: der Stern, die Kerze.</p><p>Slovo sa uč vždy so členom. Nemecký rod sa často líši od slovenského: <b>das</b> Mädchen (dievča), <b>die</b> Kerze (sviečka).</p><p><b>Zložené slová</b> majú člen podľa <b>posledného</b> slova: die Weihnacht + <b class="art-der">der</b> Baum = <b class="art-der">der</b> Weihnachtsbaum.</p>',
+    '<p><b>A főnév névelője</b></p><p>Minden német főnévnek van névelője: <b class="art-der">der</b> (hímnem), <b class="art-die">die</b> (nőnem), <b class="art-das">das</b> (semlegesnem). A főneveket mindig <b>nagy kezdőbetűvel</b> írjuk: der Stern, die Kerze.</p><p>A szót mindig névelővel tanuld! A magyarban nincs nyelvtani nem, ezért ezt külön kell megjegyezni.</p><p>Az <b>összetett szavak</b> névelőjét az <b>utolsó</b> szó adja: die Weihnacht + <b class="art-der">der</b> Baum = <b class="art-der">der</b> Weihnachtsbaum.</p>']) + '</div>' + tipCmp(1);
+};
+function checkS1() { if (S.pts.m1 && S.pts.art && S.pts.u1 && S.ans.zav1 != null) markDone('s1'); }
+function s1HTML() {
+  return act('tip1', ['Hypotéza', 'Hipotézis'], tr(['Tvoj tip', 'A tipped']), null) +
+    act('voc', ['Obrázkový slovník', 'Képes szótár'], 'Bildwörterbuch', ['Farby členov: <b class="art-der">der</b> modrá, <b class="art-die">die</b> červená, <b class="art-das">das</b> zelená.', 'A névelők színei: <b class="art-der">der</b> kék, <b class="art-die">die</b> piros, <b class="art-das">das</b> zöld.']) +
+    act('m1', ['Spájanie', 'Párosítás'], tr(['Čo to znamená?', 'Mit jelent?']), ['Ku každému nemeckému slovu vyber preklad. Najprv si ho vypočuj.', 'Minden német szóhoz válaszd ki a fordítást. Előbb hallgasd meg.']) +
+    act('art', ['Triedenie', 'Válogatás'], 'Der, die oder das?', ['Ťukni na slovo, potom na škatuľu der, die alebo das. Ak nevieš, pozri sa do slovníka vyššie.', 'Koppints egy szóra, majd a der, die vagy das dobozra.']) +
+    act('u1', ['Pracovný list', 'Munkalap'], 'Was ist das?', null) +
+    act('zav1', ['Záver', 'Következtetés'], tr(['Čo z toho plynie?', 'Mi következik ebből?']), null) +
+    act('teo1', ['Teória', 'Elmélet'], tr(['Na zapamätanie', 'Jegyezd meg']), null);
+}
+/* ===== Š2 Traditionen ===== */
+var KAL = [
+  {d:'4. 12.', e:'der Barbaratag', x:['Barborin deň – odrežú sa vetvičky čerešne, majú rozkvitnúť na Vianoce.', 'Borbála-nap – cseresznyeágat vágnak, karácsonyra kivirágzik.']},
+  {d:'6. 12.', e:'der Nikolaustag', x:['Mikuláš – deti si večer predtým vyložia čižmy (der Stiefel).', 'Mikulás – a gyerekek előző este kiteszik a csizmájukat (der Stiefel).']},
+  {d:'24. 12.', e:'der Heiligabend', x:['Štedrý deň – večera a darčeky (die Bescherung).', 'Szenteste – vacsora és ajándékozás (die Bescherung).']},
+  {d:'25. 12.', e:'der erste Weihnachtstag', x:['Prvý sviatok vianočný.', 'Karácsony első napja.']},
+  {d:'26. 12.', e:'der zweite Weihnachtstag', x:['Druhý sviatok vianočný, v Rakúsku der Stephanitag (Štefan).', 'Karácsony második napja, Ausztriában der Stephanitag (István).']},
+  {d:'31. 12.', e:'Silvester', x:['Posledný deň roka – oslava, ohňostroj.', 'Az év utolsó napja – ünneplés, tűzijáték.']},
+  {d:'1. 1.', e:'das Neujahr', x:['Nový rok. Na Slovensku aj Deň vzniku Slovenskej republiky.', 'Újév. Szlovákiában a Szlovák Köztársaság megalakulásának napja is.']},
+  {d:'6. 1.', e:'die Heiligen Drei Könige', x:['Traja králi – koniec Vianoc.', 'Vízkereszt (Háromkirályok) – a karácsonyi időszak vége.']}
+];
+R.kal = function () {
+  var el = $('#a-kal'); if (!el) return;
+  var a = S.ans.kal || {}, chk = !!S.pts.kal, opts = shuffle(KAL.map(function (_, i) { return i; }), 'kal');
+  el.innerHTML = '<div class="tl">' + KAL.map(function (k, i) {
+    var v = a[i], cls = chk && v != null ? (v === i ? 'ok' : 'no') : '';
+    return '<div class="r"><span class="d">' + k.d + '</span><span class="row" style="flex-wrap:nowrap;gap:6px"><select class="' + cls + '" data-ch="kal" data-k="' + i + '" aria-label="' + k.d + '"><option value="">' + tr(['– čo je v tento deň? –', '– mi van ezen a napon? –']) + '</option>' +
+      opts.map(function (oi) { return '<option value="' + oi + '"' + (v === oi ? ' selected' : '') + '>' + esc(KAL[oi].e) + '</option>'; }).join('') + '</select>' + spk(k.e) + '</span></div>' +
+      (chk && v === i ? '<div class="small" style="margin:-4px 0 4px 106px">' + esc(tr(k.x)) + '</div>' : '');
+  }).join('') + '</div><div class="row mt"><button class="btn" data-a="kalChk">' + tr(['Skontrolovať', 'Ellenőrzés']) + '</button>' + (S.pts.kal ? '<span class="tchip">' + tr(['Prvý pokus: ', 'Első próba: ']) + S.pts.kal[0] + ' / 8</span>' : '') + '</div>';
+};
+CH.kal = function (el) { S.ans.kal = S.ans.kal || {}; S.ans.kal[+el.getAttribute('data-k')] = el.value === '' ? null : +el.value; el.classList.remove('ok', 'no'); save(); };
+A.kalChk = function () {
+  var a = S.ans.kal || {};
+  if (KAL.some(function (_, i) { return a[i] == null; })) { toast(tr(['Priraď všetkých 8 dní.', 'Párosítsd mind a 8 napot.'])); return; }
+  if (!S.pts.kal) setPts('kal', KAL.filter(function (_, i) { return a[i] === i; }).length, 8);
+  save(); rr('kal'); checkS2();
+};
+
+/* reading: Lena & Jonas */
+var LESE = [
+  'Hallo, ich bin Lena. Ich wohne in Graz, in Österreich.',
+  'Im Advent haben wir einen Adventskranz mit vier Kerzen.',
+  'Am 5. Dezember kommt der Krampus. Er ist schwarz und ein bisschen gruselig.',
+  'Am 6. Dezember bringt der Nikolaus Nüsse, Äpfel und Schokolade.',
+  'Am 24. Dezember ist Heiligabend. Am Abend bringt das Christkind die Geschenke.',
+  'Wir singen „Stille Nacht“. Das Lied kommt aus Österreich!',
+  'An Silvester gibt es ein Feuerwerk. Um Mitternacht tanzen viele Leute Walzer.',
+  'Am 1. Januar sagen wir: „Prosit Neujahr!“'
+];
+var LESE2 = ['Hi, ich bin Jonas aus Leipzig.', 'Bei uns bringt der Weihnachtsmann die Geschenke.', 'Am Heiligabend essen wir Würstchen mit Kartoffelsalat.'];
+var LGLOSS = [['gruselig = strašidelný', 'gruselig = ijesztő'], ['die Nüsse = orechy, die Äpfel = jablká', 'die Nüsse = dió, die Äpfel = alma'], ['um Mitternacht = o polnoci', 'um Mitternacht = éjfélkor'], ['das Würstchen = párok, der Kartoffelsalat = zemiakový šalát', 'das Würstchen = virsli, der Kartoffelsalat = krumplisaláta']];
+var RF = [
+  {t:'Lena wohnt in Deutschland.', a:0, x:['Lena býva v Grazi, v Rakúsku.', 'Lena Grazban, Ausztriában lakik.']},
+  {t:'Der Adventskranz hat vier Kerzen.', a:1, x:['Áno, štyri sviečky – štyri adventné nedele.', 'Igen, négy gyertya – négy adventi vasárnap.']},
+  {t:'Der Krampus kommt am 6. Dezember.', a:0, x:['Krampus prichádza 5. decembra, Nikolaus 6. decembra.', 'A Krampusz december 5-én jön, a Nikolaus december 6-án.']},
+  {t:'In Österreich bringt das Christkind die Geschenke.', a:1, x:['Áno, ako u nás Ježiško.', 'Igen, mint nálunk a Jézuska.']},
+  {t:'„Stille Nacht“ kommt aus Österreich.', a:1, x:['Áno, z Oberndorfu pri Salzburgu (1818).', 'Igen, Oberndorfból, Salzburg mellől (1818).']},
+  {t:'Bei Jonas bringt das Christkind die Geschenke.', a:0, x:['U Jonasa v Lipsku nosí darčeky der Weihnachtsmann.', 'Jonasnál Lipcsében a Weihnachtsmann hozza az ajándékot.']}
+];
+R.lese = function () {
+  var el = $('#a-lese'); if (!el) return;
+  var a = S.ans.rf || {};
+  el.innerHTML = '<div class="row" style="gap:12px;align-items:flex-start"><div style="flex:1 1 320px;min-width:0"><div class="row">' + ava(TEAM[0], 40) + '<b>Lena</b> ' + spk(LESE.join(' ')) + '<span class="small">' + tr(['celý text', 'az egész szöveg']) + '</span></div><div class="read mt">' +
+    LESE.map(function (t) { return '<p>' + spk(t, true) + '<span lang="de">' + esc(t) + '</span></p>'; }).join('') + '</div>' +
+    '<div class="row mt">' + ava(TEAM[1], 40) + '<b>Jonas</b> ' + spk(LESE2.join(' ')) + '</div><div class="read mt">' + LESE2.map(function (t) { return '<p>' + spk(t, true) + '<span lang="de">' + esc(t) + '</span></p>'; }).join('') + '</div>' +
+    '<p class="small mt">' + LGLOSS.map(function (g) { return esc(tr(g)); }).join(' · ') + '</p></div></div>' +
+    '<h4 class="mt" style="font-size:1.05rem">Richtig oder falsch?</h4><div style="max-width:760px">' + RF.map(function (r, i) {
+      var v = a[i];
+      return '<div class="rf"><span><b lang="de">' + esc(r.t) + '</b>' + (v != null ? '<br><span class="small">' + (v === r.a ? '✓ ' : '✗ ') + esc(tr(r.x)) + '</span>' : '') + '</span><span class="row">' +
+        [1, 0].map(function (b) { return '<button class="btn ghost small-b ' + (v != null && b === r.a ? 'ok' : v === b ? 'no' : '') + '" data-a="rf" data-k="' + i + '" data-v="' + b + '"' + (v != null ? ' aria-disabled="true"' : '') + '>' + (b ? 'richtig' : 'falsch') + '</button>'; }).join('') + '</span></div>';
+    }).join('') + '</div>' + (S.pts.rf ? '<div class="fb ok"><b>' + S.pts.rf[0] + ' / ' + RF.length + '</b> ' + tr(['správne.', 'helyes.']) + '</div>' : '');
+};
+A.rf = function (el) {
+  var i = +el.getAttribute('data-k'); S.ans.rf = S.ans.rf || {}; if (S.ans.rf[i] != null) return;
+  S.ans.rf[i] = +el.getAttribute('data-v');
+  if (RF.every(function (_, k) { return S.ans.rf[k] != null; })) setPts('rf', RF.filter(function (r, k) { return S.ans.rf[k] === r.a; }).length, RF.length);
+  save(); rr('lese'); checkS2();
+};
+
+/* sorting: SK / DE+AT / both */
+var TS = [
+  {w:'die Krautsuppe', sk:'kapustnica', hu:'káposztaleves', z:'sk'},
+  {w:'Oblaten mit Honig', sk:'oblátky s medom', hu:'ostya mézzel', z:'sk'},
+  {w:'das goldene Ferkel', sk:'zlaté prasiatko (kto sa postí, uvidí ho)', hu:'aranymalac (aki böjtöl, meglátja)', z:'sk'},
+  {w:'der Krampus', sk:'Krampus, strašidelný sprievodca Mikuláša', hu:'Krampusz, a Mikulás ijesztő kísérője', z:'de'},
+  {w:'Würstchen mit Kartoffelsalat', sk:'párky so zemiakovým šalátom na Štedrý večer', hu:'virsli krumplisalátával szenteste', z:'de'},
+  {w:'das Neujahrskonzert in Wien', sk:'novoročný koncert vo Viedni', hu:'bécsi újévi koncert', z:'de'},
+  {w:'„Dinner for One“ im Fernsehen', sk:'krátky film na Silvestra v TV', hu:'rövid film szilveszterkor a tévében', z:'de'},
+  {w:'der Adventskranz', sk:'adventný veniec', hu:'adventi koszorú', z:'both'},
+  {w:'der Nikolaus', sk:'Mikuláš', hu:'Mikulás', z:'both'},
+  {w:'das Christkind', sk:'Ježiško (Rakúsko, južné Nemecko)', hu:'Jézuska (Ausztria, Dél-Németország)', z:'both'},
+  {w:'das Feuerwerk an Silvester', sk:'ohňostroj na Silvestra', hu:'tűzijáték szilveszterkor', z:'both'}
+];
+var TZ = {sk:['In der Slowakei', ['Na Slovensku', 'Szlovákiában']], de:['In Deutschland / Österreich', ['V Nemecku / Rakúsku', 'Németországban / Ausztriában']], both:['Überall', ['Všade (oboje)', 'Mindenhol (mindkettő)']]};
+var tsSel = null, tsFb = null;
+R.ts = function () {
+  var el = $('#a-ts'); if (!el) return;
+  var a = S.ans.ts || {}, order = shuffle(TS.map(function (_, i) { return i; }), 'ts'), pool = order.filter(function (i) { return !a[i]; });
+  el.innerHTML = '<div class="pool">' + (pool.length ? pool.map(function (i) { return '<button class="chip" data-a="tsPick" data-k="' + i + '" aria-pressed="' + (tsSel === i) + '"><span lang="de">' + esc(TS[i].w) + '</span><span class="tr">' + esc(LI ? TS[i].hu : TS[i].sk) + '</span></button>'; }).join('') : '<span class="small">' + tr(['Všetko roztriedené.', 'Minden a helyén.']) + '</span>') + '</div>' +
+    '<div class="zones">' + ['sk', 'de', 'both'].map(function (z) {
+      var col = z === 'sk' ? '#1d5fd1' : z === 'de' ? '#c2283f' : '#1f8a4d';
+      return '<button class="zone' + (tsSel != null ? ' armed' : '') + '" style="--zc:' + col + '" data-a="tsDrop" data-v="' + z + '"><h4>' + esc(TZ[z][0]) + '</h4><span class="small">' + esc(tr(TZ[z][1])) + '</span><span class="in">' +
+        TS.map(function (t, i) { return a[i] === z ? '<span class="chip placed">' + esc(t.w) + '</span>' : ''; }).join('') + '</span></button>';
+    }).join('') + '</div>' +
+    (S.pts.ts ? '<div class="fb ok"><b>' + tr(['Hotovo – na prvý pokus ', 'Kész – első próbára ']) + S.pts.ts[0] + ' / ' + TS.length + '.</b></div>' : tsFb ? '<div class="fb ' + (tsFb.ok ? 'ok' : 'no') + '">' + tsFb.t + '</div>' : '');
+};
+A.tsPick = function (el) { tsSel = +el.getAttribute('data-k'); say(TS[tsSel].w); rr('ts'); };
+A.tsDrop = function (el) {
+  if (tsSel == null) { toast(tr(['Najprv ťukni na kartičku.', 'Először koppints egy kártyára.'])); return; }
+  var z = el.getAttribute('data-v'), i = tsSel, t = TS[i];
+  S.ans.ts = S.ans.ts || {}; S.ans.tsFirst = S.ans.tsFirst || {};
+  if (S.ans.tsFirst[i] == null) S.ans.tsFirst[i] = z === t.z ? 1 : 0;
+  if (z === t.z) { S.ans.ts[i] = z; tsSel = null; tsFb = {ok:true, t:'<b>' + esc(t.w) + '</b> ✓ ' + esc(LI ? t.hu : t.sk)}; }
+  else tsFb = {ok:false, t:tr(['Ešte raz. Pomôcka: prečítaj si text Leny a Jonasa vyššie.', 'Még egyszer. Segítség: olvasd el fent Lena és Jonas szövegét.'])};
+  if (TS.every(function (_, k) { return S.ans.ts[k]; }) && !S.pts.ts) setPts('ts', TS.filter(function (_, k) { return S.ans.tsFirst[k]; }).length, TS.length);
+  save(); rr('ts'); rr('zav2'); checkS2();
+};
+
+/* Pracovný list – úloha 2: gaps */
+var U2 = [
+  {pre:'In der Slowakei bringt', post:'die Geschenke.', ok:['das christkind', 'christkind', 'jezisko', 'das jezisko'], sol:'das Christkind'},
+  {pre:'In Norddeutschland bringt', post:'die Geschenke.', ok:['der weihnachtsmann', 'weihnachtsmann'], sol:'der Weihnachtsmann'},
+  {pre:'Am 6. Dezember kommt', post:'.', ok:['der nikolaus', 'nikolaus'], sol:'der Nikolaus'},
+  {pre:'Am Heiligabend essen wir in der Slowakei', post:'und Karpfen.', ok:['krautsuppe', 'die krautsuppe', 'kapustnica', 'oblaten', 'oblaten mit honig'], sol:'Krautsuppe'},
+  {pre:'Am 31. Dezember ist', post:'.', ok:['silvester'], sol:'Silvester'},
+  {pre:'Am 1. Januar sagen wir: „Ein gutes neues', post:'!“', ok:['jahr'], sol:'Jahr'}
+];
+R.u2 = function () {
+  var el = $('#a-u2'); if (!el) return;
+  var a = S.ws.u2, chk = !!S.pts.u2;
+  el.innerHTML = wsBox(2, tr(['Doplň vety o Vianociach.', 'Egészítsd ki a karácsonyi mondatokat.']),
+    '<div class="bank">' + shuffle(U2.map(function (u) { return u.sol; }), 'u2b').map(function (w) { return '<span>' + esc(w) + '</span>'; }).join('') + '</div>' +
+    '<div class="wsl">' + U2.map(function (u, i) {
+      var v = a[i] || '', ok = u.ok.indexOf(normDe(v)) >= 0;
+      return '<div class="wrow"><span class="no2">' + (i + 1) + '</span><span lang="de" style="line-height:2">' + esc(u.pre) + ' <input class="fillin ' + (chk ? (ok ? 'ok' : 'no') : '') + '" id="u2-' + i + '" data-in="u2" data-k="' + i + '" value="' + esc(v) + '" autocomplete="off" spellcheck="false" size="14" aria-label="' + (i + 1) + '"> ' + esc(u.post) + '</span>' + spk(u.pre + ' ' + u.sol + ' ' + u.post.replace(/[„“]/g, '')) + '</div>';
+    }).join('') + '</div><p class="small mt">' + tr(['Reproduktor prečíta celú správnu vetu – použi ho až na kontrolu!', 'A hangszóró a teljes helyes mondatot felolvassa – csak ellenőrzésre használd!']) + '</p>' +
+    '<div class="row mt"><button class="btn" data-a="u2Chk">' + tr(['Skontrolovať', 'Ellenőrzés']) + '</button>' + (S.pts.u2 ? '<span class="tchip">' + tr(['Prvý pokus: ', 'Első próba: ']) + S.pts.u2[0] + ' / 6</span>' : '') + '</div>' +
+    (chk && !U2.every(function (u, i) { return u.ok.indexOf(normDe(a[i])) >= 0; }) ? '<div class="fb warn">' + tr(['Riešenie: ', 'Megoldás: ']) + U2.map(function (u, i) { return (i + 1) + ' ' + u.sol; }).join(', ') + '</div>' : ''));
+};
+IN.u2 = function (el) { S.ws.u2[+el.getAttribute('data-k')] = el.value; el.classList.remove('ok', 'no'); saveLocal(); if (SYNC && LOGGED) SYNC.zmena(); };
+A.u2Chk = function () {
+  var a = S.ws.u2;
+  if (U2.some(function (_, i) { return !String(a[i] || '').trim(); })) { toast(tr(['Vyplň všetkých 6 viet.', 'Töltsd ki mind a 6 mondatot.'])); return; }
+  if (!S.pts.u2) setPts('u2', U2.filter(function (u, i) { return u.ok.indexOf(normDe(a[i])) >= 0; }).length, 6);
+  save(); rr('u2'); checkS2();
+};
+
+var ZAV2 = {q:['Čo platí o tom, kto nosí darčeky?', 'Mi igaz arra, ki hozza az ajándékot?'],
+  o:[['Na Slovensku aj v Rakúsku Ježiško (das Christkind), na severe Nemecka der Weihnachtsmann.', 'Szlovákiában és Ausztriában is a Jézuska (das Christkind), Észak-Németországban a Weihnachtsmann.'],
+    ['Všade v nemecky hovoriacich krajinách der Weihnachtsmann.', 'Minden német nyelvű országban a Weihnachtsmann.'],
+    ['V Rakúsku nosí darčeky der Krampus.', 'Ausztriában a Krampusz hozza az ajándékot.'],
+    ['V Nemecku nosí darčeky der Nikolaus 24. decembra.', 'Németországban a Nikolaus hozza az ajándékot december 24-én.']],
+  fb:['Tradície sa líšia podľa regiónu: juh (Rakúsko, Bavorsko) má Christkind, sever a východ Nemecka Weihnachtsmann.', 'A hagyomány tájanként eltér: délen (Ausztria, Bajorország) a Christkind, Németország északi és keleti részén a Weihnachtsmann.']};
+R.zav2 = function () {
+  var el = $('#a-zav2'); if (!el) return;
+  if (!S.pts.ts) { el.innerHTML = '<div class="lockmsg"><svg class="i"><use href="#i-lock"/></svg> ' + tr(['Záver sa odomkne po triedení tradícií.', 'A következtetés a hagyományok válogatása után nyílik meg.']) + '</div>'; return; }
+  el.innerHTML = '<div class="qrow"><p class="q">' + esc(tr(ZAV2.q)) + '</p>' + mcq('zav2', ZAV2, S.ans.zav2, 'zav2') + '</div>';
+};
+A.zav2 = function (el) { if (S.ans.zav2 != null) return; S.ans.zav2 = +el.getAttribute('data-v'); setPts('zav2', S.ans.zav2 === 0 ? 1 : 0, 1); save(); rr('zav2'); rr('teo2'); checkS2(); };
+R.teo2 = function () {
+  var el = $('#a-teo2'); if (!el) return;
+  if (S.ans.zav2 == null) { el.innerHTML = '<div class="lockmsg"><svg class="i"><use href="#i-lock"/></svg> ' + tr(['Teória sa odomkne po závere.', 'Az elmélet a következtetés után nyílik meg.']) + '</div>'; return; }
+  el.innerHTML = '<div class="teo">' + tr(['<p><b>Vianoce u nás a u susedov</b></p><p><b>Spoločné:</b> advent a adventný veniec, Mikuláš 6. decembra, stromček, darčeky večer 24. decembra (die Bescherung), ohňostroj na Silvestra.</p><p><b>Rakúsko a južné Nemecko:</b> darčeky nosí <b>das Christkind</b>, 5. decembra chodí <b>der Krampus</b>, 1. januára novoročný koncert vo Viedni. <b>Severné Nemecko:</b> darčeky nosí <b>der Weihnachtsmann</b>, na Štedrý večer často párky so zemiakovým šalátom.</p><p><b>Slovensko:</b> oblátky s medom, kapustnica, kapor so šalátom, zlaté prasiatko, 1. januára aj štátny sviatok.</p><p>Dátum po nemecky: <b>am 6. Dezember</b> (am sechsten Dezember), <b>am 24. Dezember</b>.</p>',
+    '<p><b>Karácsony nálunk és a szomszédoknál</b></p><p><b>Közös:</b> advent és adventi koszorú, Mikulás december 6-án, karácsonyfa, ajándékozás december 24-én este (die Bescherung), tűzijáték szilveszterkor.</p><p><b>Ausztria és Dél-Németország:</b> az ajándékot <b>das Christkind</b> hozza, december 5-én jár <b>der Krampus</b>, január 1-jén újévi koncert Bécsben. <b>Észak-Németország:</b> az ajándékot <b>der Weihnachtsmann</b> hozza, szenteste gyakran virsli krumplisalátával.</p><p><b>Szlovákia:</b> ostya mézzel, káposztaleves, ponty salátával, aranymalac, január 1. állami ünnep is.</p><p>A dátum németül: <b>am 6. Dezember</b> (am sechsten Dezember), <b>am 24. Dezember</b>.</p>']) + '</div>' + tipCmp(2);
+};
+function checkS2() { if (S.pts.kal && S.pts.rf && S.pts.ts && S.pts.u2 && S.ans.zav2 != null) markDone('s2'); }
+function s2HTML() {
+  return act('tip2', ['Hypotéza', 'Hipotézis'], tr(['Tvoj tip', 'A tipped']), null) +
+    act('kal', ['Kalendár', 'Naptár'], 'Der Weihnachtskalender', ['Ku každému dátumu vyber sviatok. Reproduktor ho prečíta.', 'Minden dátumhoz válaszd ki az ünnepet. A hangszóró felolvassa.']) +
+    act('lese', ['Čítanie s počúvaním', 'Olvasás hallgatással'], tr(['Lena a Jonas píšu', 'Lena és Jonas írnak']), ['Vypočuj si každú vetu a čítaj spolu s ňou. Potom rozhodni: richtig (pravda) alebo falsch (nepravda).', 'Hallgasd meg minden mondatot, és olvasd vele együtt. Aztán döntsd el: richtig (igaz) vagy falsch (hamis).']) +
+    act('ts', ['Triedenie', 'Válogatás'], tr(['Kde je to tradícia?', 'Hol hagyomány ez?']), ['Ťukni na kartičku a potom na správnu krajinu.', 'Koppints egy kártyára, majd a megfelelő országra.']) +
+    act('u2', ['Pracovný list', 'Munkalap'], 'Weihnachten bei uns', null) +
+    act('zav2', ['Záver', 'Következtetés'], tr(['Čo z toho plynie?', 'Mi következik ebből?']), null) +
+    act('teo2', ['Teória', 'Elmélet'], tr(['Na zapamätanie', 'Jegyezd meg']), null);
+}
+/* ===== Š3 Weihnachtslieder ===== */
+function yt(q, label) { return '<a class="yt" href="https://www.youtube.com/results?search_query=' + encodeURIComponent(q) + '" target="_blank" rel="noopener"><svg class="i"><use href="#i-play"/></svg>' + esc(label || tr(['Vypočuť na YouTube', 'Meghallgatni a YouTube-on'])) + '</a>'; }
+var STILLE = [
+  ['Stille Nacht, heilige ', 'Nacht', '!'],
+  ['Alles ', 'schläft', ', einsam wacht'],
+  ['nur das traute hochheilige Paar.', null, ''],
+  ['Holder Knabe im lockigen ', 'Haar', ','],
+  ['schlaf in himmlischer ', 'Ruh', '!'],
+  ['Schlaf in himmlischer Ruh!', null, '']
+];
+var STILLE_O = {0:['Nacht', 'Acht', 'Macht'], 1:['schläft', 'schreibt', 'spielt'], 3:['Haar', 'Jahr', 'Paar'], 4:['Ruh', 'Schuh', 'zu']};
+var STILLE_GL = [['still = tichý', 'still = csendes'], ['heilig = svätý', 'heilig = szent'], ['alles schläft = všetko spí', 'alles schläft = minden alszik'], ['der Knabe = chlapec', 'der Knabe = fiú'], ['die Ruh(e) = pokoj', 'die Ruh(e) = nyugalom']];
+function lineText(l) { return l[0] + (l[1] || '') + l[2]; }
+R.stille = function () {
+  var el = $('#a-stille'); if (!el) return;
+  var a = S.ans.st || {}, chk = !!S.pts.st;
+  el.innerHTML = '<div class="note">' + tr(['<b>Stille Nacht</b> (Tichá noc) zaznela prvýkrát na Štedrý večer <b>1818</b> v kostole v <b>Oberndorfe pri Salzburgu</b> (Rakúsko). Text napísal Joseph Mohr, hudbu Franz Xaver Gruber. Dnes ju spievajú vo viac ako 300 jazykoch.', 'A <b>Stille Nacht</b> (Csendes éj) <b>1818</b> szentestéjén csendült fel először az <b>Oberndorf</b> (Salzburg mellett, Ausztria) templomában. Szövegét Joseph Mohr, zenéjét Franz Xaver Gruber írta. Ma több mint 300 nyelven éneklik.']) + '</div>' +
+    '<div class="row">' + yt('Stille Nacht heilige Nacht Lied') + spk(STILLE.map(lineText).join(' '), true) + '<span class="small">' + tr(['prečítať celú slohu', 'az egész versszak felolvasása']) + '</span></div>' +
+    '<div class="lyr mt" lang="de">' + STILLE.map(function (l, i) {
+      var inner = esc(l[0]);
+      if (l[1]) {
+        var v = a[i], cls = chk ? (v === l[1] ? 'ok' : 'no') : '';
+        inner += '<select class="fillin ' + cls + '" data-ch="st" data-k="' + i + '" aria-label="' + tr(['Chýbajúce slovo', 'Hiányzó szó']) + ' ' + (i + 1) + '"><option value="">…</option>' + shuffle(STILLE_O[i], 'st' + i).map(function (o) { return '<option' + (v === o ? ' selected' : '') + '>' + esc(o) + '</option>'; }).join('') + '</select>';
+      }
+      inner += esc(l[2]);
+      return '<div class="ln2">' + spk(lineText(l), true) + '<span>' + inner + '</span></div>';
+    }).join('') + '</div><p class="small mt">' + STILLE_GL.map(function (g) { return esc(tr(g)); }).join(' · ') + '</p>' +
+    '<div class="row mt"><button class="btn" data-a="stChk">' + tr(['Skontrolovať', 'Ellenőrzés']) + '</button>' + (S.pts.st ? '<span class="tchip">' + tr(['Prvý pokus: ', 'Első próba: ']) + S.pts.st[0] + ' / 4</span>' : '') + '</div>' +
+    (chk ? '<div class="fb ok">' + tr(['Pomôcka: slová sa rýmujú – Nacht/wacht, Paar/Haar. Teraz si slohu prečítaj nahlas spolu s reproduktorom.', 'Segítség: a szavak rímelnek – Nacht/wacht, Paar/Haar. Most olvasd fel hangosan a versszakot a hangszóróval együtt.']) + '</div>' : '');
+};
+CH.st = function (el) { S.ans.st = S.ans.st || {}; S.ans.st[+el.getAttribute('data-k')] = el.value || null; el.classList.remove('ok', 'no'); save(); };
+A.stChk = function () {
+  var a = S.ans.st || {}, keys = [0, 1, 3, 4];
+  if (keys.some(function (k) { return !a[k]; })) { toast(tr(['Doplň všetky 4 slová.', 'Pótold mind a 4 szót.'])); return; }
+  if (!S.pts.st) setPts('st', keys.filter(function (k) { return a[k] === STILLE[k][1]; }).length, 4);
+  save(); rr('stille'); checkS3();
+};
+
+var SCHNEE = ['Leise rieselt der Schnee,', 'still und starr ruht der See,', 'weihnachtlich glänzet der Wald:', 'Freue dich, Christkind kommt bald!'];
+var SCH_M = [
+  {w:'leise', sk:'potichu', hu:'halkan'}, {w:'der Schnee', sk:'sneh', hu:'hó'}, {w:'der See', sk:'jazero', hu:'tó'}, {w:'der Wald', sk:'les', hu:'erdő'}, {w:'bald', sk:'čoskoro', hu:'hamarosan'}
+];
+R.schnee = function () {
+  var el = $('#a-schnee'); if (!el) return;
+  var a = S.ans.sch || {}, chk = !!S.pts.sch, opts = shuffle(SCH_M.map(function (_, i) { return i; }), 'scho');
+  el.innerHTML = '<div class="note">' + tr(['<b>Leise rieselt der Schnee</b> (Potichu padá sneh) napísal farár Eduard Ebel v roku <b>1895</b>. Je to jedna z najznámejších detských vianočných piesní v Nemecku a Rakúsku.', 'A <b>Leise rieselt der Schnee</b> (Halkan hull a hó) című dalt Eduard Ebel lelkész írta <b>1895</b>-ben. Németország és Ausztria egyik legismertebb gyermek-karácsonyi dala.']) + '</div>' +
+    '<div class="row">' + yt('Leise rieselt der Schnee Lied') + spk(SCHNEE.join(' '), true) + '</div>' +
+    '<div class="lyr mt" lang="de">' + SCHNEE.map(function (l) { return '<div class="ln2">' + spk(l, true) + '<span>' + esc(l) + '</span></div>'; }).join('') + '</div>' +
+    '<p class="mt" style="font-weight:800">' + tr(['Čo znamenajú slová z piesne?', 'Mit jelentenek a dal szavai?']) + '</p><div class="tl">' + SCH_M.map(function (m, i) {
+      var v = a[i], cls = chk && v != null ? (v === i ? 'ok' : 'no') : '';
+      return '<div class="pair">' + spk(m.w) + '<label class="row" style="flex-wrap:nowrap;gap:8px"><span style="min-width:7em">' + deW(m.w) + '</span><select class="' + cls + '" data-ch="sch" data-k="' + i + '"><option value="">' + tr(['– vyber –', '– válassz –']) + '</option>' + opts.map(function (oi) { return '<option value="' + oi + '"' + (v === oi ? ' selected' : '') + '>' + esc(LI ? SCH_M[oi].hu : SCH_M[oi].sk) + '</option>'; }).join('') + '</select></label></div>';
+    }).join('') + '</div><div class="row mt"><button class="btn" data-a="schChk">' + tr(['Skontrolovať', 'Ellenőrzés']) + '</button>' + (S.pts.sch ? '<span class="tchip">' + tr(['Prvý pokus: ', 'Első próba: ']) + S.pts.sch[0] + ' / 5</span>' : '') + '</div>';
+};
+CH.sch = function (el) { S.ans.sch = S.ans.sch || {}; S.ans.sch[+el.getAttribute('data-k')] = el.value === '' ? null : +el.value; el.classList.remove('ok', 'no'); save(); };
+A.schChk = function () {
+  var a = S.ans.sch || {};
+  if (SCH_M.some(function (_, i) { return a[i] == null; })) { toast(tr(['Priraď všetkých 5 slov.', 'Párosítsd mind az 5 szót.'])); return; }
+  if (!S.pts.sch) setPts('sch', SCH_M.filter(function (_, i) { return a[i] === i; }).length, 5);
+  save(); rr('schnee'); checkS3();
+};
+
+/* Drei Haselnüsse – no lyrics (copyright), link + activity */
+var KUSS = [
+  {w:'Küss mich!', sk:'Pobozkaj ma!', hu:'Csókolj meg!'},
+  {w:'Halt mich!', sk:'Drž ma! (Objím ma!)', hu:'Tarts meg! (Ölelj át!)'},
+  {w:'Lieb mich!', sk:'Ľúb ma!', hu:'Szeress!'}
+];
+var KUSS_Q = {q:['Ako sa volá rozprávka po nemecky?', 'Mi a mese német címe?'], o:[['Drei Haselnüsse für Aschenbrödel', 'Drei Haselnüsse für Aschenbrödel'], ['Drei Äpfel für Schneewittchen', 'Drei Äpfel für Schneewittchen'], ['Der Weihnachtsmann und das Pferd', 'Der Weihnachtsmann und das Pferd'], ['Stille Nacht im Wald', 'Stille Nacht im Wald']],
+  fb:['Aschenbrödel = Popoluška. Die Haselnuss = lieskový oriešok.', 'Aschenbrödel = Hamupipőke. Die Haselnuss = mogyoró.']};
+R.kuss = function () {
+  var el = $('#a-kuss'); if (!el) return;
+  var a = S.ans.ku || {}, chk = !!S.pts.ku, opts = shuffle([0, 1, 2], 'kuo');
+  el.innerHTML = '<div class="note">' + tr(['Rozprávku <b>Tri oriešky pre Popolušku</b> (1973) natočili spolu Československo a NDR. Nemecky sa volá <b>„Drei Haselnüsse für Aschenbrödel“</b> a v Nemecku, Rakúsku aj u nás ju vysielajú každé Vianoce. Českú pieseň „Kdepak ty ptáčku hnízdo máš“ spieval Karel Gott. Nemecká pieseň na melódiu Karla Svobodu sa volá <b>„Küss mich, halt mich, lieb mich“</b> (spieva Ella Endlich, 2009).', 'A <b>Három mogyoró Hamupipőkének</b> (1973) című mesét Csehszlovákia és az NDK közösen forgatta. Németül <b>„Drei Haselnüsse für Aschenbrödel”</b> a címe, és Németországban, Ausztriában és nálunk is minden karácsonykor vetítik. A cseh dalt („Kdepak ty ptáčku hnízdo máš”) Karel Gott énekelte. A Karel Svoboda dallamára írt német dal címe <b>„Küss mich, halt mich, lieb mich”</b> (Ella Endlich, 2009).']) + '</div>' +
+    '<div class="row">' + yt('Ella Endlich Küss mich halt mich lieb mich', tr(['Pieseň na YouTube', 'A dal a YouTube-on'])) + '<span class="small">' + tr(['Text piesne je chránený autorským právom, preto ho tu nie je – vypočuj si ho cez odkaz.', 'A dalszöveg szerzői jogi védelem alatt áll, ezért nincs itt – hallgasd meg a linken.']) + '</span></div>' +
+    '<p class="mt" style="font-weight:800">' + tr(['Názov piesne sú tri prosby (rozkazovací spôsob). Čo znamenajú?', 'A dal címe három kérés (felszólító mód). Mit jelentenek?']) + '</p><div class="tl">' + KUSS.map(function (k, i) {
+      var v = a[i], cls = chk && v != null ? (v === i ? 'ok' : 'no') : '';
+      return '<div class="pair">' + spk(k.w) + '<label class="row" style="flex-wrap:nowrap;gap:8px"><span class="de" style="min-width:6.5em">' + esc(k.w) + '</span><select class="' + cls + '" data-ch="ku" data-k="' + i + '"><option value="">' + tr(['– vyber –', '– válassz –']) + '</option>' + opts.map(function (oi) { return '<option value="' + oi + '"' + (v === oi ? ' selected' : '') + '>' + esc(LI ? KUSS[oi].hu : KUSS[oi].sk) + '</option>'; }).join('') + '</select></label></div>';
+    }).join('') + '</div><div class="row mt"><button class="btn" data-a="kuChk">' + tr(['Skontrolovať', 'Ellenőrzés']) + '</button>' + (S.pts.ku ? '<span class="tchip">' + tr(['Prvý pokus: ', 'Első próba: ']) + S.pts.ku[0] + ' / 3</span>' : '') + '</div>' +
+    (chk ? '<p class="small mt">' + tr(['Sloveso: küssen (bozkávať), halten (držať), lieben (ľúbiť). „mich“ = ma, mňa.', 'Ige: küssen (csókolni), halten (tartani), lieben (szeretni). „mich” = engem.']) + '</p>' : '') +
+    '<div class="qrow"><p class="q">' + esc(tr(KUSS_Q.q)) + ' <span class="kind">XP</span></p>' + mcq('kq', KUSS_Q, S.ans.kq, 'kq') + '</div>';
+};
+CH.ku = function (el) { S.ans.ku = S.ans.ku || {}; S.ans.ku[+el.getAttribute('data-k')] = el.value === '' ? null : +el.value; el.classList.remove('ok', 'no'); save(); };
+A.kuChk = function () {
+  var a = S.ans.ku || {};
+  if (KUSS.some(function (_, i) { return a[i] == null; })) { toast(tr(['Priraď všetky 3.', 'Párosítsd mind a 3-at.'])); return; }
+  if (!S.pts.ku) setPts('ku', KUSS.filter(function (_, i) { return a[i] === i; }).length, 3);
+  save(); rr('kuss'); checkS3();
+};
+A.kq = function (el) { if (S.ans.kq != null) return; S.ans.kq = +el.getAttribute('data-v'); addXP(S.ans.kq === 0 ? 5 : 1, 'kq'); save(); rr('kuss'); };
+
+/* Pracovný list – úloha 3: listening dictation */
+var U3 = [
+  {s:'Wir singen ein Lied.', pre:'Wir singen ein', post:'.', ok:['lied']},
+  {s:'Der Schnee ist weiß.', pre:'Der Schnee ist', post:'.', ok:['weiss']},
+  {s:'Ich backe Plätzchen.', pre:'Ich backe', post:'.', ok:['plaetzchen']},
+  {s:'Das Geschenk ist für dich.', pre:'Das', post:'ist für dich.', ok:['geschenk']}
+];
+R.u3 = function () {
+  var el = $('#a-u3'); if (!el) return;
+  var a = S.ws.u3, chk = !!S.pts.u3;
+  el.innerHTML = wsBox(3, tr(['Počúvaj a napíš chýbajúce slovo (diktát).', 'Hallgasd meg, és írd le a hiányzó szót (diktálás).']),
+    '<p class="small">' + tr(['Ťukni na reproduktor (aj viackrát, korytnačka = pomaly) a napíš, čo chýba. Pozor na veľké písmená a ä, ß – ak ich nemáš na klávesnici, napíš ae, ss.', 'Koppints a hangszóróra (akár többször, teknős = lassan), és írd le, ami hiányzik. Figyelj a nagybetűkre és az ä, ß betűkre – ha nincs a billentyűzeteden, írj ae-t, ss-t.']) + '</p><div class="wsl mt">' +
+    U3.map(function (u, i) {
+      var v = a[i] || '', ok = u.ok.indexOf(normDe(v)) >= 0;
+      return '<div class="wrow"><span class="no2">' + (i + 1) + '</span><span lang="de" style="line-height:2">' + esc(u.pre) + ' <input class="fillin ' + (chk ? (ok ? 'ok' : 'no') : '') + '" id="u3-' + i + '" data-in="u3" data-k="' + i + '" value="' + esc(v) + '" autocomplete="off" spellcheck="false" size="12" aria-label="' + (i + 1) + '"> ' + esc(u.post) + (chk && !ok ? ' <span class="small">(' + esc(u.s) + ')</span>' : '') + '</span><span class="row" style="gap:4px">' + spk(u.s, true) + '</span></div>';
+    }).join('') + '</div><div class="row mt"><button class="btn" data-a="u3Chk">' + tr(['Skontrolovať', 'Ellenőrzés']) + '</button>' + (S.pts.u3 ? '<span class="tchip">' + tr(['Prvý pokus: ', 'Első próba: ']) + S.pts.u3[0] + ' / 4</span>' : '') + '</div>');
+};
+IN.u3 = function (el) { S.ws.u3[+el.getAttribute('data-k')] = el.value; el.classList.remove('ok', 'no'); saveLocal(); if (SYNC && LOGGED) SYNC.zmena(); };
+A.u3Chk = function () {
+  var a = S.ws.u3;
+  if (U3.some(function (_, i) { return !String(a[i] || '').trim(); })) { toast(tr(['Napíš všetky 4 slová.', 'Írd le mind a 4 szót.'])); return; }
+  if (!S.pts.u3) setPts('u3', U3.filter(function (u, i) { return u.ok.indexOf(normDe(a[i])) >= 0; }).length, 4);
+  save(); rr('u3'); checkS3();
+};
+
+/* my opinion (XP) */
+var LIEDER = ['Stille Nacht', 'Leise rieselt der Schnee', 'Küss mich, halt mich, lieb mich'];
+var ADJ = [['schön', 'pekná', 'szép'], ['romantisch', 'romantická', 'romantikus'], ['ruhig', 'pokojná', 'nyugodt'], ['lustig', 'veselá', 'vidám'], ['traurig', 'smutná', 'szomorú'], ['langweilig', 'nudná', 'unalmas']];
+function meinSatz() { var m = S.ws.meinung; if (m.lied === '' || m.adj === '') return ''; return 'Mir gefällt „' + LIEDER[+m.lied] + '“. Das Lied ist ' + ADJ[+m.adj][0] + '.'; }
+R.mein = function () {
+  var el = $('#a-mein'); if (!el) return;
+  var m = S.ws.meinung, st = meinSatz();
+  el.innerHTML = '<div class="row"><label>' + tr(['Pieseň', 'Dal']) + ' <select class="fillin" data-ch="meinL"><option value="">…</option>' + LIEDER.map(function (l, i) { return '<option value="' + i + '"' + (String(m.lied) === String(i) ? ' selected' : '') + '>' + esc(l) + '</option>'; }).join('') + '</select></label>' +
+    '<label>' + tr(['je', 'olyan']) + ' <select class="fillin" data-ch="meinA"><option value="">…</option>' + ADJ.map(function (a, i) { return '<option value="' + i + '"' + (String(m.adj) === String(i) ? ' selected' : '') + '>' + esc(a[0]) + ' (' + esc(LI ? a[2] : a[1]) + ')</option>'; }).join('') + '</select></label></div>' +
+    (st ? '<div class="fb ok row" style="gap:8px">' + spk(st, true) + '<b lang="de">' + esc(st) + '</b></div><p class="small">' + tr(['Prečítaj vetu nahlas. Mir gefällt … = Páči sa mi …', 'Olvasd fel hangosan. Mir gefällt … = Tetszik nekem …']) + '</p>' : '');
+};
+CH.meinL = function (el) { S.ws.meinung.lied = el.value; meinXP(); };
+CH.meinA = function (el) { S.ws.meinung.adj = el.value; meinXP(); };
+function meinXP() { if (meinSatz()) addXP(5, 'mein'); save(); rr('mein'); }
+function checkS3() { if (S.pts.st && S.pts.sch && S.pts.ku && S.pts.u3) markDone('s3'); }
+function s3HTML() {
+  return act('stille', ['Počúvanie', 'Hallgatás'], 'Stille Nacht', ['Vypočuj si slohu po riadkoch a vyber chýbajúce slová.', 'Hallgasd meg a versszakot soronként, és válaszd ki a hiányzó szavakat.']) +
+    act('schnee', ['Spájanie', 'Párosítás'], 'Leise rieselt der Schnee', ['Vypočuj si slohu, prečítaj ju nahlas a priraď významy slov.', 'Hallgasd meg a versszakot, olvasd fel hangosan, és párosítsd a szavak jelentését.']) +
+    act('kuss', ['Ochutnávka', 'Kóstoló'], 'Küss mich, halt mich, lieb mich', null) +
+    act('u3', ['Pracovný list', 'Munkalap'], 'Hördiktat', null) +
+    act('mein', ['Môj názor', 'Véleményem'], tr(['Ktorá pieseň sa ti páči?', 'Melyik dal tetszik?']), ['Vyber pieseň a prídavné meno – vznikne nemecká veta. Za XP.', 'Válassz dalt és melléknevet – német mondat lesz belőle. XP-ért.']);
+}
+/* ===== Š4 Mein Weihnachtsbrief ===== */
+var BA = {
+  anrede:['Liebe Lena,', 'Lieber Jonas,', 'Liebe Lena, lieber Jonas,'],
+  s1:['das Christkind', 'der Weihnachtsmann'],
+  s2:['Krautsuppe', 'Oblaten mit Honig', 'Karpfen mit Kartoffelsalat', 'Fischsuppe'],
+  s3:['Kugeln', 'Kerzen', 'Sternen', 'Lichtern'],
+  s4:['ein Feuerwerk', 'eine Party', 'viel Musik']
+};
+function briefA() {
+  var b = S.ws.briefA || {};
+  function g(k) { return b[k] != null && b[k] !== '' ? BA[k][+b[k]] : '…'; }
+  return [g('anrede'), 'bei uns in der Slowakei bringt ' + g('s1') + ' die Geschenke.', 'Am Heiligabend essen wir ' + g('s2') + '.', 'Wir haben einen Weihnachtsbaum mit ' + g('s3') + '.', 'An Silvester gibt es ' + g('s4') + '.', (b.eigen || '…'), 'Frohe Weihnachten und ein gutes neues Jahr!', (b.dein || 'Dein/Deine') + ' ' + (b.name || '…')].join('\n');
+}
+function briefText() { return S.ws.stufe === 'B' ? (S.ws.brief || '') : S.ws.stufe === 'A' ? briefA() : ''; }
+function words(t) { return (String(t || '').match(/[A-Za-zÄÖÜäöüß]+/g) || []).length; }
+function checksB(t) {
+  var n = normDe(t), voc = VOC.map(function (v) { return normDe(v.w.replace(/^(der|die|das)\s+/, '')); }).concat(['karpfen', 'krautsuppe', 'oblaten', 'weihnachten', 'neujahr']);
+  var vc = voc.filter(function (w, i, a) { return a.indexOf(w) === i && new RegExp('\\b' + w).test(n); }).length;
+  return [
+    {ok:/^\s*(liebe|lieber|hallo|hi)\b/i.test(t), t:['Oslovenie (Liebe Lena, / Lieber Jonas, / Hallo)', 'Megszólítás (Liebe Lena, / Lieber Jonas, / Hallo)']},
+    {ok:words(t) >= 40, t:['Aspoň 40 slov (' + words(t) + ')', 'Legalább 40 szó (' + words(t) + ')']},
+    {ok:(String(t).match(/[.!?](\s|$)/g) || []).length >= 5, t:['Aspoň 5 viet', 'Legalább 5 mondat']},
+    {ok:/weihnacht/.test(n), t:['Vianočné prianie (Frohe Weihnachten!)', 'Karácsonyi jókívánság (Frohe Weihnachten!)']},
+    {ok:/neues jahr|guten rutsch|neujahr/.test(n), t:['Novoročné prianie (Ein gutes neues Jahr! / Guten Rutsch!)', 'Újévi jókívánság (Ein gutes neues Jahr! / Guten Rutsch!)']},
+    {ok:vc >= 3, t:['Aspoň 3 slová zo slovníka (' + vc + ')', 'Legalább 3 szó a szótárból (' + vc + ')']}
+  ];
+}
+function checksA() {
+  var b = S.ws.briefA || {};
+  return [
+    {ok:String(b.s1) === '0', t:['Kto nosí darčeky na Slovensku – správne', 'Ki hozza az ajándékot Szlovákiában – helyes']},
+    {ok:['anrede', 's2', 's3', 's4'].every(function (k) { return b[k] != null && b[k] !== ''; }), t:['Všetky výbery vyplnené', 'Minden választás kitöltve']},
+    {ok:words(b.eigen) >= 3, t:['Vlastná veta (aspoň 3 slová)', 'Saját mondat (legalább 3 szó)']},
+    {ok:String(b.name || '').trim().length >= 2 && !!b.dein, t:['Podpis (Dein/Deine + meno)', 'Aláírás (Dein/Deine + név)']}
+  ];
+}
+function checkListHTML(c) { return '<div class="check2">' + c.map(function (x) { return '<span class="' + (x.ok ? 'y' : 'n') + '">' + (x.ok ? '✓ ' : '○ ') + esc(tr(x.t)) + '</span>'; }).join('') + '</div>'; }
+R.brief = function () {
+  var el = $('#a-brief'); if (!el) return;
+  var st = S.ws.stufe, b = S.ws.briefA || {}, sub = !!S.pts.brief;
+  var h = '<div class="row"><button class="btn small-b ' + (st === 'A' ? '' : 'ghost') + '" data-a="stufe" data-v="A"><span class="diff a">A</span> ' + tr(['Doplňovací list (max 4 b)', 'Kiegészítős levél (max 4 p)']) + '</button>' +
+    '<button class="btn small-b ' + (st === 'B' ? '' : 'ghost') + '" data-a="stufe" data-v="B"><span class="diff b">B</span> ' + tr(['Vlastný list (max 6 b)', 'Saját levél (max 6 p)']) + '</button></div>' +
+    '<p class="small mt">' + tr(['<b>A</b> – vyberáš z ponuky a dopíšeš jednu vlastnú vetu. <b>B</b> – píšeš sám, aspoň 40 slov, pomôžu ti začiatky viet. Úroveň si môžeš zmeniť, kým list neodošleš.', '<b>A</b> – a kínálatból választasz, és egy saját mondatot írsz. <b>B</b> – magad írod, legalább 40 szó, segítenek a mondatkezdések. A szintet a beküldésig megváltoztathatod.']) + '</p>';
+  if (st === 'A') {
+    function sel(k, lab) { return '<select class="fillin" data-ch="ba" data-k="' + k + '" aria-label="' + esc(lab) + '"' + (sub ? ' disabled' : '') + '><option value="">…</option>' + BA[k].map(function (o, i) { return '<option value="' + i + '"' + (String(b[k]) === String(i) ? ' selected' : '') + '>' + esc(o) + '</option>'; }).join('') + '</select>'; }
+    h += '<div class="lyr mt" lang="de" style="max-width:720px;line-height:2.2">' + sel('anrede', 'Anrede') + '<br>bei uns in der Slowakei bringt ' + sel('s1', '1') + ' die Geschenke.<br>Am Heiligabend essen wir ' + sel('s2', '2') + '.<br>Wir haben einen Weihnachtsbaum mit ' + sel('s3', '3') + '.<br>An Silvester gibt es ' + sel('s4', '4') + '.<br>' +
+      '<input class="t fillin" style="width:100%" data-in="baE" id="baE" value="' + esc(b.eigen || '') + '" placeholder="' + esc(tr(['Tvoja vlastná veta, napr. Wir singen „Tichá noc“.', 'Saját mondatod, pl. Wir backen Plätzchen.'])) + '" autocomplete="off"' + (sub ? ' disabled' : '') + '><br>Frohe Weihnachten und ein gutes neues Jahr!<br>' +
+      '<select class="fillin" data-ch="baD"' + (sub ? ' disabled' : '') + '><option value="">…</option><option' + (b.dein === 'Dein' ? ' selected' : '') + '>Dein</option><option' + (b.dein === 'Deine' ? ' selected' : '') + '>Deine</option></select> <input class="fillin" data-in="baN" id="baN" value="' + esc(b.name || '') + '" size="14" placeholder="' + tr(['meno', 'név']) + '" autocomplete="off"' + (sub ? ' disabled' : '') + '></div>' +
+      '<p class="small">' + tr(['Dein = podpis chlapca, Deine = podpis dievčaťa.', 'Dein = fiú aláírása, Deine = lány aláírása.']) + '</p>' + checkListHTML(checksA());
+  } else if (st === 'B') {
+    h += '<div class="bank mt">' + ['Liebe Lena, / Lieber Jonas,', 'Bei uns in der Slowakei …', 'Am Heiligabend essen wir …', 'Wir haben einen …', 'Am 6. Dezember kommt …', 'An Silvester …', 'Ich finde Weihnachten …', 'Frohe Weihnachten und …', 'Dein / Deine …'].map(function (x) { return '<span lang="de">' + esc(x) + '</span>'; }).join('') + '</div>' +
+      '<textarea id="briefB" class="t" lang="de" data-in="briefB" spellcheck="false" style="width:100%;min-height:200px;border:2px solid var(--line);border-radius:12px;padding:10px;background:var(--paper);font-weight:700;line-height:1.5"' + (sub ? ' readonly' : '') + ' placeholder="Liebe Lena,&#10;bei uns in der Slowakei …">' + esc(S.ws.brief || '') + '</textarea>' +
+      '<div id="checksB">' + checkListHTML(checksB(S.ws.brief || '')) + '</div>';
+  }
+  if (st) {
+    h += '<div class="row mt">' + (sub ? '<span class="tchip">' + tr(['List odoslaný: ', 'Levél beküldve: ']) + S.pts.brief[0] + ' / ' + S.pts.brief[1] + ' b</span>' : '<button class="btn mint" data-a="briefSub">' + tr(['Odoslať list', 'Levél beküldése']) + '</button>') +
+      '<button class="btn ghost small-b" data-a="briefSay">' + '<svg class="i"><use href="#i-spk"/></svg> ' + tr(['Prečítať môj list', 'Levelem felolvasása']) + '</button></div>' +
+      (sub ? '<p class="small mt">' + tr(['Body sú za kontrolný zoznam. Učiteľ list ešte prečíta a ohodnotí ako súčasť projektu.', 'A pontok az ellenőrző listáért járnak. A tanár a levelet még elolvassa, és a projekt részeként értékeli.']) + '</p>' : '');
+  }
+  el.innerHTML = wsBox(4, tr(['Vianočný list pre Lenu a Jonasa', 'Karácsonyi levél Lenának és Jonasnak']), h);
+};
+A.stufe = function (el) { if (S.pts.brief) return; S.ws.stufe = el.getAttribute('data-v'); save(); rr('brief'); };
+CH.ba = function (el) { S.ws.briefA = S.ws.briefA || {}; S.ws.briefA[el.getAttribute('data-k')] = el.value; save(); rr('brief'); };
+CH.baD = function (el) { S.ws.briefA = S.ws.briefA || {}; S.ws.briefA.dein = el.value; save(); rr('brief'); };
+IN.baE = function (el) { S.ws.briefA = S.ws.briefA || {}; S.ws.briefA.eigen = el.value; saveLocal(); if (SYNC && LOGGED) SYNC.zmena(); };
+IN.baN = function (el) { S.ws.briefA = S.ws.briefA || {}; S.ws.briefA.name = el.value; saveLocal(); if (SYNC && LOGGED) SYNC.zmena(); };
+IN.briefB = function (el) { S.ws.brief = el.value; saveLocal(); if (SYNC && LOGGED) SYNC.zmena(); var c = $('#checksB'); if (c) c.innerHTML = checkListHTML(checksB(el.value)); };
+document.addEventListener('focusout', function (e) { if (e.target && (e.target.id === 'baE' || e.target.id === 'baN')) setTimeout(function () { var ae = document.activeElement; if (!ae || !ae.closest || !ae.closest('#a-brief')) rr('brief'); }, 0); });
+A.briefSay = function (el) { say(briefText().replace(/…/g, ''), false, null); };
+A.briefSub = function () {
+  var st = S.ws.stufe; if (!st || S.pts.brief) return;
+  var c = st === 'A' ? checksA() : checksB(S.ws.brief || ''), g = c.filter(function (x) { return x.ok; }).length;
+  if (st === 'B' && words(S.ws.brief) < 15) { toast(tr(['Napíš aspoň pár viet.', 'Írj legalább néhány mondatot.'])); return; }
+  if (st === 'A' && !c[1].ok) { toast(tr(['Vyplň všetky výbery.', 'Töltsd ki az összes választást.'])); return; }
+  S.pts.brief = [g, 6]; S.ws.briefSent = briefText(); addXP(Math.round(g / 6 * 20) + 10, 'p:brief'); save();
+  rr('brief'); checkS4(); sendLetter();
+};
+
+/* Weihnachtskarte (XP) */
+var MOTIV = [['baum', '#e5f4ea'], ['stern', '#fff4d6'], ['schneemann', '#e6f3fb'], ['geschenk', '#fde8ea']];
+R.karte = function () {
+  var el = $('#a-karte'); if (!el) return;
+  var k = S.ws.karte, p = PHR[k.gruss] || PHR[0], m = MOTIV[k.motiv] || MOTIV[0];
+  el.innerHTML = '<div class="row">' + MOTIV.map(function (x, i) { return '<button class="pick" data-a="kMot" data-v="' + i + '" aria-pressed="' + (k.motiv === i) + '" aria-label="' + x[0] + '" style="padding:2px 4px">' + pic(x[0]).replace('class="pic"', 'class="pic" width="34" height="34"') + '</button>'; }).join('') +
+    '<select class="fillin" data-ch="kGr" aria-label="Gruß">' + PHR.map(function (x, i) { return '<option value="' + i + '"' + (k.gruss === i ? ' selected' : '') + '>' + esc(x.w) + '</option>'; }).join('') + '</select></div>' +
+    '<input class="t fillin mt" style="width:100%;max-width:560px" data-in="kTx" value="' + esc(k.text) + '" placeholder="' + esc(tr(['Krátky text, napr. Viele Grüße aus Rimavská Sobota!', 'Rövid szöveg, pl. Viele Grüße aus Rimavská Sobota!'])) + '" autocomplete="off" lang="de">' +
+    '<div class="karte mt" id="karte" style="--kbg:' + m[1] + ';color:#1E1B3A">' + pic(m[0]).replace('class="pic"', 'class="pic" width="90" height="90"') + '<h3>' + esc(p.w) + '</h3><p>' + esc(k.text || '') + '</p><p class="small" style="color:#55527A">' + esc(S.name || '') + '</p></div>';
+};
+A.kMot = function (el) { S.ws.karte.motiv = +el.getAttribute('data-v'); addXP(5, 'karte'); save(); rr('karte'); };
+CH.kGr = function (el) { S.ws.karte.gruss = +el.value; say(PHR[+el.value].w); save(); rr('karte'); };
+IN.kTx = function (el) { S.ws.karte.text = el.value; var p = $('#karte p'); if (p) p.textContent = el.value; saveLocal(); if (SYNC && LOGGED) SYNC.zmena(); };
+
+/* download worksheet */
+function wsDoc() {
+  function mark(ok) { return ok ? '✓' : '✗'; }
+  var d = new Date().toLocaleDateString('sk-SK'), k = S.ws.karte, p = PHR[k.gruss] || PHR[0];
+  var rows1 = U1.map(function (u, i) { var v = S.ws.u1[i] || ''; return '<tr><td>' + (i + 1) + '</td><td>' + esc(v) + '</td><td>' + (S.pts.u1 ? mark(u.ok.indexOf(normDe(v)) >= 0) : '') + '</td></tr>'; }).join('');
+  var rows2 = U2.map(function (u, i) { var v = S.ws.u2[i] || ''; return '<tr><td>' + (i + 1) + '</td><td>' + esc(u.pre) + ' <b>' + esc(v || '____') + '</b> ' + esc(u.post) + '</td><td>' + (S.pts.u2 ? mark(u.ok.indexOf(normDe(v)) >= 0) : '') + '</td></tr>'; }).join('');
+  var rows3 = U3.map(function (u, i) { var v = S.ws.u3[i] || ''; return '<tr><td>' + (i + 1) + '</td><td>' + esc(u.pre) + ' <b>' + esc(v || '____') + '</b> ' + esc(u.post) + '</td><td>' + (S.pts.u3 ? mark(u.ok.indexOf(normDe(v)) >= 0) : '') + '</td></tr>'; }).join('');
+  function pt(k2) { return S.pts[k2] ? ' (' + S.pts[k2][0] + ' / ' + S.pts[k2][1] + ' b)' : ''; }
+  return '<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Arbeitsblatt Weihnachten – ' + esc(S.name) + '</title><style>body{font:15px/1.5 system-ui,Segoe UI,sans-serif;max-width:780px;margin:24px auto;padding:0 16px;color:#1E1B3A}h1{font-size:22px;margin:0}h2{font-size:17px;margin:22px 0 6px;border-bottom:2px solid #1E1B3A}table{border-collapse:collapse;width:100%}td{border:1px solid #bbb;padding:5px 8px;vertical-align:top}td:first-child{width:28px;text-align:center}td:last-child{width:28px;text-align:center}.box{border:1px solid #bbb;padding:10px;white-space:pre-wrap;min-height:60px}.k{border:4px double #1E1B3A;border-radius:14px;padding:16px;text-align:center;max-width:420px}button{font:inherit;padding:6px 14px;margin:10px 0}@media print{button{display:none}}</style></head><body>' +
+    '<button onclick="print()">Tlačiť / uložiť ako PDF · Nyomtatás / mentés PDF-be</button>' +
+    '<h1>Arbeitsblatt: Weihnachten und Neujahr</h1><p>Meno / Név: <b>' + esc(S.name) + '</b> · Trieda / Osztály: <b>' + esc(S.cls) + '</b> · Dátum / Dátum: <b>' + d + '</b></p>' +
+    '<h2>1. Was ist das?' + pt('u1') + '</h2><table>' + rows1 + '</table>' +
+    '<h2>2. Weihnachten bei uns' + pt('u2') + '</h2><table>' + rows2 + '</table>' +
+    '<h2>3. Hördiktat' + pt('u3') + '</h2><table>' + rows3 + '</table>' +
+    '<h2>4. Mein Weihnachtsbrief (' + (S.ws.stufe ? 'Stufe ' + S.ws.stufe : '–') + ')' + pt('brief') + '</h2><div class="box">' + esc(briefText()) + '</div>' +
+    (meinSatz() ? '<h2>Meine Meinung</h2><p>' + esc(meinSatz()) + '</p>' : '') +
+    '<h2>Weihnachtskarte</h2><div class="k"><b style="font-size:20px">' + esc(p.w) + '</b><p>' + esc(k.text || '') + '</p></div>' +
+    '<p style="margin-top:24px;font-size:12px;color:#666">Interaktívna hodina nemčiny · Miroslav Lajgút · 2026</p></body></html>';
+}
+function slug(s) { return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9]+/g, '_').replace(/^_|_$/g, '').slice(0, 40) || 'ziak'; }
+function download(name, text, type) {
+  try {
+    var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], {type:type || 'text/html;charset=utf-8'})); a.download = name;
+    document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000); return true;
+  } catch (e) { return false; }
+}
+A.wsDown = function () {
+  if (IN_FRAME) { toast(tr(['V tomto okne sa sťahovať nedá – otvor hodinu ako súbor.', 'Ebben az ablakban nem lehet letölteni – nyisd meg fájlként.'])); return; }
+  download('pracovny-list_' + slug(S.cls) + '_' + slug(S.name) + '.html', wsDoc()); addXP(5, 'wsDown');
+};
+A.wsCopy = function () {
+  var t = 'Arbeitsblatt Weihnachten – ' + S.name + ' (' + S.cls + ')\n\n' + briefText();
+  if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { toast(tr(['List skopírovaný.', 'Levél kimásolva.'])); }, function () { toast(tr(['Kopírovanie sa nepodarilo.', 'A másolás nem sikerült.'])); });
+};
+R.wsdl = function () {
+  var el = $('#a-wsdl'); if (!el) return;
+  el.innerHTML = '<p>' + tr(['Tvoj pracovný list (úlohy 1 – 4, list aj pohľadnica) si stiahni ako súbor. Otvoríš ho v prehliadači, môžeš ho vytlačiť alebo uložiť ako PDF. Do tabuľky učiteľa sa odpovede posielajú aj samy.', 'A munkalapodat (1–4. feladat, levél és képeslap) töltsd le fájlként. Böngészőben megnyitod, kinyomtathatod vagy elmentheted PDF-be. A tanár táblázatába a válaszok maguktól is elmennek.']) + '</p>' +
+    '<div class="row mt"><button class="btn sky" data-a="wsDown"><svg class="i"><use href="#i-down"/></svg>' + tr(['Stiahnuť pracovný list', 'Munkalap letöltése']) + '</button><button class="btn ghost small-b" data-a="wsCopy">' + tr(['Kopírovať list', 'Levél másolása']) + '</button></div>' +
+    (IN_FRAME ? '<p class="small mt">' + tr(['V tomto okne (Claude) sa súbory sťahovať nedajú.', 'Ebben az ablakban (Claude) nem lehet fájlt letölteni.']) + '</p>' : '');
+};
+function checkS4() { if (S.pts.brief) markDone('s4'); }
+function s4HTML() {
+  return act('brief', ['Písanie', 'Írás'], 'Liebe Lena, lieber Jonas …', ['Vyber si úroveň A alebo B. Kontrolný zoznam ti ukáže, čo ešte chýba.', 'Válaszd ki az A vagy B szintet. Az ellenőrző lista megmutatja, mi hiányzik még.']) +
+    act('karte', ['Tvorba', 'Alkotás'], 'Meine Weihnachtskarte', ['Vyber obrázok a prianie, dopíš krátky text. Za XP.', 'Válassz képet és jókívánságot, írj rövid szöveget. XP-ért.']) +
+    act('wsdl', ['Pracovný list', 'Munkalap'], tr(['Stiahni si pracovný list', 'Töltsd le a munkalapot']), null);
+}
+/* ===== Š5 Test & result ===== */
+var TEST = [
+  {t:['Slovná zásoba', 'Szókincs'], q:['Ako sa povie po nemecky „sviečka“?', 'Hogy mondjuk németül: „gyertya”?'], o:['die Kerze', 'der Stern', 'die Glocke', 'das Geschenk'], fb:['der Stern = hviezda, die Glocke = zvon, das Geschenk = darček.', 'der Stern = csillag, die Glocke = harang, das Geschenk = ajándék.']},
+  {t:['Člen', 'Névelő'], q:['Ktorý člen má slovo „Weihnachtsbaum“?', 'Melyik névelője van a „Weihnachtsbaum” szónak?'], o:['der', 'die', 'das', 'bez člena / névelő nélkül'], fb:['Rozhoduje posledné slovo: der Baum.', 'Az utolsó szó dönt: der Baum.']},
+  {t:['Člen', 'Névelő'], q:['Ktoré spojenie je správne?', 'Melyik helyes?'], o:['das Geschenk', 'der Geschenk', 'die Geschenk', 'das Kerze'], fb:['das Geschenk, die Kerze.', 'das Geschenk, die Kerze.']},
+  {t:['Tradície', 'Hagyományok'], q:['Kedy prichádza der Nikolaus?', 'Mikor jön der Nikolaus?'], o:['am 6. Dezember', 'am 24. Dezember', 'am 31. Dezember', 'am 6. Januar'], fb:['6. decembra, deti si vyložia čižmy.', 'December 6-án, a gyerekek kiteszik a csizmájukat.']},
+  {t:['Tradície', 'Hagyományok'], q:['Kto nosí darčeky v Rakúsku?', 'Ki hozza az ajándékot Ausztriában?'], o:['das Christkind', 'der Krampus', 'der Schneemann', 'der Engel'], fb:['Ako u nás Ježiško. Krampus deťom darčeky nenosí.', 'Mint nálunk a Jézuska. A Krampusz nem hoz ajándékot.']},
+  {t:['Priania', 'Jókívánságok'], q:['Čo poviete kamarátovi 31. decembra?', 'Mit mondasz a barátodnak december 31-én?'], o:['Guten Rutsch!', 'Frohe Ostern!', 'Gute Nacht!', 'Guten Appetit!'], fb:['Guten Rutsch (ins neue Jahr)! Frohe Ostern = Veľká noc, Guten Appetit = Dobrú chuť.', 'Guten Rutsch (ins neue Jahr)! Frohe Ostern = húsvét, Guten Appetit = jó étvágyat.']},
+  {t:['Piesne', 'Dalok'], q:['Odkiaľ pochádza pieseň „Stille Nacht“?', 'Honnan származik a „Stille Nacht”?'], o:['aus Österreich', 'aus der Slowakei', 'aus England', 'aus Italien'], fb:['Oberndorf pri Salzburgu, 1818.', 'Oberndorf, Salzburg mellett, 1818.']},
+  {t:['Piesne', 'Dalok'], q:['Čo znamená „Leise rieselt der Schnee“?', 'Mit jelent: „Leise rieselt der Schnee”?'], o:[['Potichu padá sneh.', 'Halkan hull a hó.'], ['Snehuliak je veselý.', 'A hóember vidám.'], ['Sneh sa topí.', 'Olvad a hó.'], ['V lese je ticho.', 'Csend van az erdőben.']], fb:['leise = potichu, der Schnee = sneh.', 'leise = halkan, der Schnee = hó.']}
+];
+var TEST_N = TEST.length;
+var TASK_KEYS = {m1:8, art:9, u1:6, zav1:1, kal:8, rf:6, ts:11, u2:6, zav2:1, st:4, sch:5, ku:3, u3:4, brief:6};
+var SAN_PTS = {s1:['m1', 'art', 'u1', 'zav1'], s2:['kal', 'rf', 'ts', 'u2', 'zav2'], s3:['st', 'sch', 'ku', 'u3'], s4:['brief']};
+function gradeOf(p) {
+  var G = [[90, 1, 'výborný', 'jeles'], [75, 2, 'chválitebný', 'jó'], [55, 3, 'dobrý', 'közepes'], [40, 4, 'dostatočný', 'elégséges'], [0, 5, 'nedostatočný', 'elégtelen']];
+  for (var i = 0; i < G.length; i++) if (p >= G[i][0]) return [G[i][1], LI ? G[i][3] : G[i][2], G[i][2]];
+}
+function taskPts() { var g = 0, m = 0; Object.keys(TASK_KEYS).forEach(function (k) { m += TASK_KEYS[k]; if (S.pts[k]) g += S.pts[k][0]; }); return [g, m]; }
+function taskPct() { var t = taskPts(); return Math.round(t[0] / t[1] * 100); }
+function testPct() { return S.test.first ? Math.round(S.test.first.filter(Boolean).length / TEST_N * 100) : 0; }
+function timePct() { return Math.min(100, Math.round(S.time.total / (TIME_GOAL_MIN * 60) * 100)); }
+function totalPct() { return Math.round(0.4 * testPct() + 0.4 * taskPct() + 0.2 * timePct()); }
+function secPts(id) {
+  if (id === 's5') return [S.test.first ? S.test.first.filter(Boolean).length : 0, TEST_N];
+  var g = 0, m = 0; (SAN_PTS[id] || []).forEach(function (k) { m += TASK_KEYS[k]; if (S.pts[k]) g += S.pts[k][0]; }); return [g, m];
+}
+function testQ(i) { var q = TEST[i]; return {q:q.q, o:q.o.map(function (o) { return Array.isArray(o) ? o : [o, o]; }), fb:q.fb}; }
+R.test = function () {
+  var el = $('#a-test'); if (!el) return;
+  var T = S.test, i = T.cur || 0;
+  if (i >= TEST_N) {
+    var first = T.first, n = first.filter(Boolean).length, g = gradeOf(Math.round(n / TEST_N * 100));
+    var topics = {}; TEST.forEach(function (q, k) { var t = tr(q.t); topics[t] = topics[t] || [0, 0]; topics[t][1]++; if (first[k]) topics[t][0]++; });
+    el.innerHTML = '<div class="tcard"><p class="ttop">' + tr(['Prvý pokus (počíta sa)', 'Első próbálkozás (ez számít)']) + '</p><p class="tq">' + n + ' / ' + TEST_N + ' · <span class="grade">' + g[0] + ' – ' + esc(g[1]) + '</span></p>' +
+      '<div class="topics">' + Object.keys(topics).map(function (t) { return '<div>' + esc(t) + '<b>' + topics[t][0] + ' / ' + topics[t][1] + '</b></div>'; }).join('') + '</div>' +
+      (T.run && T.run.length ? '<p class="small mt">' + tr(['Posledné precvičovanie: ', 'Utolsó gyakorlás: ']) + T.run.filter(Boolean).length + ' / ' + TEST_N + '</p>' : '') +
+      '<div class="row mt"><button class="btn ghost small-b" data-a="tRetry">' + tr(['Precvičiť znova (nepočíta sa)', 'Újra gyakorlás (nem számít)']) + '</button></div></div>';
+    return;
+  }
+  var q = testQ(i), run = T.first ? (T.run || []) : T.ans, chosen = T.pick;
+  el.innerHTML = '<div class="tcard"><div class="tprog">' + TEST.map(function (_, k) { return '<i class="' + (k < i ? (run[k] ? 'ok' : 'no') : k === i ? 'cur' : '') + '"></i>'; }).join('') + '</div>' +
+    '<p class="ttop">' + tr(['Otázka ', 'Kérdés ']) + (i + 1) + ' / ' + TEST_N + ' · ' + esc(tr(TEST[i].t)) + (T.first ? ' · ' + tr(['precvičovanie', 'gyakorlás']) : '') + '</p><p class="tq">' + esc(tr(q.q)) + '</p>' +
+    mcq('t' + i, q, chosen, 'tAns') + (chosen != null ? '<div class="row mt"><button class="btn" data-a="tNext">' + (i + 1 < TEST_N ? tr(['Ďalej', 'Tovább']) : tr(['Výsledok', 'Eredmény'])) + '</button></div>' : '') + '</div>';
+};
+A.tAns = function (el) {
+  var T = S.test; if (T.pick != null) return;
+  T.pick = +el.getAttribute('data-v');
+  var ok = T.pick === 0; if (T.first) { T.run = T.run || []; T.run[T.cur] = ok; } else T.ans[T.cur] = ok;
+  save(); rr('test');
+};
+A.tNext = function () {
+  var T = S.test; T.pick = null; T.cur++;
+  if (T.cur >= TEST_N && !T.first) { T.first = T.ans.slice(); addXP(T.first.filter(Boolean).length * 5, 'test'); markDoneTest(); }
+  save(); rr('test'); var t = $('#act-test'); if (t) t.scrollIntoView({block:'start'});
+};
+function markDoneTest() { S.done.s5 = 1; S.doneAt.s5 = new Date().toISOString(); addXP(30, 'done:s5'); save(); renderAll(); sendResult(); var r = $('#act-final'); if (r) setTimeout(function () { r.scrollIntoView({block:'start'}); }, 50); }
+A.tRetry = function () { S.test.cur = 0; S.test.run = []; S.test.pick = null; save(); rr('test'); };
+
+/* result object (inf-vysledok v2, kompatibilný s tabuľkou) */
+function fnv(s) { var h = 2166136261; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return (h >>> 0).toString(36); }
+function resultObj() {
+  var g = gradeOf(totalPct()), tp = secPts('s5'), t = taskPts();
+  var san = SECS.map(function (s) {
+    var p = s.req ? secPts(s.id) : [0, 0];
+    return {c:s.n, nazov:s.de, povinny:s.req, hotovy:!!S.done[s.id], body:p[0], max:p[1], percento:p[1] ? Math.round(p[0] / p[1] * 100) : (S.done[s.id] ? 100 : 0)};
+  });
+  var bon = SECS.filter(function (s) { return !s.req; });
+  var o = {format:'inf-vysledok', verzia:2, hodina:{id:LESSON, nazov:LESSON_TITLE, rocnik:S.cls}, ziak:{meno:S.name.trim(), trieda:S.cls.trim()}, odovzdane:new Date().toISOString(),
+    sanony:san, povinne:{hotove:reqDone(), spolu:REQ.length}, bonus:{hotove:bon.filter(function (s) { return S.done[s.id]; }).length, spolu:bon.length},
+    ulohy:{body:t[0], max:t[1], percento:taskPct()}, test:{spravne:tp[0], otazok:TEST_N, percento:testPct()},
+    cas:{aktivny_s:S.time.total, ciel_min:TIME_GOAL_MIN, percento:timePct(), sedenia:S.sedenia.map(function (x) { return {s:x.s}; })},
+    vahy:{test:40, ulohy:40, cas:20}, spolu_percento:totalPct(), znamka:g[0], znamka_slovom:g[2], xp:S.xp,
+    doplnky:{predmet:'NEJ', stufe_listu:S.ws.stufe || '', list:briefText(), pracovny_list:{u1:S.ws.u1, u2:S.ws.u2, u3:S.ws.u3}, nazor:meinSatz(), pohladnica:{prianie:(PHR[S.ws.karte.gruss] || PHR[0]).w, text:S.ws.karte.text}, rychlovka:S.quick && S.quick.end ? S.quick.sc : null, hra:S.game.first}};
+  o.kontrola = fnv(JSON.stringify(o) + '|GIKOA-RS-INF'); return o;
+}
+/* listy do samostatného hárku „NEJ listy“ (vyžaduje doplnok v Code.gs, akcia nejlist) */
+function sendLetter() {
+  if (!(SYNC && LOGGED && SYNC.prihlaseny) || !/^https:\/\/script\.google/.test(PIN_URL)) return;
+  var t = taskPts(), body = {a:'nejlist', hodina:LESSON, meno:S.name, trieda:S.cls, cas:new Date().toISOString(), stufe:S.ws.stufe || '', list:briefText(),
+    u1:U1.map(function (_, i) { return S.ws.u1[i] || ''; }).join(' | '), u2:U2.map(function (_, i) { return S.ws.u2[i] || ''; }).join(' | '), u3:U3.map(function (_, i) { return S.ws.u3[i] || ''; }).join(' | '),
+    nazor:meinSatz(), pohladnica:(PHR[S.ws.karte.gruss] || PHR[0]).w + (S.ws.karte.text ? ' – ' + S.ws.karte.text : ''), body_listu:S.pts.brief ? S.pts.brief[0] + '/' + S.pts.brief[1] : '', ulohy:t[0] + '/' + t[1], test:S.test.first ? testPct() + ' %' : '', spolu:S.test.first ? totalPct() + ' %' : '', znamka:S.test.first ? gradeOf(totalPct())[0] : ''};
+  try { fetch(PIN_URL, {method:'POST', body:JSON.stringify(body)}).catch(function () {}); } catch (e) {}
+}
+var SENDING = false;
+function sendResult() {
+  if (!S.test.first) return;
+  SENDING = true; rr('final');
+  var o = resultObj();
+  var p = SYNC && LOGGED && SYNC.prihlaseny ? SYNC.vysledok(o) : Promise.resolve({ok:false, err:'vypnute'});
+  sendLetter();
+  p.then(function (r) { SENDING = false; S.sent = r && r.ok ? {stav:'ok', cas:Date.now()} : {stav:'err', err:r && r.err}; saveLocal(); rr('final'); });
+}
+A.resend = function () { sendResult(); };
+A.backup = function () {
+  if (IN_FRAME) { toast(tr(['V tomto okne sa sťahovať nedá.', 'Ebben az ablakban nem lehet letölteni.'])); return; }
+  download(LESSON + '_' + slug(S.cls) + '_' + slug(S.name) + '.json', JSON.stringify(resultObj(), null, 1), 'application/json');
+};
+A.certPrint = function () { if (IN_FRAME) { toast(tr(['Odfoť si ho.', 'Fényképezd le.'])); return; } print(); };
+R.final = function () {
+  var el = $('#a-final'); if (!el) return;
+  if (!S.test.first) { el.innerHTML = '<div class="lockmsg">' + tr(['Výsledok sa zobrazí po teste.', 'Az eredmény a teszt után jelenik meg.']) + '</div>'; return; }
+  var tp = totalPct(), g = gradeOf(tp), sent = S.sent;
+  el.innerHTML = '<p>' + esc(S.name) + ' · ' + esc(S.cls) + '</p><table class="sum">' +
+    REQ.filter(function (s) { return s.id !== 's5'; }).map(function (s) { var p = secPts(s.id); return '<tr><td>' + tr(['Šanón ', 'Dosszié ']) + s.n + ' ' + esc(s.de) + '</td><td>' + p[0] + ' / ' + p[1] + ' b</td></tr>'; }).join('') +
+    '<tr><td><b>' + tr(['Úlohy spolu (40 %)', 'Feladatok összesen (40 %)']) + '</b></td><td>' + taskPct() + ' %</td></tr>' +
+    '<tr><td><b>' + tr(['Test (40 %)', 'Teszt (40 %)']) + '</b></td><td>' + testPct() + ' %</td></tr>' +
+    '<tr><td><b>' + tr(['Aktívna práca (20 %)', 'Aktív munka (20 %)']) + '</b> <span class="small">' + fmt(S.time.total) + ' / ' + TIME_GOAL_MIN + ' min</span></td><td>' + timePct() + ' %</td></tr>' +
+    '<tr><td><b>' + tr(['Spolu', 'Összesen']) + '</b></td><td>' + tp + ' % · <span class="grade" style="font-size:1rem">' + g[0] + '</span></td></tr></table>' +
+    '<p class="small mt">' + tr(['Bonus: ', 'Bónusz: ']) + SECS.filter(function (s) { return !s.req && S.done[s.id]; }).length + ' / 2 ' + tr(['(do známky sa nepočíta)', '(a jegybe nem számít)']) + '. ' + tr(['Učiteľ ešte prečíta tvoj list a môže známku upraviť.', 'A tanár még elolvassa a leveledet, és módosíthatja a jegyet.']) + '</p>' +
+    '<div class="fb ' + (SENDING ? '' : sent && sent.stav === 'ok' ? 'ok' : 'warn') + '">' + (SENDING ? tr(['Odosielam výsledok učiteľovi…', 'Küldöm az eredményt a tanárnak…']) : sent && sent.stav === 'ok' ? '<b>' + tr(['Výsledok je odoslaný učiteľovi.', 'Az eredmény elküldve a tanárnak.']) + '</b> ' + tr(['Ak niečo ešte dokončíš (bonus), odošli znova.', 'Ha még befejezel valamit (bónusz), küldd el újra.']) : '<b>' + tr(['Výsledok sa nepodarilo odoslať.', 'Az eredményt nem sikerült elküldeni.']) + '</b> ' + tr(['Skús znova, alebo stiahni zálohu a pošli ju učiteľovi cez EduPage.', 'Próbáld újra, vagy töltsd le a mentést, és küldd el a tanárnak EduPage-en.'])) +
+    '<div class="row mt"><button class="btn small-b" data-a="resend"' + (SENDING ? ' disabled' : '') + '>' + tr(['Odoslať znova', 'Újraküldés']) + '</button><button class="btn ghost small-b" data-a="backup"><svg class="i"><use href="#i-down"/></svg>' + tr(['Záloha výsledku (.json)', 'Eredmény mentése (.json)']) + '</button><button class="btn ghost small-b" data-a="wsDown"><svg class="i"><use href="#i-down"/></svg>' + tr(['Pracovný list', 'Munkalap']) + '</button></div></div>' +
+    '<div class="cert" id="cert"><p class="small">Urkunde · ' + tr(['Certifikát', 'Oklevél']) + '</p><h3>Weihnachtsprofi 2026</h3><p class="nm">' + esc(S.name) + '</p><p>' + tr(['zvládol/a misiu „Weihnachten und Neujahr“ na ', 'teljesítette a „Weihnachten und Neujahr” küldetést ']) + tp + ' %' + (LI ? '-ra' : '') + '.</p><p style="font-family:var(--fh);font-size:1.3rem;margin-top:8px">Frohe Weihnachten und einen guten Rutsch!</p></div>' +
+    '<div class="row mt"><button class="btn ghost small-b" data-a="certPrint"><svg class="i"><use href="#i-print"/></svg>' + tr(['Vytlačiť certifikát', 'Oklevél nyomtatása']) + '</button></div>' +
+    '<div class="note mt"><b>' + tr(['Domáca úloha (dobrovoľná):', 'Házi feladat (önkéntes):']) + '</b> ' + tr(['Počas Vianoc povedz doma aspoň trom ľuďom nemecké prianie (Frohe Weihnachten! / Guten Rutsch!) a nauč sa naspamäť prvú slohu piesne „Stille Nacht“ alebo „Leise rieselt der Schnee“.', 'Karácsonykor mondj el otthon legalább három embernek egy német jókívánságot (Frohe Weihnachten! / Guten Rutsch!), és tanuld meg kívülről a „Stille Nacht” vagy a „Leise rieselt der Schnee” első versszakát.']) + '</div>';
+};
+function s5HTML() {
+  return act('test', ['Kvíz', 'Kvíz'], tr(['Test: 8 otázok', 'Teszt: 8 kérdés']), ['Po jednej otázke, ku každej vysvetlenie. Známka: 90 % = 1, 75 % = 2, 55 % = 3, 40 % = 4.', 'Egyesével, mindegyikhez magyarázat. Jegy: 90 % = 1, 75 % = 2, 55 % = 3, 40 % = 4.']) +
+    act('final', ['Odovzdanie', 'Beküldés'], tr(['Tvoj výsledok', 'Az eredményed']), null);
+}
+
+/* ===== mini game: Schneeballschlacht ===== */
+var GAME = null, gTimer = null;
+R.game = function () {
+  var el = $('#a-game'); if (!el) return;
+  if (!GAME) {
+    el.innerHTML = '<div class="arena"><p class="gq">' + tr(['Zobrazí sa nemecké slovo – ťukni na správny preklad. 45 sekúnd!', 'Megjelenik egy német szó – koppints a helyes fordításra. 45 másodperc!']) + '</p>' + (S.game.best ? '<p class="small">' + tr(['Najlepšie skóre: ', 'Legjobb eredmény: ']) + S.game.best + '</p>' : '') + '<button class="btn coral" data-a="gStart">' + tr(['Hrať', 'Játék']) + '</button></div>';
+    return;
+  }
+  var left = Math.max(0, 45 - Math.floor((Date.now() - GAME.t0) / 1000));
+  if (GAME.end) {
+    el.innerHTML = '<div class="arena"><p class="gq">' + GAME.sc + ' ' + tr(['zásahov!', 'találat!']) + '</p><p class="small">' + tr(['Najlepšie: ', 'Legjobb: ']) + S.game.best + '</p><button class="btn coral" data-a="gStart">' + tr(['Ešte raz', 'Még egyszer']) + '</button></div>';
+    return;
+  }
+  var q = GAME.q;
+  el.innerHTML = '<div class="arena"><div class="gbar"><i style="width:' + (left / 45 * 100) + '%"></i></div><div class="row mt" style="justify-content:space-between"><span class="tchip">' + left + ' s</span><span class="tchip">' + GAME.sc + '</span></div>' +
+    '<p class="gq"><span class="w">' + deW(VOC[q.i].w) + '</span> ' + spk(VOC[q.i].w) + '</p><div class="gbtns">' + q.o.map(function (oi) { return '<button class="btn ghost" data-a="gAns" data-v="' + oi + '">' + esc(vt(VOC[oi])) + '</button>'; }).join('') + '</div>' +
+    (GAME.fb ? '<p class="small mt">' + GAME.fb + '</p>' : '') + '</div>';
+};
+function gNext() {
+  var i = Math.floor(Math.random() * VOC.length), o = [i];
+  while (o.length < 4) { var j = Math.floor(Math.random() * VOC.length); if (o.indexOf(j) < 0) o.push(j); }
+  GAME.q = {i:i, o:o.sort(function () { return Math.random() - 0.5; })};
+}
+A.gStart = function () { GAME = {t0:Date.now(), sc:0, end:false, fb:''}; gNext(); clearInterval(gTimer); gTimer = setInterval(function () { if (Date.now() - GAME.t0 >= 45000) gEnd(); else rr('game'); }, 1000); rr('game'); };
+A.gAns = function (el) {
+  if (!GAME || GAME.end) return;
+  var v = +el.getAttribute('data-v'), q = GAME.q;
+  if (v === q.i) { GAME.sc++; GAME.fb = '✓ ' + esc(VOC[q.i].w); } else GAME.fb = '✗ ' + esc(VOC[q.i].w) + ' = ' + esc(vt(VOC[q.i]));
+  gNext(); rr('game');
+};
+function gEnd() {
+  clearInterval(gTimer); GAME.end = true; S.game.runs++;
+  if (S.game.first == null) { S.game.first = GAME.sc; addXP(Math.min(40, GAME.sc * 3), 'game'); }
+  if (GAME.sc > S.game.best) S.game.best = GAME.sc;
+  if (!S.done.game) { S.done.game = 1; S.doneAt.game = new Date().toISOString(); renderPath(); }
+  save(); rr('game');
+}
+
+/* ===== bonus: Silvester & Glücksbringer ===== */
+var GLUECK = [
+  {w:'der Schornsteinfeger', sk:'kominár', hu:'kéményseprő'},
+  {w:'das Kleeblatt', sk:'štvorlístok', hu:'négylevelű lóhere'},
+  {w:'das Hufeisen', sk:'podkova', hu:'patkó'},
+  {w:'das Glücksschwein', sk:'prasiatko pre šťastie', hu:'szerencsemalac'},
+  {w:'der Marienkäfer', sk:'lienka', hu:'katicabogár'}
+];
+var WUNSCH = ['Gesundheit', 'Glück', 'Liebe', 'gute Noten', 'Zeit mit Freunden', 'Frieden', 'viel Schnee'];
+var WUNSCH_T = [['zdravie', 'egészség'], ['šťastie', 'szerencse'], ['lásku', 'szeretet'], ['dobré známky', 'jó jegyek'], ['čas s kamarátmi', 'idő a barátokkal'], ['mier', 'béke'], ['veľa snehu', 'sok hó']];
+R.glueck = function () {
+  var el = $('#a-glueck'); if (!el) return;
+  var a = S.bonus.g || {}, chk = !!S.bonus.gChk, opts = shuffle(GLUECK.map(function (_, i) { return i; }), 'glo');
+  el.innerHTML = '<div class="note">' + tr(['V Nemecku a Rakúsku si ľudia na Silvestra darujú malé <b>Glücksbringer</b> – talizmany pre šťastie. Kedysi sa lialo olovo (Bleigießen), od roku 2018 je olovo v EÚ zakázané, preto sa dnes leje vosk (Wachsgießen).', 'Németországban és Ausztriában szilveszterkor kis <b>Glücksbringer</b>-eket – szerencsehozókat – ajándékoznak. Régen ólmot öntöttek (Bleigießen), 2018 óta az EU-ban ez tilos, ezért ma viaszt öntenek (Wachsgießen).']) + '</div><div class="tl">' +
+    GLUECK.map(function (g, i) {
+      var v = a[i], cls = chk && v != null ? (v === i ? 'ok' : 'no') : '';
+      return '<div class="pair">' + spk(g.w) + '<label class="row" style="flex-wrap:nowrap;gap:8px"><span style="min-width:10em">' + deW(g.w) + '</span><select class="' + cls + '" data-ch="gl" data-k="' + i + '"><option value="">' + tr(['– vyber –', '– válassz –']) + '</option>' + opts.map(function (oi) { return '<option value="' + oi + '"' + (v === oi ? ' selected' : '') + '>' + esc(LI ? GLUECK[oi].hu : GLUECK[oi].sk) + '</option>'; }).join('') + '</select></label></div>';
+    }).join('') + '</div><div class="row mt"><button class="btn" data-a="glChk">' + tr(['Skontrolovať', 'Ellenőrzés']) + '</button></div>';
+};
+CH.gl = function (el) { S.bonus.g = S.bonus.g || {}; S.bonus.g[+el.getAttribute('data-k')] = el.value === '' ? null : +el.value; S.bonus.gChk = false; save(); };
+A.glChk = function () {
+  var a = S.bonus.g || {}; if (GLUECK.some(function (_, i) { return a[i] == null; })) { toast(tr(['Priraď všetkých 5.', 'Párosítsd mind az 5-öt.'])); return; }
+  S.bonus.gChk = true; var ok = GLUECK.every(function (_, i) { return a[i] === i; });
+  if (ok) { addXP(15, 'glueck'); toast(tr(['Všetko správne!', 'Minden helyes!'])); }
+  save(); rr('glueck'); checkS6();
+};
+R.wunsch = function () {
+  var el = $('#a-wunsch'); if (!el) return;
+  var w = S.bonus.w || [];
+  var sentence = w.length ? 'Für 2027 wünsche ich mir ' + (w.length > 1 ? w.slice(0, -1).map(function (i) { return WUNSCH[i]; }).join(', ') + ' und ' + WUNSCH[w[w.length - 1]] : WUNSCH[w[0]]) + '.' : '';
+  el.innerHTML = '<div class="pool">' + WUNSCH.map(function (x, i) { return '<button class="chip" data-a="wu" data-k="' + i + '" aria-pressed="' + (w.indexOf(i) >= 0) + '"><span lang="de">' + esc(x) + '</span><span class="tr">' + esc(tr(WUNSCH_T[i])) + '</span></button>'; }).join('') + '</div>' +
+    (sentence ? '<div class="fb ok row" style="gap:8px">' + spk(sentence, true) + '<b lang="de">' + esc(sentence) + '</b></div>' : '') +
+    '<p class="small mt">' + tr(['Vyber 3 želania. Für 2027 wünsche ich mir … = Na rok 2027 si želám …', 'Válassz 3 kívánságot. Für 2027 wünsche ich mir … = 2027-re azt kívánom…']) + '</p>';
+};
+A.wu = function (el) {
+  var i = +el.getAttribute('data-k'); S.bonus.w = S.bonus.w || []; var p = S.bonus.w.indexOf(i);
+  if (p >= 0) S.bonus.w.splice(p, 1); else if (S.bonus.w.length < 3) S.bonus.w.push(i); else { toast(tr(['Najviac 3 želania.', 'Legfeljebb 3 kívánság.'])); return; }
+  if (S.bonus.w.length === 3) addXP(10, 'wunsch');
+  save(); rr('wunsch'); checkS6();
+};
+function checkS6() { var a = S.bonus.g || {}; if (S.bonus.gChk && GLUECK.every(function (_, i) { return a[i] === i; }) && (S.bonus.w || []).length === 3) markDone('s6'); }
+function s6HTML() {
+  return act('glueck', ['Spájanie', 'Párosítás'], 'Glücksbringer', ['Čo prináša šťastie? Priraď významy.', 'Mi hoz szerencsét? Párosítsd a jelentéseket.']) +
+    act('wunsch', ['Písanie', 'Írás'], 'Meine Wünsche für 2027', null);
+}
+/* ===== teacher panel ===== */
+var testSendMsg = '';
+A.testSend = function () {
+  if (!(SYNC && LOGGED && SYNC.prihlaseny)) { testSendMsg = 'Najprv sa prihláste menom, triedou a PIN-om (nie „bez prihlásenia“).'; openTeacher(); return; }
+  testSendMsg = 'Odosielam…'; openTeacher();
+  sendLetter(); SYNC.push(true).then(function () { return SYNC.vysledok(resultObj()); }).then(function (r) {
+    testSendMsg = r && r.ok ? 'Odoslané ' + new Date().toLocaleTimeString('sk-SK') + ' – skontrolujte hárky Postup a Výsledky (meno ' + S.name + ', trieda ' + S.cls + ').' : 'Nepodarilo sa odoslať (' + (r && r.err) + '). Skontrolujte internet alebo nasadenie skriptu.';
+    openTeacher();
+  });
+};
+A.unlockTest = function () { S.unlockTest = true; save(); closeTeacher(); renderAll(); location.hash = 's5'; };
+var RES = [], CK = null;
+function openTeacher() { var p = $('#tpanel'); p.hidden = false; p.innerHTML = teacherHTML(); var f = p.querySelector('button'); if (f) f.focus(); }
+function closeTeacher() { $('#tpanel').hidden = true; }
+A.teacher = function () { openTeacher(); };
+A.tClose = function () { closeTeacher(); };
+A.board = function () { document.documentElement.classList.toggle('board'); };
+var resetStep = 0;
+A.reset = function () {
+  if (resetStep === 0) { resetStep = 1; openTeacher(); return; }
+  try { Object.keys(localStorage).forEach(function (k) { if (k.indexOf(KEYBASE) === 0) localStorage.removeItem(k); }); } catch (e) {}
+  resetStep = 0; location.hash = ''; location.reload();
+};
+function teacherHTML() {
+  var plan = [
+    ['0 – 3', 'Prihlásenie (meno, trieda, PIN), úvod, postavy, Rýchlovka pravda/mýtus (XP).'],
+    ['3 – 13', 'Šanón 1 Wortschatz: tip, obrázkový slovník s výslovnosťou (20 slov + 5 prianí), spájanie, der/die/das, PL úloha 1, záver a teória (zložené slová).'],
+    ['13 – 23', 'Šanón 2 Traditionen: tip, kalendár sviatkov, čítanie s počúvaním (Lena, Jonas) + richtig/falsch, triedenie SK / DE-AT / oboje, PL úloha 2, záver a teória.'],
+    ['23 – 31', 'Šanón 3 Lieder: Stille Nacht (doplnenie), Leise rieselt der Schnee (slovíčka), Küss mich, halt mich, lieb mich (odkaz + rozkazovací spôsob), PL úloha 3 diktát, môj názor.'],
+    ['31 – 39', 'Šanón 4 Weihnachtsbrief: list úroveň A (doplňovací) alebo B (vlastný, 40+ slov), pohľadnica, stiahnutie pracovného listu.'],
+    ['39 – 45', 'Šanón 5: test 8 otázok, výsledok sa sám odošle do tabuľky, záloha JSON, certifikát. Potom mini hra (XP) a bonus Silvester.']
+  ];
+  var h = '<div class="tp" role="dialog" aria-modal="true" aria-labelledby="tph"><div class="row" style="justify-content:space-between"><h2 id="tph">Pre učiteľa</h2><div class="row"><button class="btn ghost small-b" data-a="board">Režim tabule</button><button class="btn small-b" data-a="tClose">Zavrieť</button></div></div>' +
+    '<p class="small">Nemčina A1 · Weihnachten und Neujahr · dištančná hodina 21. 12. 2026 · 45 min · skupiny II.A/II.B/II.C, IV.E, Kvarta. Pokyny SK/HU (prepínač), obsah nemecky. Žiaci z II.C a IV.E majú po prihlásení automaticky maďarčinu (dá sa prepnúť).</p>' +
+    '<h3>Ciele</h3><ul><li>Pomenovať 20 vianočných a novoročných slov so členom, poznať 5 prianí.</li><li>Porovnať tradície SK – DE – AT (darčeky, Nikolaus/Krampus, Heiligabend, Silvester, Neujahr).</li><li>Porozumieť a vysloviť prvú slohu Stille Nacht a Leise rieselt der Schnee.</li><li>Napísať krátky vianočný list (A: doplňovací, B: vlastný).</li></ul>' +
+    '<h3>Súvis so štandardom (overte)</h3><p>A1 – slovná zásoba Sviatky a tradície, čítanie s porozumením krátkeho textu, počúvanie (diktát slov), písanie krátkeho osobného listu/pohľadnice, reálie nemecky hovoriacich krajín. Gramatika: člen podstatného mena, zložené slová, dátum (am 6. Dezember), rozkazovací spôsob len pasívne v názve piesne. Prosím overte voči ŠVP a TVVP pre každú skupinu.</p>' +
+    '<h3>Priebeh (45 min)</h3><div class="tscroll"><table class="tt"><tr><th>min</th><th>Činnosť</th></tr>' + plan.map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>'; }).join('') + '</table></div>' +
+    '<h3>Čo povedať na úvod (online)</h3><ul><li>Prihláste sa menom a priezviskom, vyberte triedu, vymyslite 4-miestny PIN a <b>zapíšte si ho</b>.</li><li>Používajte slúchadlá, reproduktor pri každom slove; korytnačka = pomaly. Ak nejde zvuk, skúste Chrome/Edge alebo mobil.</li><li>Žlté rámčeky = pracovný list. Na konci test, výsledok sa odošle sám. Termín dokončenia: podľa vás (napr. do 22. 12.).</li></ul>' +
+    '<h3>Hodnotenie ako projekt</h3><p>Stránka: test 40 % (prvý pokus) + úlohy 40 % (body na prvý pokus, 78 b) + aktívny čas 20 %. Mini hra a bonus sa nepočítajú. Stupnica NEJ: 100 – 90 % = 1, 89 – 75 % = 2, 74 – 55 % = 3, 54 – 40 % = 4, pod 40 % = 5.</p>' +
+    '<p><b>Prah času ' + TIME_GOAL_MIN + ' min</b> – čistý pracovný čas, za ktorý poctivý žiak A1 prejde šanóny 1 – 5 s počúvaním (hodina 45 min mínus prihlásenie, návraty a prestávky). Čas sa sčítava zo všetkých sedení cez PIN a počíta sa, len keď je stránka aktívna a žiak za poslednú minútu klikal alebo písal.</p>' +
+    '<p><b>List (úloha 4)</b> – stránka dá body za kontrolný zoznam (A max 4 b, B max 6 b). Text listu nájdete v zálohe JSON a v načítaných výsledkoch nižšie; ak chcete známku upraviť podľa obsahu, odporúčaná rubrika: obsah 2 b, slovná zásoba 2 b, gramatika a pravopis 2 b.</p>' +
+    '<h3>Výsledky triedy</h3><p>Hlavný prehľad je vaša Google tabuľka (rovnaká ako pri hodinách informatiky): hárok <b>Postup</b> (kto je kde, aktívny čas, sedenia) a hárok <b>Výsledky</b> (Š1 – Š5 v %, úlohy, test, čas, spolu, známka, kontrola). Hodina má id <span class="mono">' + LESSON + '</span>. Výsledok sa odošle sám po teste. Zálohy JSON (napr. z EduPage) načítate aj tu – vrátane textu listov:</p>' +
+    (IN_FRAME ? '<p class="small">V tomto okne (Claude) sa súbory nedajú načítať ani stiahnuť – použite učiteľský súbor.</p>' : '') +
+    '<div class="row"><label class="btn ghost small-b">Načítať JSON<input type="file" accept=".json,application/json" multiple data-file="res" hidden></label>' + (RES.length ? '<button class="btn small-b" data-a="csv">Export CSV</button>' : '') + '</div>' + resTable() +
+    '<h3>Skúška odoslania do tabuľky</h3><p>Prihláste sa do hodiny skúšobným menom (napr. Test Učiteľ) a PIN-om, potom tu kliknite. Do hárkov Postup, Výsledky a NEJ listy sa zapíše riadok s aktuálnym stavom (aj keď nič nie je hotové). Riadok potom v tabuľke zmažte.</p><div class="row"><button class="btn small-b" data-a="testSend">Odoslať skúšobný riadok</button><button class="btn ghost small-b" data-a="unlockTest">' + (S.unlockTest ? 'Test je odomknutý' : 'Odomknúť test bez šanónov') + '</button></div><p class="small" id="testSendMsg">' + esc(testSendMsg) + '</p>' +
+    '<h3>Spoločná kontrola</h3><p>Po termíne odovzdania môžete na online hodine zdieľať obrazovku a prejsť test a pracovný list po jednej otázke so správnou odpoveďou.</p><button class="btn small-b" data-a="ck">Spustiť spoločnú kontrolu</button>' +
+    '<h3>5-minútová rozcvička na ďalšiu hodinu</h3><ol><li>Ukážte 6 predmetov (obrázok z úlohy 1) – žiaci hovoria slovo so členom.</li><li>Kto nosí darčeky? Christkind / Weihnachtsmann / Ježiško – kde?</li><li>Spoločne prvá sloha Stille Nacht.</li><li>Každý jedno prianie: Guten Rutsch! / Prosit Neujahr! / Ein gutes neues Jahr!</li></ol>' +
+    '<h3>Tipy</h3><ul><li><b>Vstupný kód hodiny</b> pošlite žiakom v deň hodiny. Zadávajú ho len pri prvom vstupe na zariadení. V súbore je uložený iba ako odtlačok; ak ho chcete zmeniť, treba vytvoriť novú verziu súboru.</li><li>Po odoslaní listu a po teste sa list a odpovede z pracovného listu pošlú aj do samostatného hárku <b>NEJ listy</b> (ak je v Code.gs doplnená akcia nejlist).</li><li>V žiackej verzii sa panel otvorí <b>5 rýchlymi kliknutiami na logo</b> vľavo hore alebo adresou končiacou <span class="mono">#ucitel</span>.</li><li><b>Zabudnutý PIN:</b> v hárku Postup vymažte bunku „PIN (odtlačok)“ v riadku žiaka; žiak si zadá nový PIN.</li><li><b>Výslovnosť</b> zabezpečuje hlas prehliadača (de-DE). Na Windows v Chrome/Edge je nemecký hlas spravidla k dispozícii; na niektorých Linuxoch alebo starších Androidoch nemusí byť – žiak uvidí upozornenie.</li><li>Pieseň „Küss mich, halt mich, lieb mich“ je chránená autorským právom – v hodine je len odkaz na vyhľadávanie na YouTube, nie text. Stille Nacht (1818) a Leise rieselt der Schnee (1895) sú voľné diela.</li><li>Na spoločnom počítači lokálny postup vymažete nižšie (dvojkrokovo).</li></ul>' +
+    '<h3>Vymazať postup v tomto prehliadači</h3><button class="btn coral small-b" data-a="reset">' + (resetStep ? 'Naozaj vymazať? Kliknite znova' : 'Vymazať lokálny postup') + '</button>' +
+    '<h3>Zdroje (overené 12/2026)</h3><ul class="small"><li>Stille Nacht – Gesellschaft: stillenacht.com; rakúsky národný zoznam nehmotného kultúrneho dedičstva (2011).</li><li>Bleigießen – zákaz olova v EÚ od 2018: oekotest.de, test.de.</li><li>Drei Haselnüsse für Aschenbrödel (1973, ČSSR/DDR); Ella Endlich – Küss mich, halt mich, lieb mich (2009): offiziellecharts.de.</li><li>Tradície Krampus (5. 12.), Christkind vs. Weihnachtsmann, Neujahrskonzert Wien – všeobecne známe reálie, overte podľa potreby.</li></ul></div>';
+  if (CK) h = ckHTML();
+  return h;
+}
+function resTable() {
+  if (!RES.length) return '';
+  return '<div class="tscroll mt"><table class="tt"><tr><th>Meno</th><th>Trieda</th><th>Š1</th><th>Š2</th><th>Š3</th><th>Š4</th><th>Úlohy</th><th>Test</th><th>Čas</th><th>Spolu</th><th>Zn.</th><th>List</th><th>Kontrola</th></tr>' +
+    RES.map(function (o) {
+      var s = function (c) { var x = (o.sanony || []).filter(function (z) { return z.c === c; })[0]; return x ? x.percento + ' %' + (x.hotovy ? '' : ' ◐') : '–'; };
+      var d = o.doplnky || {};
+      return '<tr><td>' + esc(o.ziak.meno) + '</td><td>' + esc(o.ziak.trieda) + '</td><td>' + s(1) + '</td><td>' + s(2) + '</td><td>' + s(3) + '</td><td>' + s(4) + '</td><td>' + o.ulohy.percento + ' %</td><td>' + o.test.percento + ' %</td><td>' + Math.round(o.cas.aktivny_s / 60) + ' min</td><td>' + o.spolu_percento + ' %</td><td>' + o.znamka + '</td><td style="min-width:220px;white-space:pre-wrap;font-size:.8rem">' + (d.stufe_listu ? '<b>' + esc(d.stufe_listu) + '</b>: ' : '') + esc(d.list || '') + '</td><td>' + esc(o._chk) + '</td></tr>';
+    }).join('') + '</table></div>';
+}
+function loadResults(files) {
+  var arr = Array.prototype.slice.call(files), n = 0;
+  arr.forEach(function (f) {
+    var r = new FileReader();
+    r.onload = function () {
+      try {
+        var o = JSON.parse(r.result);
+        if (o.format !== 'inf-vysledok' || !o.ziak) throw new Error('format');
+        var k = Object.assign({}, o); delete k.kontrola; delete k._chk;
+        o._chk = !o.hodina || o.hodina.id !== LESSON ? 'iná hodina' : fnv(JSON.stringify(k) + '|GIKOA-RS-INF') === o.kontrola ? 'OK' : 'upravený';
+        RES = RES.filter(function (x) { return !(x.ziak.meno === o.ziak.meno && x.ziak.trieda === o.ziak.trieda); }); RES.push(o);
+      } catch (e) { toast('Súbor ' + f.name + ' sa nedá načítať.'); }
+      if (++n === arr.length) { RES.sort(function (a, b) { return (a.ziak.trieda + a.ziak.meno).localeCompare(b.ziak.trieda + b.ziak.meno, 'sk'); }); openTeacher(); }
+    };
+    r.readAsText(f);
+  });
+}
+A.csv = function () {
+  var head = ['Meno', 'Trieda', 'Š1 %', 'Š2 %', 'Š3 %', 'Š4 %', 'Úlohy %', 'Test %', 'Čas min', 'Sedenia', 'Spolu %', 'Známka', 'Úroveň listu', 'List', 'Kontrola'];
+  var rows = RES.map(function (o) {
+    var s = function (c) { var x = (o.sanony || []).filter(function (z) { return z.c === c; })[0]; return x ? x.percento : ''; }, d = o.doplnky || {};
+    return [o.ziak.meno, o.ziak.trieda, s(1), s(2), s(3), s(4), o.ulohy.percento, o.test.percento, Math.round(o.cas.aktivny_s / 60), (o.cas.sedenia || []).length, o.spolu_percento, o.znamka, d.stufe_listu || '', (d.list || '').replace(/\n/g, ' / '), o._chk];
+  });
+  var csv = '﻿' + [head].concat(rows).map(function (r) { return r.map(function (c) { c = String(c == null ? '' : c); return /[;"\n]/.test(c) ? '"' + c.replace(/"/g, '""') + '"' : c; }).join(';'); }).join('\r\n');
+  if (IN_FRAME) { toast('V tomto okne sa sťahovať nedá.'); return; }
+  download(LESSON + '_vysledky.csv', csv, 'text/csv;charset=utf-8');
+};
+function ckItems() {
+  var it = TEST.map(function (q, i) { var o = testQ(i).o; return {h:'Test ' + (i + 1) + ': ' + q.q[0], a:o[0][0], e:q.fb[0]}; });
+  it.push({h:'PL úloha 1: Was ist das? (obrázok)', a:U1.map(function (u, i) { return (i + 1) + ' ' + u.hint; }).join(', '), e:'Člen je povinný; zložené slová majú člen podľa posledného slova.'});
+  it.push({h:'PL úloha 2: Weihnachten bei uns', a:U2.map(function (u, i) { return (i + 1) + ' ' + u.sol; }).join(', '), e:'Akceptuje sa aj Ježiško, Oblaten; bez ohľadu na veľké písmená.'});
+  it.push({h:'PL úloha 3: Hördiktat', a:U3.map(function (u) { return u.s; }).join(' / '), e:'Akceptuje sa ae/oe/ue a ss namiesto ä/ö/ü/ß.'});
+  it.push({h:'PL úloha 4: Weihnachtsbrief', a:'Liebe Lena, bei uns in der Slowakei bringt das Christkind die Geschenke. Am Heiligabend essen wir Krautsuppe und Karpfen. … Frohe Weihnachten und ein gutes neues Jahr! Deine …', e:'Ukážkový list; A max 4 b, B max 6 b (oslovenie, 40 slov, 5 viet, 2 priania, 3 slová zo slovníka).'});
+  return it;
+}
+function ckHTML() {
+  var items = ckItems(), x = items[CK.i];
+  return '<div class="tp" role="dialog" aria-modal="true" aria-labelledby="ckh" style="max-width:900px"><div class="row" style="justify-content:space-between"><h2 id="ckh">Spoločná kontrola</h2><span class="small">' + (CK.i + 1) + ' / ' + items.length + '</span><button class="btn ghost small-b" data-a="ckClose">Späť do panela</button></div>' +
+    '<div class="tcard mt"><p class="tq">' + esc(x.h) + '</p>' + (CK.show ? '<div class="fb ok"><b>' + esc(x.a) + '</b><br>' + esc(x.e) + '</div>' : '<button class="btn" data-a="ckShow">Ukázať odpoveď</button>') + '</div>' +
+    '<div class="row mt">' + (CK.i > 0 ? '<button class="btn ghost small-b" data-a="ckPrev">Späť</button>' : '') + (CK.i < items.length - 1 ? '<button class="btn small-b" data-a="ckNext">Ďalej</button>' : '') + '</div></div>';
+}
+A.ck = function () { CK = {i:0, show:false}; openTeacher(); };
+A.ckShow = function () { CK.show = true; openTeacher(); };
+A.ckNext = function () { CK.i++; CK.show = false; openTeacher(); };
+A.ckPrev = function () { CK.i--; CK.show = false; openTeacher(); };
+A.ckClose = function () { CK = null; openTeacher(); };
+/* ===== render all ===== */
+function gameHTML2() { return act('game', ['Hra na čas', 'Időre'], 'Schneeballschlacht', null); }
+var BODY = {s1:function () { return s1HTML(); }, s2:function () { return s2HTML(); }, s3:function () { return s3HTML(); }, s4:function () { return s4HTML(); }, s5:function () { return s5HTML(); }, game:gameHTML2, s6:function () { return s6HTML(); }};
+function renderAll() {
+  if (!LOGGED) return;
+  var y = scrollY;
+  $('#main').innerHTML = introHTML() + SECS.map(function (s) { return secFrame(s, BODY[s.id]); }).join('');
+  Object.keys(R).forEach(function (k) { R[k](); });
+  renderPath(); renderXP(); renderTimes();
+  scrollTo(0, y);
+}
+
+/* ===== language & theme ===== */
+A.lang = function () { LI = LI ? 0 : 1; S.lang = LI; save(); renderAll(); renderLogin(); };
+function applyTheme() { if (S.theme) document.documentElement.setAttribute('data-theme', S.theme); else document.documentElement.removeAttribute('data-theme'); }
+A.theme = function () {
+  var dark = S.theme ? S.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  S.theme = dark ? 'light' : 'dark'; applyTheme(); save(); try { localStorage.setItem('nej:theme', JSON.stringify(S.theme)); } catch (e) {}
+};
+
+/* ===== login + PIN sync ===== */
+function setSync(kind, text) { var el = $('#sync'); if (!el) return; el.hidden = !text; el.className = 'sync ' + (kind || ''); el.textContent = text || ''; el.title = text || ''; }
+var lgErr = '', lgBusy = false, conflict = false, lgDraft = {kod:'', meno:'', trieda:'', pin:''};
+function loginHTML() {
+  return '<div class="box"><div class="row" style="justify-content:space-between"><h2 id="lgh" style="margin:0">Frohe Weihnachten!</h2><button class="iconbtn" data-a="lang">' + (LI ? 'SK' : 'HU') + '</button></div>' +
+    '<p class="small" style="margin:.3em 0 0">' + tr(['Nemčina · Vianoce a Nový rok. Prihlás sa, aby si mohol hodinu dokončiť kedykoľvek a na akomkoľvek zariadení.', 'Német · Karácsony és újév. Jelentkezz be, hogy bármikor és bármilyen eszközön befejezhesd az órát.']) + '</p>' +
+    (entryOk() ? '' : '<label>' + tr(['Kód hodiny (povie ti ho učiteľ)', 'Az óra kódja (a tanár mondja meg)']) + '<input id="lgKod" autocomplete="off" autocapitalize="characters" value="' + esc(lgDraft.kod) + '"></label>') +
+    '<label>' + tr(['Meno a priezvisko', 'Vezeték- és keresztnév']) + '<input id="lgName" autocomplete="off" value="' + esc(lgDraft.meno) + '"></label>' +
+    '<label>' + tr(['Trieda', 'Osztály']) + '<select id="lgCls"><option value="">' + tr(['– vyber –', '– válassz –']) + '</option>' + CLASSES.map(function (k) { return '<option' + (lgDraft.trieda === k ? ' selected' : '') + '>' + k + '</option>'; }).join('') + '</select></label>' +
+    '<label>' + tr(['PIN (4 číslice, vymysli si ho)', 'PIN (4 számjegy, találd ki)']) + '<input id="lgPin" inputmode="numeric" maxlength="4" autocomplete="off" pattern="[0-9]*" value="' + esc(lgDraft.pin) + '"></label>' +
+    '<p class="small" style="margin:.6em 0 0;font-weight:800;color:var(--bad)">' + tr(['PIN si zapamätaj (zapíš), budeš ho potrebovať, keď sa budeš chcieť do hodiny vrátiť alebo pokračovať na inom zariadení.', 'Jegyezd meg (írd fel) a PIN-t, szükséged lesz rá, ha vissza akarsz térni az órára, vagy másik eszközön folytatnád.']) + '</p>' +
+    '<p class="small" style="margin:.2em 0 0">' + tr(['Učiteľ uvidí tvoje meno, triedu a postup v tabuľke školy.', 'A tanár látja a neved, osztályod és haladásod az iskola táblázatában.']) + '</p>' +
+    '<p class="err" role="alert">' + esc(lgErr) + '</p>' +
+    '<div class="row"><button class="btn" data-a="login"' + (lgBusy ? ' disabled' : '') + '>' + (lgBusy ? tr(['Hľadám tvoju hodinu…', 'Keresem az órádat…']) : tr(['Začať', 'Kezdés'])) + '</button>' +
+    (!STUDENT ? '<button class="btn ghost small-b" data-a="loginSkip">Učiteľ: bez prihlásenia</button>' : '') + '</div></div>';
+}
+function renderLogin() { var el = $('#login'); el.hidden = LOGGED; if (!LOGGED) el.innerHTML = loginHTML(); }
+function readDraft() { var n = $('#lgName'), c = $('#lgCls'), p = $('#lgPin'), k = $('#lgKod'); if (n) lgDraft = {kod:k ? k.value : lgDraft.kod, meno:n.value, trieda:c.value, pin:p.value}; }
+A.login = function () {
+  readDraft();
+  var m = lgDraft.meno.trim(), t = lgDraft.trieda, pin = lgDraft.pin.trim();
+  if (!entryOk()) {
+    if (entryHash(lgDraft.kod) !== ENTRY_HASH) { lgErr = tr(['Kód hodiny nesedí. Učiteľ ho pošle v deň hodiny.', 'Az óra kódja nem stimmel. A tanár az óra napján küldi el.']); renderLogin(); $('#lgKod').focus(); return; }
+    try { localStorage.setItem('nej:w26:kod', ENTRY_HASH); } catch (e) {}
+  }
+  if (m.split(/\s+/).length < 2 || normKey(m).length < 3) { lgErr = tr(['Napíš celé meno a priezvisko.', 'Írd be a teljes neved.']); renderLogin(); $('#lgName').focus(); return; }
+  if (!t) { lgErr = tr(['Vyber triedu.', 'Válaszd ki az osztályt.']); renderLogin(); $('#lgCls').focus(); return; }
+  if (!/^\d{4}$/.test(pin)) { lgErr = tr(['PIN musí mať presne 4 číslice.', 'A PIN pontosan 4 számjegy legyen.']); renderLogin(); $('#lgPin').focus(); return; }
+  lgErr = ''; lgBusy = true; renderLogin();
+  var keepLang = S.lang;
+  KEY = KEYBASE + '|' + normKey(t) + '|' + normKey(m); load();
+  S.name = m; S.cls = t;
+  SYNC.start(m, t, pin).then(function (r) {
+    lgBusy = false;
+    if (r.stav === 'chyba') {
+      lgErr = r.err === 'pin' ? tr(['Tento PIN nesedí. Ak si ho zabudol, povedz učiteľovi.', 'Ez a PIN nem stimmel. Ha elfelejtetted, szólj a tanárnak.']) : tr(['Prihlásenie sa nepodarilo (' + r.err + '). Skontroluj meno a skús znova.', 'A bejelentkezés nem sikerült (' + r.err + '). Ellenőrizd a nevet, és próbáld újra.']);
+      KEY = KEYBASE; renderLogin(); return;
+    }
+    S.name = m; S.cls = t;
+    if (S.lang == null) S.lang = keepLang != null ? keepLang : (HU_CLASSES.indexOf(t) >= 0 ? 1 : 0);
+    LI = S.lang;
+    S.sedenia.push({zac:new Date().toISOString(), s:0});
+    LOGGED = true; saveLocal(); if (r.stav === 'novy' || r.stav === 'lokalne') SYNC.zmena();
+    if (r.stav === 'vypnute') setSync('local', tr(['Ukladám len v tomto zariadení', 'Csak ezen az eszközön mentek']));
+    renderLogin(); applyTheme(); renderAll(); toast(r.stav === 'nacitane' ? tr(['Pokračuješ tam, kde si skončil.', 'Ott folytatod, ahol abbahagytad.']) : 'Hallo, ' + m.split(' ')[0] + '!');
+  });
+};
+A.loginSkip = function () { KEY = KEYBASE + '|ucitel'; load(); LOGGED = true; S.name = 'Učiteľ'; S.cls = '–'; if (S.lang != null) LI = S.lang; applyTheme(); renderLogin(); renderAll(); };
+document.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !LOGGED && e.target.closest && e.target.closest('#login')) { e.preventDefault(); A.login(); } });
+function conflictBar() {
+  var el = $('#conflict');
+  if (!conflict) { if (el) el.remove(); return; }
+  if (!el) { el = document.createElement('div'); el.id = 'conflict'; el.className = 'fb warn'; el.style.cssText = 'position:fixed;left:12px;right:12px;bottom:12px;z-index:55;max-width:640px;margin:auto'; document.body.appendChild(el); }
+  el.innerHTML = '<b>' + tr(['Na inom zariadení máš novšiu verziu hodiny.', 'Másik eszközön újabb változatod van.']) + '</b><div class="row mt"><button class="btn small-b" data-a="cfLoad">' + tr(['Načítať novšiu verziu', 'Újabb változat betöltése']) + '</button><button class="btn ghost small-b" data-a="cfKeep">' + tr(['Ponechať túto', 'Ezt megtartom']) + '</button></div>';
+}
+A.cfLoad = function () { conflict = false; conflictBar(); SYNC.vyries('nacitat'); };
+A.cfKeep = function () { conflict = false; conflictBar(); SYNC.vyries('ponechat'); };
+function syncInfo() {
+  var cur = SECS.filter(function (s) { return s.id === curSec; })[0], t = taskPts();
+  return {stav:S.sent && S.sent.stav === 'ok' ? 'hotové – výsledok odoslaný' : (S.test.first ? 'test hotový' : 'rozpracované'), sanon:cur ? 'Š' + cur.n + ' ' + cur.de : 'úvod', hotove:reqDone() + '/' + REQ.length, body:t[0] + (S.test.first ? ' + test ' + S.test.first.filter(Boolean).length : ''), aktivny_s:S.time.total, sedenia:S.sedenia.length};
+}
+SYNC = PinSync({url:PIN_URL, hodina:LESSON, nazov:LESSON_TITLE,
+  getData:function () { return S; },
+  setData:function (o) { var th = S.theme; if (o && o.v === 1) { S = Object.assign(fresh(), o); S.theme = th; if (S.lang != null) LI = S.lang; } saveLocal(); if (LOGGED) renderAll(); },
+  info:syncInfo,
+  onStatus:function (k, t) { setSync(k, LI ? huStatus(t) : t); },
+  onConflict:function () { conflict = true; conflictBar(); }
+});
+
+function huStatus(t) {
+  var M = [[/^Hľadám tvoju uloženú hodinu…/, 'Keresem a mentett órádat…'], [/^Pokračuješ tam, kde si skončil.*?(\(.*\))?\.?$/, 'Ott folytatod, ahol abbahagytad.'], [/^Bez internetu.*/, 'Nincs internet – csak ezen az eszközön mentek, újra próbálom.'],
+    [/^Uložené v počítači, na server do 2 min\./, 'Elmentve az eszközön, a szerverre 2 percen belül.'], [/^Ukladám…/, 'Mentés…'], [/^Uložené o (.*)/, 'Mentve: $1'], [/^Na inom zariadení je novšia verzia\./, 'Másik eszközön újabb változat van.'],
+    [/^PIN nesedí.*/, 'A PIN nem stimmel a mentett órával. Szólj a tanárnak.'], [/^Neuložené na server.*/, 'Nincs mentve a szerverre – nincs internet, újra próbálom.'], [/^Načítaná novšia verzia\./, 'Újabb változat betöltve.']];
+  for (var i = 0; i < M.length; i++) if (M[i][0].test(t)) return t.replace(M[i][0], M[i][1]);
+  return t;
+}
+/* ===== delegation ===== */
+document.addEventListener('click', function (e) {
+  var el = e.target.closest('[data-a]'); if (!el) { if (e.target.id === 'tpanel') closeTeacher(); return; }
+  if (el.getAttribute('aria-disabled') === 'true' && el.getAttribute('data-a') !== 'say') return;
+  var fn = A[el.getAttribute('data-a')]; if (fn) { if (el.tagName === 'A') e.preventDefault(); fn(el, e); }
+});
+document.addEventListener('change', function (e) {
+  var el = e.target;
+  if (el.getAttribute('data-ch') && CH[el.getAttribute('data-ch')]) CH[el.getAttribute('data-ch')](el);
+  if (el.getAttribute('data-file') === 'res' && el.files && el.files.length) loadResults(el.files);
+});
+document.addEventListener('input', function (e) { var k = e.target.getAttribute && e.target.getAttribute('data-in'); if (k && IN[k]) IN[k](e.target); });
+document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !$('#tpanel').hidden) closeTeacher(); });
+
+var brandClicks = [];
+$('#brand').addEventListener('click', function () {
+  var now = Date.now(); brandClicks = brandClicks.filter(function (t) { return now - t < 2000; }); brandClicks.push(now);
+  if (false) { brandClicks = []; openTeacher(); }
+});
+function onHash() { if (false) openTeacher(); renderHeader(); }
+window.addEventListener('hashchange', onHash);
+function renderHeader() { $('#teachBtn').hidden = true; }
+
+/* current section for time tracking */
+var io = null;
+function watchSecs() {
+  if (io) io.disconnect();
+  if (!('IntersectionObserver' in window)) return;
+  io = new IntersectionObserver(function (es) { es.forEach(function (en) { if (en.isIntersecting) curSec = en.target.id; }); }, {rootMargin:'-40% 0px -55% 0px'});
+  SECS.forEach(function (s) { var el = document.getElementById(s.id); if (el) io.observe(el); });
+  var i = document.getElementById('intro'); if (i) io.observe(i);
+}
+var _ra = renderAll; renderAll = function () { _ra(); watchSecs(); };
+
+/* snow */
+(function () {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var s = $('#snow'), h = '';
+  for (var i = 0; i < 28; i++) h += '<i style="left:' + (Math.random() * 100).toFixed(1) + '%;animation-duration:' + (9 + Math.random() * 10).toFixed(1) + 's;animation-delay:-' + (Math.random() * 18).toFixed(1) + 's;width:' + (4 + Math.random() * 6).toFixed(1) + 'px;height:' + (4 + Math.random() * 6).toFixed(1) + 'px"></i>';
+  s.innerHTML = h;
+})();
+
+/* init */
+(function () {
+  try { var th = JSON.parse(localStorage.getItem('nej:theme') || '""'); if (th) S.theme = th; } catch (e) {}
+  applyTheme(); renderHeader(); renderPath(); renderXP(); renderLogin();
+  if (false) openTeacher();
+})();
+</script>
+<div class="ml-author" style="font:13px/1.5 system-ui,-apple-system,'Segoe UI',sans-serif;text-align:center;padding:14px 16px 18px;opacity:.75;color:inherit;position:relative;z-index:2">© 2026 Miroslav Lajgút · Nemčina · Gymnázium Ivana Kraska – Ivan Krasko Gimnázium a Obchodná akadémia – Kereskedelmi Akadémia, Rimavská Sobota<br>Všetky práva vyhradené · Použitie len so súhlasom autora · <a href="../" style="color:inherit">Všetky hodiny nemčiny</a></div>
+</body></html>
